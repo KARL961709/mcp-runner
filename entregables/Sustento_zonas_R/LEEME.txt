@@ -1,0 +1,122 @@
+SUSTENTO DE LAS ZONAS R (NIVEL DE PELIGRO FEN R0-R5)
+====================================================
+
+PROPÓSITO
+  Documentar el origen de los datos y el proceso de construcción del nivel R, para auditoría.
+  El nivel R mide el peligro por lluvias asociadas al Fenómeno El Niño: R0 = distrito fuera de la
+  vertiente del Pacífico, salvo los 25 distritos recuperados (paso 06), que entran siempre como
+  Pacífico; 6 de ellos están en cuencas del Amazonas o Titicaca y quedan en R1-R2 (100106, 080907,
+  211305, 120208, 120420, 080108). R1 a R5 = peligro creciente dentro de la vertiente.
+
+TABLAS QUE SUSTENTA
+  d_perm_aws.grado_elnino_ubigeo_v3_raw   copia de disc_model_owner.grado_elnino_ubigeo_v3, que crea el
+                                          paso 08 (_v3_create.sql). Nivel R por distrito (1,890 distritos,
+                                          ubigeo INEI). Carpeta 1_grado_distrital_v3.
+  d_perm_aws.mca_bd_reniec_xy_r_reest_v2  copia de disc_model_owner.mca_bd_reniec_xy_r_reest, que se carga
+                                          con la salida de la fase 05. Nivel R ajustado por la ubicación
+                                          de cada persona (19,605,777 personas RENIEC).
+                                          Carpeta 2_ajuste_persona_reest.
+  t_dim_cliente es el maestro de clientes del DW. No se construye aquí: solo se cruza con la tabla
+  por persona mediante key_value.
+
+ESTRUCTURA
+  LEEME.txt                    este archivo
+  FUENTES_ABIERTAS.txt         cada fuente abierta: enlace de descarga, archivo, hoja o capa,
+                               columnas usadas, fecha de descarga y MD5; al final, las fuentes internas
+  documento/
+    metodologia_score_directo_v3.pdf   documento metodológico (fuentes en el Anexo B; ajuste por
+                                       persona en la sección 6)
+  1_grado_distrital_v3/        nivel R por distrito (reproducible desde fuentes abiertas)
+    correr.js                  ejecuta los pasos 01 a 08 y compara con esperado/ por MD5
+    descargar_fuentes.js       vuelve a bajar las fuentes desde su origen y compara MD5
+    fuentes/                   copia usada de las fuentes abiertas 1 a 7
+    codigo/                    pasos 01 a 08, overrides_v3.csv y lib/ (funciones comunes y clasificadores)
+    esperado/                  grado_fen_v3.csv y _v3_create.sql de la versión desplegada
+    package.json, node_modules/   librería xlsx 0.18.5 para leer los Excel
+  2_ajuste_persona_reest/      ajuste del nivel R por persona (requiere datos del banco)
+    LEEME.txt                  reglas, parámetros y conteos de la corrida
+    requirements.txt           librerías de Python
+    codigo/                    fases 01 a 05, comun.py y parametros.json
+
+PROCESO EN ORDEN
+  A. Nivel R por distrito (1_grado_distrital_v3/codigo; Node.js)
+
+  Paso  Script                          Entrada                                   Salida
+  ----  ------------------------------  ----------------------------------------  ---------------------------------
+  01    01_parsear_desinventar.js       DesInventar (DI_export_per.xml o su zip)  desinventar_peru_1970_2015.csv
+  02    02_maestro_distrital_sinpad.js  SINPAD 2019-2025 + catálogo de ubigeos    distrito_master_reconciliado.csv
+  03    03_distrito_cuenca.js           paso 02 + cuencas ANA                     distrito_cuenca.csv
+  04    04_exposicion_cenepred.js       CENEPRED FEN 2023, Tablas 1 y 2           cenepred_exposicion_distrito.csv
+  05    05_escenario_severo_cuenca.js   pasos 01 y 03 (Niños 1983 y 1998)         escenario_severo_cuenca.csv
+  06    06_recuperar_distritos.js       pasos 03-04 + límites distritales         recuperados.json
+                                        + cuencas ANA
+  07    07_grado_v3.js                  pasos 01, 03-06 + INDECI 2003-2020        grado_fen_v3.csv
+                                        + SINPAD 2023-2024 + overrides_v3.csv
+  08    08_sql_v3.js                    paso 07                                   _v3_create.sql (crea
+                                                                                  grado_elnino_ubigeo_v3)
+
+  Paso 02: SINPAD 2019-2025 solo define qué distritos entran a la base (1,865 con al menos una
+  emergencia de lluvia que cruza con el catálogo) y su punto lat/lon.
+  Paso 05: solo pasan cuencas con >= 200 damnificados en 1983+1998; el resto tiene severidad de
+  cuenca 0 en el paso 07. La amplificación frente a años neutros es informativa.
+  Paso 06: los 25 distritos con exposición CENEPRED que no están en la base se ubican en una cuenca
+  con el centroide de su polígono.
+
+  Regla del paso 07: score = severidad + recurrencia + fragilidad + exposición (0 a 4), solo en la
+  vertiente del Pacífico. Los cortes R1-R5 salen de Fisher-Jenks (5 clases) sobre ese score.
+  - Los 25 recuperados entran con pacífico = 1 sin mirar su vertiente (ver PROPÓSITO). Su cuenca es
+    la etiqueta NOMB_UH_N3 de la ANA (no NOMBRE, como en el paso 03), por eso su dmg_cuenca solo suma
+    el daño 2017 de los recuperados con la misma etiqueta.
+  - Las sobrescrituras "Cuenca Rimac" (150118) y "Cuenca Camana" (040201, 040202, 040204, 040208) van
+    sin tilde y no cruzan con el escenario severo ("Cuenca Rímac", "Cuenca Camaná"): esos 5 distritos
+    toman dmg_cuenca solo del daño 2017 de su grupo. Así está la v3 desplegada y se mantiene para
+    reproducirla.
+  Resultado: R0 1,117 / R1 66 / R2 198 / R3 301 / R4 139 / R5 69 distritos.
+
+  B. Ajuste por persona (2_ajuste_persona_reest/codigo; Python)
+
+  Fase  Script                          Entrada                                   Salida
+  ----  ------------------------------  ----------------------------------------  ---------------------------------
+  01    01_extraer_api_cliente.sql      t_dmdireccion_apicliente (interna)        direcciones de clientes
+        01_geocodificar_api_cliente.py  direcciones (arcgis, google, fusionar)    X,Y por cliente
+  02    02_universo_reniec.py           X,Y API Cliente + X,Y censo (internas)    universo_reniec_xy.parquet
+  03    03_distancia_cenepred.py        fase 2 + capas CENEPRED 2024-2026         base_fen_distancias.parquet
+  04    04_score_directo_ubigeo.py      fase 3 + domicilio RENIEC (interna)       base_fen_r.parquet
+                                        + export CSV de grado_elnino_ubigeo_v3
+                                          (parte A; no grado_fen_v3.csv)
+  05    05_reestructurar_nivel.py       fase 4 + capas CENEPRED 2024-2026         mca_bd_reniec_xy_fen_reestructurado
+                                                                                  .parquet (carga mca_bd_reniec_xy_r_reest)
+
+  Regla: cada persona recibe el R de su distrito y se ajusta según su distancia a la zona de
+  susceptibilidad Muy Alto de CENEPRED, o según la exposición a esa zona alrededor de su punto si la
+  ubicación es imprecisa. El nivel ajustado queda entre R1 y R5; R0 no se mueve. El detalle de
+  tramos, ajustes y conteos está en 2_ajuste_persona_reest/LEEME.txt.
+
+CÓMO REPRODUCIR EL NIVEL R POR DISTRITO
+  Requisitos: Node.js 18 o superior. No requiere credenciales ni acceso al banco.
+  1. Fuentes: usar la copia de 1_grado_distrital_v3/fuentes/, o comprobarla contra el origen con
+       node descargar_fuentes.js [carpeta_nueva] [--sin-sinpad]
+     que baja todo a una carpeta nueva y escribe resumen.txt con la comparación de MD5.
+     --sin-sinpad omite la API viva de SINPAD (unas 1,375 páginas, varios minutos).
+     Para correr correr.js sobre la carpeta descargada, copiar antes fuentes/sinpad_api/ a
+     <carpeta_nueva>/sinpad_api/ (copia del 1-jun-2026): la re-descarga de 2024 y 2025 da otro MD5.
+  2. Desde 1_grado_distrital_v3:
+       node correr.js [carpeta_fuentes] [carpeta_trabajo]      (por defecto ./fuentes y ./trabajo)
+  3. Resultado esperado (unos 60 segundos):
+       grado_fen_v3.csv   MD5 1be9eb44a628d70a8fca665372d18318
+       _v3_create.sql     MD5 71d2e6826753e69f3d05bb13848a27ff
+     correr.js imprime el MD5 de cada paso y termina con código 0 si ambos calzan con esperado/.
+  SINPAD 2024 y 2025 son una base viva: INDECI editó 48 registros después del 1-jun-2026. Con la
+  re-descarga se obtienen las mismas 1,890 filas y valores, solo en otro orden. Por eso se entrega
+  la copia del 1-jun-2026.
+
+LO QUE NO ES REPRODUCIBLE FUERA DEL BANCO
+  Las fases 01, 02 y 04 del ajuste por persona leen tablas internas con datos personales:
+  direcciones de API Cliente (E_DW_VIEWS.V_DMDIRECCION_APICLIENTE, actualización diaria; copia
+  d_perm_aws.t_dmdireccion_apicliente), el padrón RENIEC
+  (e_perm_aws.t_mst_reniec_rsk) y el censo enriquecido (e_perm_aws.t_agg_censo_enrich_rsk).
+  La geocodificación con Google usa una credencial del banco (variable de entorno
+  GOOGLE_GEOCODING_API_KEY). Las fases 03 y 05 solo usan capas públicas de CENEPRED y la salida de la
+  fase anterior. El código se entrega para revisar la lógica y correrlo en el entorno del banco.
+  Dos pasos intermedios de la fase 01 se ejecutaron en el banco sin código conservado; están
+  descritos en 2_ajuste_persona_reest/LEEME.txt (sección PASOS SIN CODIGO CONSERVADO).

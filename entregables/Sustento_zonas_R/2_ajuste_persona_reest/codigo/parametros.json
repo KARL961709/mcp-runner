@@ -1,0 +1,87 @@
+{
+  "grilla": {
+    "res_m": 180.0,
+    "crs_metrico": "EPSG:32718",
+    "poligonos_por_lote": 250000
+  },
+  "cenepred": {
+    "capas": [
+      {"ruta": "mov_masas/susc_mmasa_pp.shp", "campo_num": "V_SMMPP", "campo_txt": "N_SMMPP",
+       "esperado": {"5": "muy alto", "4": "alto"}},
+      {"ruta": "inundacion/susc_inund_pp.shp", "campo_num": "peso", "campo_txt": "N_SInunPP",
+       "esperado": {"5": "muy alto", "4": "alto", "3": "medio"}}
+    ],
+    "valor_muy_alto": 5,
+    "clase_muy_alto": 4,
+    "clase_alto": 3,
+    "distritos": "distritos_gate/Riesgo_MMasa_Distritos.shp"
+  },
+  "marcas": {
+    "bandas_muy_alto_m": [300, 500, 1000],
+    "banda_alto_m": 300
+  },
+  "ventanas_celdas": {
+    "exp25": 29,
+    "exp50": 57
+  },
+  "nivel_min": 1,
+  "nivel_max": 5,
+  "regimenes": [
+    {
+      "nombre": "A_distancia_fina",
+      "fuente": "api_cli",
+      "prec_m_max": 300,
+      "metrica": "dist_ma_m",
+      "columna": "tramo_dist",
+      "cortes": [-1, 0, 360, 900, 1500, 2500, null],
+      "tramos": [["0 (dentro)", 1], ["1-360", 1], ["361-900", 0],
+                 ["901-1500", -1], ["1501-2500", -1], [">2500", -2]],
+      "piso": {"si_dist_ma_m_igual_a": 0, "nivel_min": 4}
+    },
+    {
+      "nombre": "B_exposicion_2500m",
+      "fuente": "censo",
+      "metrica": "exp25",
+      "columna": "zona_exp",
+      "cortes": [-1e-9, 0, 0.05, 0.15, 0.35, 0.60, 1.01],
+      "tramos": [["nula (0)", -1], ["muy baja (0-0.05]", -1], ["baja (0.05-0.15]", 0],
+                 ["media (0.15-0.35]", 0], ["alta (0.35-0.60]", 1], ["muy alta (>0.60)", 1]],
+      "piso": null
+    },
+    {
+      "nombre": "C_exposicion_5000m",
+      "fuente": "api_cli",
+      "prec_m_mayor_a": 300,
+      "metrica": "exp50",
+      "columna": "zona_exp",
+      "cortes": [-1e-9, 0, 0.05, 0.15, 0.35, 0.60, 1.01],
+      "tramos": [["nula (0)", -1], ["muy baja (0-0.05]", -1], ["baja (0.05-0.15]", 0],
+                 ["media (0.15-0.35]", 0], ["alta (0.35-0.60]", 1], ["muy alta (>0.60)", 1]],
+      "piso": null
+    }
+  ],
+  "geocodificacion": {
+    "pais": "Peru",
+    "arcgis": {
+      "hilos": 16,
+      "guardar_cada": 200,
+      "reintentos": 4,
+      "espera_base_s": 2.0,
+      "score_minimo_puerta": 85.0,
+      "radio_km_por_nivel": {"puerta": 0.05, "calle": 0.15, "via": 0.30,
+                             "localidad": 5.00, "desconocido": 8.00, "sin_ubicacion": null}
+    },
+    "google": {
+      "variable_entorno_api_key": "GOOGLE_GEOCODING_API_KEY",
+      "hilos": 6,
+      "lote": 500,
+      "reintentos": 5,
+      "espera_base_s": 1.2,
+      "tipos_aceptados": {
+        "ROOFTOP": ["direccion_google", 0.02],
+        "RANGE_INTERPOLATED": ["calle_google", 0.08],
+        "GEOMETRIC_CENTER": ["manzana_google", 0.30]
+      }
+    }
+  }
+}

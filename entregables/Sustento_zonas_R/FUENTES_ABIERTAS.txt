@@ -1,0 +1,227 @@
+FUENTES ABIERTAS DEL NIVEL R (ZONAS R0-R5)
+==========================================
+
+Tablas sustentadas
+  d_perm_aws.grado_elnino_ubigeo_v3_raw   copia de grado_elnino_ubigeo_v3: nivel R por distrito (1,890 distritos)
+  d_perm_aws.mca_bd_reniec_xy_r_reest_v2  copia de mca_bd_reniec_xy_r_reest: nivel R ajustado por persona (19,605,777)
+
+El nivel R distrital se construye solo con las fuentes abiertas 1 a 7 (la 8 es referencia; la 9 es
+solo del ajuste por persona). Todas se
+descargan sin credenciales. La copia usada de las fuentes 1 a 7 se entrega en
+1_grado_distrital_v3/fuentes/<carpeta>/ con el nombre indicado. El MD5 es el del archivo usado.
+Para comprobar las descargas:
+  node 1_grado_distrital_v3/descargar_fuentes.js [carpeta_nueva] [--sin-sinpad]
+Ese script baja cada fuente y compara su MD5 con el del archivo usado. --sin-sinpad omite la API
+viva de SINPAD (unas 1,375 páginas). Para correr correr.js sobre la carpeta descargada, copiar antes
+1_grado_distrital_v3/fuentes/sinpad_api/ a <carpeta_nueva>/sinpad_api/ (copia del 1-jun-2026).
+
+Vigencia (re-descargas del 23-nov-2026)
+  - Fuentes 2 a 8: la re-descarga es idéntica byte a byte al archivo usado (en los zip, el contenido
+    extraído es idéntico).
+  - SINPAD (fuente 1): 2019 a 2023 idénticos. En 2024 y 2025 INDECI editó 48 registros después del
+    1-jun-2026 (nombres de distrito y algunos niveles). La v3 usa la copia del 1-jun-2026, que se entrega
+    en fuentes/sinpad_api/. Con la versión nueva de 2024 y 2025 la tabla v3 tiene las mismas 1,890
+    filas con los mismos valores; solo cambia el orden de 108 filas en el archivo, por eso su MD5
+    difiere.
+
+
+------------------------------------------------------------------------------------------------------
+1. INDECI - API pública del SINPAD (emergencias 2019-2025)
+------------------------------------------------------------------------------------------------------
+Qué es        Registro de emergencias del Sistema de Información Nacional para la Respuesta y
+              Rehabilitación: peligro, nivel de emergencia, ubicación en texto y fecha.
+Enlace        https://prod4.indeci.gob.pe/portal-sinpad/api/v1/public/emergencias?pageNumber=N&pageSize=100
+Consulta      GET paginado, N = 1 .. totalPages (100 registros por página; 1,375 páginas el 23-nov-2026).
+              Respuesta JSON: data.items[] y data.page {size, totalElements, totalPages, number}.
+              El parámetro anio no filtra: se recorre toda la base y se separa por el año de
+              fechaHoraEvento (formato dd/mm/aaaa hh:mm). Duplicados por codigoSinpad: se toma el primero.
+Archivos      fuentes/sinpad_api/emergencias_<año>_sinpad.json (2019 a 2025). Arreglo JSON con los campos
+              codigoSinpad, peligroPrincipal, dptoProvDistr, fechaHoraEvento, nivel, estado, version.
+Campos usados peligroPrincipal  tipo de peligro (filtro de lluvia / inundación / huaico / deslizamiento).
+                                Paso 02: lib/fen_classifier_sinpad_jun2026.js; pasos 06-07 y la
+                                columna EMERGENCIA de la fuente 2: lib/fen_classifier_vigente.js.
+              nivel             nivel de emergencia; solo cuenta en la activación 2023-2024 (nivel >= 2)
+              dptoProvDistr     "DEPARTAMENTO/PROVINCIA/DISTRITO". Paso 02: se traduce a ubigeo con el
+                                catálogo (fuente 7). Activación 2023-2024 (paso 07): se cruza por
+                                provincia + distrito contra la base distrital, sin pasar por el catálogo.
+              fechaHoraEvento   año del evento
+Años usados   2019-2025: solo definen qué distritos entran a la base (1,865 distritos con al menos una
+              emergencia de lluvia que cruza con el catálogo) y su punto lat/lon. 2023 y 2024 (Niño
+              costero 2023): activación del paso 07.
+Descarga      1-jun-2026
+MD5           2019  1371457918f89b400040b091a17acb71
+              2020  76e202c07d9e00064fac6e78f9031cb3
+              2021  3e1c15a7bffc4c127ded5d3b762652f1
+              2022  e4b41afebd7e9f7dba8de7a6d794ca69
+              2023  e0e3a2c428b4a86ff77b30164baabf9b
+              2024  55f82c6d2717eca0e20c7806c56fe60c
+              2025  c618efac14567b13ff2717ec53ef2b91
+Vigencia      Es una base viva. Una descarga actual de 2024 y 2025 da otro MD5 (48 registros editados por
+              INDECI). Usar la copia del 1-jun-2026.
+
+------------------------------------------------------------------------------------------------------
+2. INDECI - Base integrada de emergencias y daños 2003-2020
+------------------------------------------------------------------------------------------------------
+Qué es        Emergencias con ubigeo y daños. Se usa el año 2017 (Niño costero 2017).
+Enlace        https://portal.indeci.gob.pe/wp-content/uploads/2021/10/BD-EMER-Y-DA%C3%91OS-INTEGRADA-2003-2020-validada.xlsx
+Copia         https://web.archive.org/web/20250328104833id_/https://portal.indeci.gob.pe/wp-content/uploads/2021/10/BD-EMER-Y-DA%C3%91OS-INTEGRADA-2003-2020-validada.xlsx
+Archivo       fuentes/indeci_2003_2020/BD_emer_danos_2003_2020.xlsx
+Hoja          'BD 2003-2020'. Encabezados en la fila 3; datos desde la fila 4.
+Columnas      Se leen por posición:
+              C  AÑO             se filtra 2017
+              E  COD. DISTRITO   ubigeo INEI de 6 dígitos
+              I  EMERGENCIA      tipo de emergencia (filtro de lluvia / inundación / huaico / deslizamiento)
+              N  DAMNIFICADOS    daño propio 2017 del distrito
+Descarga      9-nov-2026 (copia archivada) y 23-nov-2026 (portal): idénticas
+MD5           63a2d9a4f1adead84e04eba69885fb39   (19,212,031 bytes)
+
+------------------------------------------------------------------------------------------------------
+3. UNDRR - Inventario DesInventar del Perú (1970-2015)
+------------------------------------------------------------------------------------------------------
+Qué es        Fichas de desastres por distrito con daños. Se usan 1983 y 1998 (Niños extraordinarios).
+Enlace        https://www.desinventar.net/DesInventar/download/DI_export_per.zip
+Archivo       fuentes/desinventar/DI_export_per_2026-11-09.zip (descarga del 9-nov-2026, renombrada con
+              la fecha). descargar_fuentes.js lo guarda como desinventar/DI_export_per.zip y extrae
+              desinventar/DI_export_per.xml; el paso 01 lee ese XML si existe, si no el único .zip de la
+              carpeta. Lo que se compara es el XML interno. Los shapefiles del zip no se usan.
+Estructura    XML, sección <fichas>, un registro por bloque <TR>.
+Campos usados level2        ubigeo del distrito
+              name0, name1, name2  departamento, provincia, distrito
+              fechano       año del evento (se usan 1983 y 1998)
+              evento        tipo de evento (filtro: inundación, lluvia, aluvión, huayco, deslizamiento,
+                            avenida). El paso 05 (escenario severo por cuenca) usa además Marejada,
+                            Vendaval, Granizada y Alud (lib/fen_classifier_desinventar_antiguo.js).
+              damnificados  daño por cuenca 1983+1998; solo pasan cuencas con >= 200 damnificados
+              vivdest       viviendas destruidas (columna informativa del escenario por cuenca)
+              Se leen además muertos, afectados, vivafec y nhectareas, que no entran al nivel R.
+Descarga      9-nov-2026
+MD5           zip  ed8a3d61d42cbc08c0f22d65dce5f2e0   (5,139,806 bytes)
+              DI_export_per.xml  83d1dbcc0c8fe5dbd8cb61c32f622ab3   (48,713,199 bytes)
+Vigencia      El zip cambia de MD5 en cada exportación del servidor. Comparar el XML interno: el del
+              23-nov-2026 es idéntico.
+
+------------------------------------------------------------------------------------------------------
+4. CENEPRED - Escenario de riesgo por lluvias asociadas al FEN (actualizado al 15-may-2023)
+------------------------------------------------------------------------------------------------------
+Qué es        Población expuesta por centro poblado a inundación y a movimientos en masa.
+Ficha         https://sigrid.cenepred.gob.pe/sigridv3/documento/16310
+Enlace        https://sigrid.cenepred.gob.pe/sigridv3/storage/escenario_climatico_llu/3_excel.zip
+              (27,572,062 bytes; el servidor responde a un User-Agent de navegador)
+Archivos      fuentes/cenepred_fen_2023/Tabla 1_Elementos_expuestos_movimientos_masa_ERFEN_2023.xlsx
+              fuentes/cenepred_fen_2023/Tabla 2_Elementos_expuestos_inundacion_FEN_2023.xlsx
+              (extraídos del zip; archivos fechados 5-may-2023). descargar_fuentes.js deja además el
+              zip como cenepred_fen_2023/3_excel.zip; no lo lee ningún paso.
+Hojas         Tabla 1: 'centros_poblados_er_mm_fen'
+              Tabla 2: 'centros_poblados_exp_inundacion'
+              Encabezado en la fila 1; datos desde la fila 2. Las demás hojas no se usan.
+Columnas      Iguales en ambas tablas, por posición:
+              D  Ubigeo de distrito
+              G  Población
+              I  Nivel de exposición a movimientos en masa (Tabla 1) / a inundaciones (Tabla 2)
+              Por distrito se suma la Población total y la de los centros poblados con nivel "Alto" o
+              "Muy alto". A, B, C (departamento, provincia, distrito) solo dan nombre.
+Descarga      23-nov-2026: idénticas
+MD5           Tabla 1  4a664a6a5da72c0427f54018461885f0   (16,175,326 bytes)
+              Tabla 2  635a589c854a1f0a648f03a6a2380706   (14,564,021 bytes)
+              zip      fd49bf9b45b7b17e2ca9cdb41d2c209c   (23-nov-2026; comparar los xlsx, no el zip)
+
+------------------------------------------------------------------------------------------------------
+5. ANA - Unidades hidrográficas (geoportal IDEP)
+------------------------------------------------------------------------------------------------------
+Qué es        231 unidades hidrográficas con región hidrográfica y cuenca. Define la vertiente del
+              Pacífico y la cuenca de cada distrito.
+Servicio      https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/MapServer/8
+Enlace        https://www.idep.gob.pe/geoportal/rest/services/INSTITUCIONALES/ANA_WMS/MapServer/8/query?where=1%3D1&outFields=CODIGO,NOMBRE,NIVEL1,NIVEL2,NIVEL3,NIVEL4,NIVEL5,NOMB_UH_N1,NOMB_UH_N2,NOMB_UH_N3,NOMB_UH_N4,AREA_KM2&returnGeometry=true&geometryPrecision=4&outSR=4326&f=geojson
+Parámetros    capa 8, todas las unidades (where=1=1), geometría en WGS84 (outSR=4326) con 4 decimales,
+              salida GeoJSON. Con outFields=* el MD5 cambia.
+Archivo       fuentes/ana_cuencas/cuencas.geojson
+Campos usados NOMB_UH_N1  región hidrográfica (Pacífico / Amazonas / Titicaca)
+              NOMB_UH_N3  cuenca
+              NOMBRE      nombre de la unidad hidrográfica
+              CODIGO      código de la unidad
+              NIVEL1 y NIVEL3 solo si falta el nombre. Geometría: polígonos para ubicar el punto del distrito.
+Descarga      9-nov-2026; re-descarga 23-nov-2026 idéntica
+MD5           a2ed61fd5539d14268fa26cd95b15688   (23,645,120 bytes)
+
+------------------------------------------------------------------------------------------------------
+6. INEI - Límites distritales 2007, redistribuidos en GitHub (juaneladio/peru-geojson)
+------------------------------------------------------------------------------------------------------
+Qué es        1,834 polígonos distritales. El autor cita como origen el Geoservidor de MINAM y GEOIDEP.
+              Licencia MPL-2.0.
+Enlace        https://raw.githubusercontent.com/juaneladio/peru-geojson/master/peru_distrital_simple.geojson
+              (commit b58a9741, 12-feb-2016)
+Archivo       fuentes/limites_distritales/peru_dist.geojson
+Campos usados IDDIST (ubigeo) y la geometría: centroide de los 25 distritos ausentes del maestro SINPAD,
+              para ubicarlos en su cuenca (paso 06).
+              Ajuste por persona, fase 01: IDDIST y NOMBDIST para comprobar que el punto Google cae en
+              el distrito declarado.
+Descarga      re-descarga 23-nov-2026 idéntica
+MD5           668351aa10a4ecc13c5163d5ccf90058   (1,871,306 bytes)
+
+------------------------------------------------------------------------------------------------------
+7. Catálogo de ubigeos (GitHub, jmcastagnetto/ubigeo-peru-aumentado)
+------------------------------------------------------------------------------------------------------
+Qué es        Distritos con ubigeo INEI, nombres y latitud y longitud de la capital. El repositorio no
+              declara la fuente de los códigos ni de las coordenadas.
+Enlace        https://raw.githubusercontent.com/jmcastagnetto/ubigeo-peru-aumentado/main/ubigeo_distrito.csv
+              (último commit del archivo 5e98222b, 24-ago-2021)
+Archivo       fuentes/catalogo_ubigeo/ubig.csv
+Columnas      inei, departamento, provincia, distrito   traducir el texto de SINPAD a ubigeo
+              latitude, longitude                        ubicar la capital del distrito en su cuenca (fuente 5)
+Descarga      10-nov-2026; re-descarga 23-nov-2026 idéntica
+MD5           1da27ba0f9dc68262bed91466be4718f   (409,857 bytes)
+
+------------------------------------------------------------------------------------------------------
+8. IGP - Índice Costero El Niño (ICEN), serie mensual (referencia)
+------------------------------------------------------------------------------------------------------
+Qué es        Índice oficial ENFEN del Niño costero. No entra en el cálculo del nivel R ni lo lee ningún
+              script del cálculo. Se lista como referencia oficial de la intensidad de los eventos
+              El Niño que el cálculo usa (1983, 1998, 2017, 2023).
+Enlace        http://met.igp.gob.pe/datos/ICEN.txt   (serie oficial; solo HTTP)
+Archivo       No se entrega en fuentes/. descargar_fuentes.js lo baja a igp_icen/ICEN.txt.
+Vigencia      Serie viva.
+
+
+------------------------------------------------------------------------------------------------------
+9. CENEPRED - Plan Multisectorial ante Lluvias 2024-2026: capas de susceptibilidad (ajuste por persona)
+------------------------------------------------------------------------------------------------------
+Qué es        Cartografía pública de CENEPRED (SIGRID) del Plan Multisectorial ante Lluvias 2024-2026.
+              Solo la usa el ajuste por persona (2_ajuste_persona_reest, fases 01, 03, 04 y 05); no entra
+              en el nivel R distrital.
+Enlace        Plataforma SIGRID de CENEPRED (https://sigrid.cenepred.gob.pe). El enlace exacto de descarga
+              de estas capas no quedó registrado en el proceso original.
+Capas y campos
+              mov_masas/susc_mmasa_pp.shp              susceptibilidad a movimientos en masa
+                  V_SMMPP (valor 5 = Muy Alto, 4 = Alto) y N_SMMPP (texto)     1,814,165 polígonos
+              inundacion/susc_inund_pp.shp             susceptibilidad a inundación
+                  peso (5 = Muy Alto, 4 = Alto, 3 = Medio) y N_SInunPP (texto)          4 polígonos
+              distritos_gate/Riesgo_MMasa_Distritos.shp  límites distritales con UBIGEO (formato INEI)
+                  UBIGEO; nodo N3 del cruce (fase 04)                                1,891 polígonos
+MD5           La copia usada está en el entorno del banco y no se conserva aquí. Calcular sobre esa copia
+              el MD5 de cada .shp y .dbf (por ejemplo: certutil -hashfile susc_mmasa_pp.shp MD5) y
+              anotarlo en este apartado.
+
+
+------------------------------------------------------------------------------------------------------
+Insumos sin fuente externa
+------------------------------------------------------------------------------------------------------
+- 1_grado_distrital_v3/codigo/overrides_v3.csv: ajustes de juicio experto por distrito (cuenca o
+  nombre), cada uno con su motivo en la columna motivo.
+
+
+======================================================================================================
+Fuentes internas del ajuste por persona (no abiertas)
+======================================================================================================
+El nivel por persona (mca_bd_reniec_xy_r_reest) parte del nivel R del distrito y lo ajusta con la
+ubicación de cada persona. Usa estas fuentes, que no son públicas:
+
+- API Cliente (Interbank): dirección registrada de cada persona, en texto; actualización diaria.
+  Fuente original E_DW_VIEWS.V_DMDIRECCION_APICLIENTE; copia leída por el proceso
+  d_perm_aws.t_dmdireccion_apicliente.
+- Censo enriquecido (tabla interna): punto (latitud, longitud) e identificador de manzana por persona.
+  e_perm_aws.t_agg_censo_enrich_rsk.
+- RENIEC (padrón, tabla interna): universo de partida y departamento, provincia y distrito del
+  domicilio declarado. e_perm_aws.t_mst_reniec_rsk.
+- Google Geocoding API y Esri ArcGIS: servicios de geocodificación (dirección a coordenada) consultados
+  con la librería geopy. Google es de pago y se usa con credencial del banco.
+- Las capas públicas de CENEPRED que usa el ajuste por persona están en la sección 9.

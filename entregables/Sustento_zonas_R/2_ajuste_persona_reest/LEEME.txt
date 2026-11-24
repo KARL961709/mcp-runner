@@ -1,0 +1,124 @@
+AJUSTE POR PERSONA DEL NIVEL R (REESTRUCTURACION)
+=================================================
+
+QUE PRODUCE
+  mca_bd_reniec_xy_fen_reestructurado.parquet  19 605 777 filas, una por persona RENIEC con X,Y.
+  Se carga como disc_model_owner.mca_bd_reniec_xy_r_reest; d_perm_aws.mca_bd_reniec_xy_r_reest_v2
+  es copia de esa tabla. Campos clave: key_value, r_label (R distrital), R_NIVEL_REEST /
+  R_LABEL_REEST (R ajustado), flg_regimen, ubigeo_formato_inei, ubigeo_formato_reniec.
+
+  Esquema: la tabla desplegada tiene 41 columnas. Incluye flg_particion (SIN_R 8 088 189 /
+  CON_R 11 517 588), que marca de cual de las dos mitades del recalculo original viene la fila
+  (SIN_R = filas que no cruzaban por ubigeo, CON_R = filas que cruzaban mal por ubigeo); no
+  interviene en R y este codigo no la produce. La fase 03 conserva todas las columnas de su
+  entrada, por eso el numero de columnas depende de lo que traigan las extracciones de la fase 02.
+
+INSUMOS
+  Internos (solo en el banco)
+    d_perm_aws.t_dmdireccion_apicliente    direcciones de clientes (fase 1); copia de la fuente original
+                                           E_DW_VIEWS.V_DMDIRECCION_APICLIENTE (actualización diaria)
+    e_perm_aws.t_mst_reniec_rsk            universo RENIEC y domicilio declarado (fases 2 y 4)
+    e_perm_aws.t_agg_censo_enrich_rsk      X,Y del censo para quien no esta en API Cliente (fase 2)
+    Nivel R por distrito (fase 4): 1_grado_distrital_v3/codigo/08_sql_v3.js crea
+      disc_model_owner.grado_elnino_ubigeo_v3; d_perm_aws.grado_elnino_ubigeo_v3_raw es copia de
+      esa tabla. La fase 04 lee un export CSV de la tabla (columnas de _v3_create.sql: cod_ubigeo,
+      departamento, provincia, distrito, cuenca, pacifico, n_eventos, dmg_cuenca, pct_expuesto,
+      score, r_nivel, r_label, patron_evento), no grado_fen_v3.csv.
+  Abiertos (ver FUENTES_ABIERTAS.txt, seccion 9)
+    CENEPRED, Plan Multisectorial ante Lluvias 2024-2026 (SIGRID):
+      susc_mmasa_pp.shp           susceptibilidad a movimiento de masas  (V_SMMPP / N_SMMPP)
+      susc_inund_pp.shp           susceptibilidad a inundacion           (peso / N_SInunPP)
+      Riesgo_MMasa_Distritos.shp  limites distritales con UBIGEO INEI    (UBIGEO), nodo N3
+    peru_dist.geojson             limites distritales INEI (IDDIST, NOMBDIST), control de la fase 1
+    Servicios de geocodificacion: ArcGIS World Geocoding (libre) y Google Geocoding (pago, API key)
+
+ORDEN DE EJECUCION (carpeta codigo/, parametros en codigo/parametros.json)
+  01_extraer_api_cliente.sql     extrae direcciones (prioridad = 1, tipdoc = 1, direccion no vacia)
+  01_geocodificar_api_cliente.py arcgis    limpieza, deduplicacion por clave y ArcGIS
+                                 google    rescate Google de estado_cascada = 'candidato_google'
+                                 fusionar  acepta el rescate si cae en su distrito y es preciso
+  02_universo_reniec.py          API Cliente + Censo; comprueba que no haya key_value repetidos
+                                 ni filas sin coordenada
+                                   bd_reniec_api.parquet      2 020 852  (api_cli)
+                                   bd_censo_xmayor77.parquet  8 099 557  (censo)
+                                   bd_censo_xmenor77.parquet  9 485 368  (censo)
+                                 Las dos extracciones de censo se unen sin distincion; el criterio
+                                 del corte "77" no quedo documentado (consultar a quien hizo la
+                                 extraccion).
+  03_distancia_cenepred.py       dist_ma_m, dist_am_m y marcas 300/500/1000 m
+  04_score_directo_ubigeo.py     r_label distrital por cascada N1 / N2 / N3
+  05_reestructurar_nivel.py      exp25, exp50 y R_NIVEL_REEST
+  comun.py                       funciones compartidas (grilla, normalizacion, parametros)
+  Requisitos: requirements.txt. La fase 3 necesita ~4 GB de RAM.
+
+PRECISION DEL PUNTO (define el regimen)
+  prec_m = radio_final x 1000 (metros). radio_final sale del nivel de geocodificacion:
+    puerta 50, calle 150, via 300, direccion_google 20, calle_google 80, manzana_google 300
+                                                                 -> prec_m <= 300  -> regimen A
+    barrio 500, localidad 5 000, desconocido 8 000               -> prec_m > 300   -> regimen C
+  Censo: prec_m = 9999.99 (precision desconocida)                -> regimen B
+
+REGLAS
+  Grilla           180 m, UTM 18S (EPSG:32718), union de los limites de ambas capas CENEPRED
+  Unificado        MAX(clase inundacion, clase mov. masas); clase = valor CENEPRED - 1
+  dist_ma_m        distancia euclidiana a la celda Muy Alto mas cercana (0 = dentro)
+  exp25 / exp50    fraccion de celdas Muy Alto en ventana de 29 / 57 celdas (+-2.52 / +-5.04 km)
+
+  Cruce del R distrital (ubigeo RENIEC no es INEI; se cruza por nombre normalizado)
+    N1  departamento + provincia + distrito
+    N2  departamento + distrito
+    N3  ubigeo INEI del poligono que contiene el X,Y
+
+  flg_regimen          Quien                     Metrica    Tramo / zona            Ajuste
+  -------------------  ------------------------  ---------  ----------------------  ------
+  A_distancia_fina     api_cli, prec_m <= 300    dist_ma_m  0 (dentro)                +1
+                                                            1 - 360 m                 +1
+                                                            361 - 900 m                0
+                                                            901 - 1500 m              -1
+                                                            1501 - 2500 m             -1
+                                                            > 2500 m                  -2
+                                                            piso: dentro de Muy Alto => nivel minimo R4
+  B_exposicion_2500m   censo                     exp25      misma escala para B y C:
+  C_exposicion_5000m   api_cli, prec_m > 300     exp50      nula (0)                  -1
+                                                            muy baja (0 - 0.05]       -1
+                                                            baja (0.05 - 0.15]         0
+                                                            media (0.15 - 0.35]        0
+                                                            alta (0.35 - 0.60]        +1
+                                                            muy alta (> 0.60)         +1
+  Todos                R_NIVEL_REEST = min(max(R + ajuste, 1), 5); R0 no se mueve
+
+  Cortes de tramo: intervalos (a, b] de pandas.cut. El radio de 2.5 km de la ventana B es la
+  mediana de discrepancia censo vs API Cliente (2.7 km) medida sobre 1 100 591 personas con ambas
+  coordenadas. Los cortes de exposicion se anclan en la exposicion media por nivel R
+  (R1 0.072 ... R5 0.259).
+
+  Limitaciones
+  - Las magnitudes de ajuste (+-1, -2) son criterio experto: no hay variable objetivo (dano o
+    mora post-evento) con la cual calibrarlas.
+  - Las distancias no tienen gate Pacifico (cubren todo el Peru); leerlas junto al R distrital.
+  - r_label mide dano historico (sobre todo inundacion) y la distancia mide cercania a Muy Alto
+    (sobre todo movimiento de masas): son peligros distintos.
+  - En censo la exposicion no es monotona con R (R3 0.281 > R4 0.236): en B solo se sostiene la
+    direccion del ajuste, no su magnitud.
+  - Grilla 180 m: solo marca la celda cuyo centro cae en el poligono; error medio +117 m frente
+    a los poligonos reales, nunca subestima la distancia.
+
+CONTEOS DE LA CORRIDA ENTREGADA
+  api_cli 2 020 852 / censo 17 584 925 / total 19 605 777
+  N1 18 937 700 / N2 66 366 / N3 601 638 / sin cruce 73
+  A 1 447 622 / B 17 584 925 / C 573 230 / R0 congelados 5 480 231 / reestructurados 4 311 576
+  R_LABEL_REEST nulo en 79 filas = 73 SIN_CRUCE + 6 del regimen A sin dist_ma_m (punto fuera de
+  grilla; la fase 3 deja la distancia nula). La fase 5 recorta al borde (celda_recortada) para
+  exp25/exp50, por eso B y C no tienen nulos por grilla.
+
+LO QUE NO SE PUEDE CORRER FUERA DEL BANCO
+  Fases 1, 2 y 4 leen tablas internas. Las fases 3 y 5 solo necesitan las capas CENEPRED y la
+  salida de la fase anterior. Google Geocoding requiere una API key propia en la variable de
+  entorno GOOGLE_GEOCODING_API_KEY.
+
+PASOS SIN CODIGO CONSERVADO
+  - La regla que marca estado_cascada (arcgis_ok / candidato_google / sin_referencia_util /
+    revisar) sobre la salida de ArcGIS, y los niveles barrio (0.5 km) y fuera_de_peru.
+  - El paso de la cascada geocodificada a bd_reniec_api.parquet (cruce con RENIEC, prec_m en
+    metros, nivel_reniec, flg_correspondencia_reniec) y las extracciones bd_censo_xmayor77 /
+    bd_censo_xmenor77. Se ejecutaron en el banco; su resultado es la entrada de la fase 2.
