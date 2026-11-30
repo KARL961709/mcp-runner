@@ -54,13 +54,19 @@ esp AS (
   LEFT JOIN col ON col.table_name = t.table_name
   GROUP BY t.table_name, c.esperada
 ),
-espj AS (
-  SELECT table_name,
-         array_join(array_agg(esperada ORDER BY esperada), ' | ')
-           FILTER (WHERE hay = 1) AS presentes,
-         array_join(array_agg(esperada ORDER BY esperada), ' | ')
-           FILTER (WHERE hay = 0) AS ausentes
+tabs AS (
+  SELECT DISTINCT table_name FROM col
+),
+pres AS (
+  SELECT table_name, array_join(array_agg(esperada ORDER BY esperada), ' | ') AS lista
   FROM esp
+  WHERE hay = 1
+  GROUP BY table_name
+),
+aus AS (
+  SELECT table_name, array_join(array_agg(esperada ORDER BY esperada), ' | ') AS lista
+  FROM esp
+  WHERE hay = 0
   GROUP BY table_name
 ),
 n1 AS (SELECT COUNT(*) AS n FROM d_perm_aws.ds_stk_ree_pp_cal_v2),
@@ -70,13 +76,15 @@ SELECT CONCAT('E1 ', l.table_name) AS bloque,
        l.lista AS detalle
 FROM lst l
 UNION ALL
-SELECT CONCAT('E2 presentes  ', e.table_name), '',
-       COALESCE(e.presentes, 'ninguna de las esperadas')
-FROM espj e
+SELECT CONCAT('E2 presentes  ', t.table_name), '',
+       COALESCE(p.lista, 'ninguna de las esperadas')
+FROM tabs t
+LEFT JOIN pres p ON p.table_name = t.table_name
 UNION ALL
-SELECT CONCAT('E2 ausentes   ', e.table_name), '',
-       COALESCE(e.ausentes, 'ninguna falta')
-FROM espj e
+SELECT CONCAT('E2 ausentes   ', t.table_name), '',
+       COALESCE(a.lista, 'ninguna falta')
+FROM tabs t
+LEFT JOIN aus a ON a.table_name = t.table_name
 UNION ALL
 SELECT 'E3 ds_stk_ree_pp_cal_v2 filas', CAST(n1.n AS VARCHAR), ''
 FROM n1
