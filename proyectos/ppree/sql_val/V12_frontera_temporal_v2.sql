@@ -72,14 +72,14 @@ c11 AS (
 calm AS (
   SELECT CAST(codmes_mrm AS VARCHAR) AS cm, COUNT(*) AS n,
          approx_distinct(CAST(id_value AS VARCHAR)) AS nk
-  FROM disc_model_owner.ds_stk_ree_pp_cal
+  FROM d_perm_aws.ds_stk_ree_pp_cal_v2
   WHERE pd_raw IS NOT NULL
   GROUP BY CAST(codmes_mrm AS VARCHAR)
 ),
 cals AS (
   SELECT CAST(codmes_scr AS VARCHAR) AS cm, COUNT(*) AS n,
          approx_distinct(CAST(id_value AS VARCHAR)) AS nk
-  FROM disc_model_owner.ds_stk_ree_pp_cal
+  FROM d_perm_aws.ds_stk_ree_pp_cal_v2
   WHERE pd_raw IS NOT NULL
   GROUP BY CAST(codmes_scr AS VARCHAR)
 ),
@@ -102,8 +102,8 @@ u AS (
   UNION ALL SELECT 'C pd v5       (anterior)', 3, cm, n, nk FROM p5
   UNION ALL SELECT 'D scr_cal_2023_202610', 4, cm, n, nk FROM c23
   UNION ALL SELECT 'E scr_cal_202611_v2', 5, cm, n, nk FROM c11
-  UNION ALL SELECT 'F ds_stk_ree_pp_cal codmes_mrm', 6, cm, n, nk FROM calm
-  UNION ALL SELECT 'G ds_stk_ree_pp_cal codmes_scr', 7, cm, n, nk FROM cals
+  UNION ALL SELECT 'F ds_stk_ree_pp_cal_v2 codmes_mrm', 6, cm, n, nk FROM calm
+  UNION ALL SELECT 'G ds_stk_ree_pp_cal_v2 codmes_scr', 7, cm, n, nk FROM cals
   UNION ALL SELECT 'H macro porc_ipc (senda incluida)', 8, cm, n, nk FROM mac
   UNION ALL SELECT 'I segmento rtd numcarga 1', 9, cm, n, nk FROM seg
 ),
