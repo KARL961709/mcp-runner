@@ -1,7 +1,7 @@
--- 03 t_mst_bcrp_rsk en cada esquema visible: columnas por entorno (d, a, e) y si la copia ya existe en disc_model_owner
-select c.table_schema, c.table_name, count(*) as n_columnas,
-sum(case when c.column_name in ('porc_ipc', 'mto_idx_precios_ipc_hc3r') then 1 else 0 end) as n_usadas_calibracion
-from information_schema.columns c
-where c.table_name like 't_mst_bcrp%'
-group by 1, 2
-order by 1, 2
+-- 03 t_mst_bcrp_rsk por entorno y si la copia ya existe en disc_model_owner
+select table_schema, count(*) as n_columnas
+from information_schema.columns
+where table_name = 't_mst_bcrp_rsk'
+and table_schema in ('e_perm_aws', 'd_perm_aws', 'a_perm_aws', 'disc_model_owner')
+group by 1
+order by 1
