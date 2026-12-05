@@ -26,7 +26,7 @@ WITH t AS (
         OR COALESCE(flg_sld_ree_u6m, -99999)   = 1
       THEN 0 ELSE 1
     END AS flg_clean_nuevo
-  FROM disc_model_owner.ENR_TB_ORIG_PP_RET_g6_vc_TB1
+  FROM d_perm_aws.ENR_TB_ORIG_PP_RET_g6_vc_TB1
   WHERE tip_doc = '1'
     AND duplicado = 1
 ),
@@ -40,7 +40,7 @@ b AS (
       WHEN d.target_12m IS NOT NULL THEN '2_fit'
       ELSE '3_reciente'
     END AS ventana
-  FROM disc_model_owner.ds_adm_pp_cdpp_cal d
+  FROM d_perm_aws.ds_adm_pp_cdpp_cal d
   LEFT JOIN t
     ON  t.codmes_v = d.CODMES
     AND t.tip_doc  = d.tip_doc
