@@ -2,6 +2,9 @@
 -- u01_dirty 202610 (el ft se congela en u02): flg_dirty_tc / flg_dirty_pp por producto (MISMA logica validada).
 --   Driver: disc_riesgos.scr_vcbankv3_repro_opt_ (prob_model, poda p_codmes=202610). TC: clasif/castigo(u24m)/refin(u6m)/reest/judicial(u24m)/bancarizado(u12m)/GH-convenio/edad.
 --   PP: clasif>CPP (RCC a m-2). EC = all-clean. Ventana RCC 202409-202610. Rezago m-2 (origen=202610 -> m-2=202608).
+--   AVISO 2026-12-05: flg_dirty_pp de este SQL esta INCOMPLETO (solo clasif). El dirty PP lleva 8 filtros a m-2
+--   y el delta dirty se re-estima con ese flag: entregables/flujo_calibracion_referencia/LEEME_PARA_IA.md 5b.
+--   TC: GH/convenio ya no son dirty (decision 2026-12-05).
 -- ============================================================================
 CREATE TABLE disc_model_owner.scr_vcadmbnk_final_rsk_cal_2610_dirty
 WITH (format = 'PARQUET', write_compression = 'SNAPPY', partitioned_by = ARRAY['codmes']) AS

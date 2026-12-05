@@ -1,4 +1,7 @@
 -- 02 inference t_cal_vcadmbnk_rsk
+--    flg_clean_01 = TC, flg_clean_02 = PP ('0' dirty, '1' resto). NO copiar el dirty PP vigente
+--    (flg_dirty_pp = solo clasificacion > CPP): esta INCOMPLETO. Usar los 8 filtros a m-2 de
+--    LEEME_PARA_IA.md 5b y re-estimar el delta dirty del pkl con ese mismo flag.
 with
 tiempo as (
    select '{codmes}' as t,

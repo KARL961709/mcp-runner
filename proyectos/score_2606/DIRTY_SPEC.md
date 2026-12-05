@@ -1,5 +1,11 @@
 # Spec dirty por producto (replicar flg_clean desplegado para 14M, a m-2)
 
+> **AVISO 2026-12-05: esta spec y `sql_prod/u01_dirty_<mes>.sql` quedan atras de la regla vigente.**
+> - PP: el SQL usa SOLO clasif>CPP. El dirty PP es '0' si se cumple cualquiera de 8 filtros a m-2, y el dirty le gana al 99: GH y SALDO_PP van a '1' solo si no hay filtro.
+> - TC: GH/convenio ya NO son dirty.
+> - El delta dirty se re-estima con el flag nuevo.
+> - Regla completa: `entregables/flujo_calibracion_referencia/LEEME_PARA_IA.md` seccion 5b. Implementacion validada en el banco: `proyectos/ppvc/sql_flgclean_altas/h01_create.sql`.
+
 Regla del usuario: **identificar dirty (= flg_clean=0 desplegado, por producto) -> coefs dirty; todo lo demas -> clean.**
 codmes tabla = mes de alta = mes de score. Flags de origen a **codmes-2**. Ventanas cierran en codmes-2.
 Fuente RCC: e_perm_aws.t_fact_report_rcc_rsk (>=201901) UNION d_perm_aws (201701-201812).

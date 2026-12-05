@@ -52,6 +52,13 @@ Cuatro zips armados desde `Documents\2026\GDM\Calibración\New`: los mismos proy
 
 ## Observaciones (no cambian lo desplegado)
 
+- **Dirty incompleto (2026-12-05): hay que considerar más filtros para determinar el dirty.**
+  - **Universo VC 2610:** el dirty de PP (`u01_dirty_2610.sql`, `flg_dirty_pp`) usa solo la clasificación mayor a CPP. Un cliente con castigo, judicial, refinanciado o sin bancarización recibe el delta clean.
+  - **Proyecto PP:** su `flg_clean` sale de la cascada del Recibido, donde las categorías que miran después del alta (INSUFICIENTE y otras) tapan a los dirty del historial.
+  - **TC:** todavía marca como dirty a garantía hipotecaria y convenio.
+  - La regla completa (8 filtros a m-2 en PP) y la re-estimación del delta dirty están en `entregables/flujo_calibracion_referencia/LEEME_PARA_IA.md` §5b.
+  - Los zips no se tocaron: siguen siendo la copia byte a byte de lo desplegado.
+
 - **CSV de cortes desactualizado.** `TCNOBANK/ENTREGA_TCNB/Reportes/puntos_corte_final.csv` dice `969 | 933 | 909 | 897 | 873`. Es una salida anterior (19:31) al json elegido (21:35) del mismo dia. No es lo desplegado.
 - **Alternativa de 7 grupos no desplegada.** `Programas/sql/grupo_score_pit_fusionado.sql` tiene los cortes `976 | 932 | 883 | 819 | 739 | 701`. No aparece en ningun SQL de produccion ni de QA.
 - **Comentario desactualizado.** La cabecera de `80_scr_univ_t0x.sql` todavia dice que el grupo viaja en `grupo_cal`, pero desde 6fdf8ed ya no.
