@@ -383,3 +383,19 @@ entregables/Artefactos_MLOps_CPPIBKREN_CALIBRADO/**/*.pyc
 # Cero dato de cliente. Repo PRIVADO. Un push no se deshace.
 !entregables/calibracion_mlops/
 !entregables/calibracion_mlops/calibracion_mlops_20261204.zip
+
+
+# --- calibracion_proyectos (2026-12-04): PP VC, EC VC, TC VC y TC No Bank SIN DATOS (zip por proyecto
+# + VERIFICACION.md). Copias byte a byte del zip original MENOS: parquet/npy, salidas de Athena, .git,
+# los 2 archivos de nodos TCNB (KEY_VALUE+TIP_DOC fila a fila) y 3 zips anidados con parquet; cada zip
+# trae MANIFIESTO_SIN_DATOS.md. Verificado ANTES del push leyendo los zips finales (y los 2 zips anidados
+# que quedan en TCNB): key_value/tip_doc/cif_key solo como nombres de columna; numeros de 8 digitos
+# sueltos = fechas, bytes del manifiesto o conteos mensuales (~22-25M); notebooks = importancia/SHAP/
+# metricas; HTML Plotly agregados (max 33 elementos); pkl/cbm = modelos. Trazabilidad SQL desplegado vs
+# parametros en VERIFICACION.md. Cero dato de cliente. Repo PRIVADO. Un push no se deshace.
+!entregables/calibracion_proyectos/
+!entregables/calibracion_proyectos/VERIFICACION.md
+!entregables/calibracion_proyectos/PP_VC_sin_datos_20261204.zip
+!entregables/calibracion_proyectos/EC_VC_sin_datos_20261204.zip
+!entregables/calibracion_proyectos/TC_VC_sin_datos_20261204.zip
+!entregables/calibracion_proyectos/TCNOBANK_sin_datos_20261204.zip
