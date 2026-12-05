@@ -372,3 +372,14 @@ entregables/Artefactos_MLOps_CPPIBKREN_CALIBRADO/**/*.pyc
 #     (sin datos: solo logica). Sin datos de personas ni del banco.
 !entregables/Sustento_zonas_R/
 !entregables/Sustento_zonas_R/**
+
+# --- calibracion_mlops (2026-12-04): instalable del skill calibracion_mlops para otra PC
+# (skill + 2 subagentes + references + template MLOps f4480da + instalar.py con MANIFIESTO.sha256).
+# Codigo, documentacion y template; el ejemplo REE solo trae datos SINTETICOS (sembrado.py).
+# Verificado ANTES del push leyendo el zip: 0 id_value / cif_key / id_hash; key_value y tip_doc
+# solo como nombres de columna; los hashes de 64 chars son sha256 de archivos (MANIFIESTO); los
+# numeros de 12 digitos son cuentas AWS en nombres de bucket (ya en el repo, s3_v3/queries).
+# Los 4 xlsx son las plantillas [modelo] del template (sin numeros de 8+ digitos).
+# Cero dato de cliente. Repo PRIVADO. Un push no se deshace.
+!entregables/calibracion_mlops/
+!entregables/calibracion_mlops/calibracion_mlops_20261204.zip
