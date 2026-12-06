@@ -1,0 +1,270 @@
+================================================================================================
+ TCNOBANK - FILTROS DE LA POBLACION OBJETIVO
+ Lista, fuente, cobertura y materialidad
+================================================================================================
+ PO           : e_perm_aws.ds_flg_admtcnobk1_rsk   columna dsc_flg_malo_12m
+ Fecha        : 2026-08-12
+ Filtros      : 20 exclusiones + 2 clases de target = 22, en orden de evaluacion
+
+ MATERIALIDAD  (share sobre el universo)
+   ALTA      >= 1 %          MEDIA     0.1 - 1 %       BAJA   0.01 - 0.1 %
+   MARGINAL  < 0.01 %        NULA      0 registros
+
+ CIFRAS       : query 05_waterfall_actual.sql, 2026-08-12.
+                Universo 5,637,188 filas / 40 meses (202305-202608).
+                Salen de la tabla DERIVADA. Miden el peso RELATIVO de cada filtro,
+                no son prediccion de la base reconstruida desde el RCC.
+ COBERTURA    : primer y ultimo mes con dato en la fuente (lotes R4-R6, 2026-08-12).
+
+
+================================================================================================
+ EXCLUSIONES
+================================================================================================
+
+ 01  EDAD                                                            MATERIALIDAD: ALTA
+     regla      flg_edad = 0     edad fuera del rango 21-75
+     fuente     e_perm_aws.t_mst_reniec_rsk     campo fec_nacimiento
+     cobertura  toda la serie    foto sin particion, pero fec_nacimiento no cambia
+     medido     131,797                2.338 %
+
+ 02  BANCARIZADOS U12M                                               MATERIALIDAD: ALTA
+     regla      flg_banc_u12m = 1     sld_bank > 0 en M-13 .. M-2
+                sld_bank = cuentas 81*923, 720506, 14 + (1,3,4,5,6), 81 + (302,925)
+                con tipo_credito IN ('11','12','13'), mas 81 + (302,925) con tipo_credito '99'
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     4,269,481             75.738 %
+
+ 03  CASTIGADOS EN EL ORIGEN                                         MATERIALIDAD: BAJA
+     regla      flg_cast_0m = 1     monto_cast > 0 en el mes del alta
+                monto_cast = cuentas 81 + (302,925)
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     1,637                  0.029 %
+
+ 04  JUDICIAL EN EL ORIGEN                                           MATERIALIDAD: MARGINAL
+     regla      flg_sld_jud_0m = 1     sld_jud > 0 en el mes del alta
+                sld_jud = cuentas 14 + 6, con cod_clasificacion_deudor <> '8'
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     102                    0.002 %
+
+ 05  REFINANCIADOS EN EL ORIGEN                                      MATERIALIDAD: MARGINAL
+     regla      flg_sld_ref_0m = 1     sld_ref > 0 en el mes del alta
+                sld_ref = cuentas 14 + 4, y 1405/1406 con posicion 7-8 = '19'
+                con cod_clasificacion_deudor <> '8'
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     196                    0.003 %
+
+ 06  RESTRUCTURADOS EN EL ORIGEN                                     MATERIALIDAD: NULA
+     regla      flg_sld_ree_0m = 1     sld_ree > 0 en el mes del alta
+                sld_ree = cuentas 14 + 3, y 1405/1406 con posicion 7-8 = '22'
+                con cod_clasificacion_deudor <> '8'
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     0                      0.000 %     no dispara en 40 meses
+
+ 07  MALOS EN EL ORIGEN                                              MATERIALIDAD: MARGINAL
+     regla      flg_malos_origen = 1     dm_tc > 0 en el mes del alta
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     116                    0.002 %
+
+ 08  CASTIGADOS U24M                                                 MATERIALIDAD: ALTA
+     regla      flg_cast_u24m = 1     monto_cast > 0 en M-25 .. M-2
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     68,847                 1.221 %
+
+ 09  JUDICIAL U24M                                                   MATERIALIDAD: BAJA
+     regla      flg_sld_jud_u24m = 1     sld_jud > 0 en M-25 .. M-2
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     866                    0.015 %
+
+ 10  REFINANCIADOS U6M                                               MATERIALIDAD: MARGINAL
+     regla      flg_sld_ref_u6m = 1     sld_ref > 0 en M-7 .. M-2
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     268                    0.005 %
+
+ 11  MAYOR CPP PREVIO AL ALTA                                        MATERIALIDAD: MARGINAL
+     regla      flg_mayor_cpp_u1m = 1     cod_clasificacion_deudor IN ('2','3','4') en M-1
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     218                    0.004 %
+
+ 12  GARANTIA HIPOTECARIA Y CONVENIO                                 MATERIALIDAD: BAJA
+     regla      flg_garant_hip = 1     cons_salgarhip > 0
+                flg_convenio = 1       cons_salprestnorevconv > 0 o cons_salprestrevconv > 0
+                                       o cons_salpresconvob > 0
+                solo aplica si sbs_value IS NOT NULL
+     fuente     e_perm_aws.t_consolidado_rsk     cruza por sbs_value
+                e_perm_aws.t_mst_ctarcc_rsk      provee el sbs_value
+     cobertura  201701 - 202606
+     medido     2,910                  0.052 %
+
+ 13  FRAUDE                                                          MATERIALIDAD: BAJA
+     regla      flg_fraude = 1     cliente presente en la maestra de fraude
+     fuente     e_perm_aws.t_mst_fraude_rsk
+     cobertura  202106 - 202606          sin fuente antes de 202106
+     medido     741                    0.013 %
+
+ 14  ENTIDADES                                                       MATERIALIDAD: ALTA
+     regla      flg_entidades = 0     emisor distinto de BBVA, Interbank, Falabella,
+                                      BCP y Scotiabank
+                codigos 00006, 00002, 00142, 00001, 00004
+     fuente     d_perm_aws.t_fact_report_rcc_rsk     cod_instit_financiera
+                e_perm_aws.t_dim_inst_fin_rsk        nombre de la entidad
+     cobertura  201712 - 202606
+     medido     264,924                4.700 %
+
+ 15  SWAPS U12M                                                      MATERIALIDAD: NULA
+     regla      flg_swap_u12m = 1     facilidad SWAP ejecutada en M-12 .. M-1
+     fuente     e_perm_aws.t_cob_facilidades_ejecutadas     cruza por codunicocli
+                e_perm_aws.t_mst_ctaibk_rsk                 provee el codunicocli
+     cobertura  202201 - 202608          sin fuente antes de 202201
+     medido     0                      0.000 %     la fuente es IBK y la poblacion
+                                                   no tiene relacion IBK previa
+
+ 16  UNCASHED                                                        MATERIALIDAD: MEDIA
+     regla      missing_12 = 12     los 12 meses futuros sin saldo TC observado
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     23,691                 0.420 %
+
+ 17  INSUFICIENTE                                                    MATERIALIDAD: ALTA
+     regla      missing_12 > 6     mas de 6 de los 12 meses futuros sin observar
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     216,839                3.847 %
+
+ 18  INDETERMINADO                                                   MATERIALIDAD: MEDIA
+     regla      max_dm_tc_12m entre 9 y 60 dias
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     41,913                 0.744 %
+
+ 19  SWAPS P12M                                                      MATERIALIDAD: BAJA
+     regla      flg_swap_12m = 1     facilidad SWAP ejecutada en M+1 .. M+12
+     fuente     e_perm_aws.t_cob_facilidades_ejecutadas
+                d_perm_aws.t_gdp_rcc_ppe     swap inferido para el resto del sistema
+     cobertura  202201 - 202608          t_gdp_rcc_ppe: 1 sola particion (202606)
+     medido     667                    0.012 %
+
+ 20  REPRO P12M                                                      MATERIALIDAD: MARGINAL
+     regla      flg_repro_12m = 1     REPROGRAMACION ejecutada en M+1 .. M+12
+                                      tipo LLUVIAS, UNILATERAL_LLUVIAS o SOCIAL
+                mas repro INFERIDA: clasificacion normal en 202211, distrito en la lista
+                de ~300 zonas de emergencia, variacion de saldo 0.9-1.1, sin refinanciado
+                en 6 meses, y mora que pasa de mayor a cero
+     fuente     e_perm_aws.t_cob_facilidades_ejecutadas     repro IBK
+                e_perm_aws.t_ubigeo_hist                    distrito, para la inferida
+     cobertura  202201 - 202608     repro IBK
+                202001 - 202607     ubigeo
+                la condicion de 202211 es fija: antes de 202212 seria informacion futura
+     medido     235                    0.004 %
+
+
+================================================================================================
+ CLASES DE TARGET
+================================================================================================
+
+ 21  MALO
+     regla      max_dm_tc_12m > 60
+                O castigo, judicial, refinanciado o reestructurado en M+1 .. M+12
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     63,437                 1.125 %
+
+ 22  BUENO
+     regla      resto de la cascada     implica max_dm_tc_12m <= 8
+     fuente     d_perm_aws.t_fact_report_rcc_rsk
+     cobertura  201712 - 202606
+     medido     548,303                9.727 %
+
+     base BUENO + MALO ......  611,740
+     RD = MALO / (BUENO + MALO) = 10.37 %
+
+
+================================================================================================
+ DEFINICION DE dm_tc     (la usan los filtros 07, 18, 21 y 22)
+================================================================================================
+
+ Mora de tarjeta, sobre dos ramas de cuenta:
+
+   RAMA A    substr(cuenta,1,2) = '14'   Y   tipo_credito IN ('11','12')
+             Y la cuenta esta en estos codigos:
+               posiciones 4-10   1030201  5030201  6030201  1030202  5030202  6030202
+                                 1030209  5030209  6030209  5031902  1030203  5030203
+                                 6030203  1030613  4030613  5030613  6030613  5031908
+                                 6031908  5031998  6031998
+               posiciones 4-8    10304  40304  50304  60304  40302
+                                 10308  40308  50308  60308
+
+   RAMA B    substr(cuenta,1,2) = '81'   Y   substr(cuenta,4,3) = '923'     linea de TC
+
+
+================================================================================================
+ RESUMEN DE MATERIALIDAD
+================================================================================================
+
+   #  FILTRO                                    n              %        MATERIALIDAD
+  --  ----------------------------------  -----------    ---------      ------------
+  02  BANCARIZADOS U12M                     4,269,481      75.738 %     ALTA
+  14  ENTIDADES                               264,924       4.700 %     ALTA
+  17  INSUFICIENTE                            216,839       3.847 %     ALTA
+  01  EDAD                                    131,797       2.338 %     ALTA
+  08  CASTIGADOS U24M                          68,847       1.221 %     ALTA
+  18  INDETERMINADO                            41,913       0.744 %     MEDIA
+  16  UNCASHED                                 23,691       0.420 %     MEDIA
+  12  GARANTIA HIPOTECARIA Y CONVENIO           2,910       0.052 %     BAJA
+  03  CASTIGADOS EN EL ORIGEN                   1,637       0.029 %     BAJA
+  09  JUDICIAL U24M                               866       0.015 %     BAJA
+  13  FRAUDE                                      741       0.013 %     BAJA
+  19  SWAPS P12M                                  667       0.012 %     BAJA
+  10  REFINANCIADOS U6M                           268       0.005 %     MARGINAL
+  11  MAYOR CPP PREVIO AL ALTA                    218       0.004 %     MARGINAL
+  20  REPRO P12M                                  235       0.004 %     MARGINAL
+  05  REFINANCIADOS EN EL ORIGEN                  196       0.003 %     MARGINAL
+  07  MALOS EN EL ORIGEN                          116       0.002 %     MARGINAL
+  04  JUDICIAL EN EL ORIGEN                       102       0.002 %     MARGINAL
+  06  RESTRUCTURADOS EN EL ORIGEN                   0       0.000 %     NULA
+  15  SWAPS U12M                                    0       0.000 %     NULA
+  --  ----------------------------------  -----------    ---------
+      total excluido                        5,025,448      89.148 %
+  21  MALO                                     63,437       1.125 %
+  22  BUENO                                   548,303       9.727 %
+  --  ----------------------------------  -----------    ---------
+      UNIVERSO                              5,637,188     100.000 %
+
+   Los 5 filtros de materialidad ALTA se llevan el 87.843 % del universo.
+   Los 8 de materialidad MARGINAL o NULA suman 1,135 registros: 0.020 %.
+
+
+================================================================================================
+ COBERTURA DE FUENTES     (medido)
+================================================================================================
+
+ FUENTE                                        DESDE    HASTA    FILTROS QUE ALIMENTA
+ --------------------------------------------  -------  -------  --------------------------------
+ d_perm_aws.t_fact_report_rcc_rsk              201712   202606   02 03 04 05 06 07 08 09 10 11
+                                                                 14 16 17 18 21 22
+ e_perm_aws.t_consolidado_rsk                  201701   202606   12
+ e_perm_aws.t_ubigeo_hist                      202001   202607   20
+ e_perm_aws.t_mst_fraude_rsk                   202106   202606   13
+ e_perm_aws.t_cob_facilidades_ejecutadas       202201   202608   15 19 20
+ d_perm_aws.t_gdp_rcc_ppe                      202606   202606   19
+ e_perm_aws.t_mst_reniec_rsk                   foto              01
+ e_perm_aws.t_mst_ctarcc_rsk                   foto              12
+ e_perm_aws.t_mst_ctaibk_rsk                   foto              15 19 20
+ e_perm_aws.t_dim_inst_fin_rsk                 foto              14
+
+ El RCC alimenta 16 de los 22. Su cobertura fija la ventana de toda la serie.
+ La metadata declara particiones desde 201405, pero 201412, 201512 y 201612
+ devolvieron cero filas. 201712 es el primer mes con dato confirmado.
+
+================================================================================================
+ FIN
+================================================================================================

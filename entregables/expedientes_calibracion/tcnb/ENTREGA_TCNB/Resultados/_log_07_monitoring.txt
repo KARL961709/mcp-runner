@@ -1,0 +1,5 @@
+07 Monitoring TC No Bancarizado | Z1=103,656 | RD=10.7780% | PD_pit=9.7743% | EC=+0.1027 VERDE | Gini pit=0.5382 ree=0.5216 | Brier=0.086537 | ECE=0.0100
+  N1      RD=5.3133% PD=5.3475% EC=-0.0064 J=PASS VERDE n=18,802
+  N2      RD=8.3861% PD=7.5549% EC=+0.1100 J=FAIL VERDE n=30,014
+  N3      RD=13.9606% PD=12.5067% EC=+0.1163 J=FAIL VERDE n=54,840
+  export: monitoring.json

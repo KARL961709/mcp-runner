@@ -1,0 +1,13 @@
+============================================================
+  09b — EXCEL RESUMEN MENSUAL TC No Bancarizado
+============================================================
+Loaded: 143,298 obs, 39 meses
+  Sheet GLOBAL: 39 rows, 38 cols
+  Sheet nodo_final: 39 rows, 107 cols
+  Sheet seg_arq_salud: 35 rows, 212 cols
+
+Export: C:\Users\CARLOS\Documents\2026\GDM\Calibración\New\TCNOBANK\ENTREGA_TCNB\Reportes\resumen_mensual_TC No Bancarizado.xlsx
+
+============================================================
+  09b COMPLETADO — EXCEL RESUMEN MENSUAL TC No Bancarizado
+============================================================

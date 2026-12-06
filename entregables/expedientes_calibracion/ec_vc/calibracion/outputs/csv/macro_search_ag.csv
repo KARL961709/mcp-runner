@@ -1,0 +1,1900 @@
+ticker,familia,nombre,transf,lag,aporta,signo,n
+PN38058GM,Empleo / ingresos,PEA Ocupada - Por TamaÃ±o de Empresa - D,dev12,1,0.638,-1,55
+PN38058GM,Empleo / ingresos,PEA Ocupada - Por TamaÃ±o de Empresa - D,dev12,0,0.635,-1,55
+PN38081AM,Actividad / PBI,PBI Desestacionalizado - Promedio mÃ³vil,dev12,0,0.61,-1,55
+PN38081AM,Actividad / PBI,PBI Desestacionalizado - Promedio mÃ³vil,dev12,1,0.603,-1,55
+PN38050GM,Empleo / ingresos,PEA,dev12,1,0.585,-1,55
+PN38058GM,Empleo / ingresos,PEA Ocupada - Por TamaÃ±o de Empresa - D,dev12,2,0.572,-1,55
+PN01773AM,Actividad / PBI,PBI Desestacionalizado - mensual,dev12,2,0.572,-1,55
+PN01773AM,Actividad / PBI,PBI Desestacionalizado - mensual,dev12,1,0.563,-1,55
+PN01773AM,Actividad / PBI,PBI Desestacionalizado - mensual,dev12,0,0.558,-1,55
+PN38050GM,Empleo / ingresos,PEA,dev12,2,0.557,-1,55
+PN38081AM,Actividad / PBI,PBI Desestacionalizado - Promedio mÃ³vil,dev12,2,0.555,-1,55
+PN38050GM,Empleo / ingresos,PEA,dev12,0,0.548,-1,55
+PN38055GM,Empleo / ingresos,PEA Ocupada - Por CategorÃ­a Ocupacional,dev12,1,0.53,-1,55
+PN38069GM,Empleo / ingresos,Coeficiente de OcupaciÃ³n,dev12,0,0.508,-1,55
+PN38060GM,Empleo / ingresos,PEA Ocupada - Por TamaÃ±o de Empresa - D,dev12,2,0.497,1,55
+PN38051GM,Empleo / ingresos,PEA Ocupada,dev12,0,0.493,-1,55
+PN38069GM,Empleo / ingresos,Coeficiente de OcupaciÃ³n,dev12,1,0.489,-1,55
+PN38051GM,Empleo / ingresos,PEA Ocupada,dev12,1,0.488,-1,55
+PN38055GM,Empleo / ingresos,PEA Ocupada - Por CategorÃ­a Ocupacional,dev12,2,0.48,-1,55
+PN38070GM,Empleo / ingresos,Ingreso Mensual,dev12,2,0.47,1,55
+PD41414AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Manufact,dev12,0,0.47,-1,55
+PN37644AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,0,0.468,-1,55
+PN02044AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.468,-1,55
+PD41415AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,0,0.467,-1,55
+PN37670AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,2,0.466,-1,55
+PN02070AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.466,-1,55
+PN38055GM,Empleo / ingresos,PEA Ocupada - Por CategorÃ­a Ocupacional,dev12,0,0.464,-1,55
+PN38060GM,Empleo / ingresos,PEA Ocupada - Por TamaÃ±o de Empresa - D,dev12,1,0.453,1,55
+PN38070GM,Empleo / ingresos,Ingreso Mensual,dev12,1,0.453,1,55
+PN37644AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,1,0.447,-1,55
+PN02044AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.447,-1,55
+PN38070GM,Empleo / ingresos,Ingreso Mensual,dev12,0,0.445,1,55
+PN00193MM,Tipo de cambio,Liquidez Total a Tipo de Cambio Corrient,dev12,2,0.439,-1,55
+PN38053GM,Empleo / ingresos,PEA Ocupada - Por Edad - 25 a 44 aÃ±os,dev12,0,0.437,-1,55
+PD41415AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,1,0.434,-1,55
+PD41415AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,2,0.434,-1,55
+PN38053GM,Empleo / ingresos,PEA Ocupada - Por Edad - 25 a 44 aÃ±os,dev12,1,0.434,-1,55
+PN02041AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.43,-1,55
+PN37641AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,0,0.43,-1,55
+PD38043AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,2,0.424,-1,55
+PN38060GM,Empleo / ingresos,PEA Ocupada - Por TamaÃ±o de Empresa - D,dev12,0,0.416,1,55
+PN00193MM,Tipo de cambio,Liquidez Total a Tipo de Cambio Corrient,dev12,1,0.408,-1,55
+PN37670AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,1,0.404,-1,55
+PN02070AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.404,-1,55
+PN00196MM,Tipo de cambio,Liquidez Total a Tipo de Cambio Constant,dev12,2,0.403,-1,55
+PN01259PM,Tipo de cambio,Multilateral,dev12,0,0.401,-1,55
+PD38044AM,Expectativas / confianza,Ãndice de la situaciÃ³n actual del nego,dev12,0,0.4,-1,55
+PN02041AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.397,-1,55
+PN37641AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,1,0.397,-1,55
+PN37644AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,2,0.395,-1,55
+PN02044AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.395,-1,55
+PD38048AM,Expectativas / confianza,Expectativa de PBI a 12 meses,dev12,2,0.392,-1,55
+PN37641AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,2,0.39,-1,55
+PN02041AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.39,-1,55
+PN01849AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Industrial - O,dev12,1,0.39,1,55
+PN01244PM,Tipo de cambio,DÃ³lar Canadiense (Can$),dev12,0,0.388,-1,55
+PN02070AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.387,-1,55
+PN37670AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,0,0.387,-1,55
+PN01259PM,Tipo de cambio,Multilateral,dev12,1,0.386,-1,55
+PN38062GM,Empleo / ingresos,PEA Subempleada,dev12,2,0.382,-1,55
+PD41406AM,Expectativas / confianza,SituaciÃ³n actual del negocio - MinerÃ­a,dev12,0,0.381,-1,55
+PD38044AM,Expectativas / confianza,Ãndice de la situaciÃ³n actual del nego,dev12,1,0.381,-1,55
+PN02064AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.378,-1,55
+PN37664AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.378,-1,55
+PD41414AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Manufact,dev12,1,0.377,-1,55
+PN37666AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,2,0.376,-1,55
+PD41406AM,Expectativas / confianza,SituaciÃ³n actual del negocio - MinerÃ­a,dev12,1,0.369,-1,55
+PN01228XM,Tipo de cambio,Yuan Chino,dev12,2,0.369,1,55
+PN00193MM,Tipo de cambio,Liquidez Total a Tipo de Cambio Corrient,dev12,0,0.367,-1,55
+PN01942AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.365,-1,55
+PD41410AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.364,-1,55
+PN02066AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.362,-1,55
+PN38057GM,Empleo / ingresos,PEA Ocupada - Por CategorÃ­a Ocupacional,dev12,2,0.361,-1,55
+PD41411AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.36,-1,55
+PN01259PM,Tipo de cambio,Multilateral,dev12,2,0.36,-1,55
+PN01652XM,Commodities,Cobre - LME (Â¢US$ por libras),dev12,0,0.359,-1,55
+PD41406AM,Expectativas / confianza,SituaciÃ³n actual del negocio - MinerÃ­a,dev12,2,0.358,-1,55
+PD38048AM,Expectativas / confianza,Expectativa de PBI a 12 meses,dev12,1,0.356,-1,55
+PN01240PM,Tipo de cambio,Yuan Chino,dev12,0,0.353,-1,55
+PN38946BM,Actividad / PBI,MinerÃ­a - Oro,dev12,2,0.353,-1,55
+PN00196MM,Tipo de cambio,Liquidez Total a Tipo de Cambio Constant,dev12,1,0.352,-1,55
+PN37666AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,1,0.352,-1,55
+PN01244PM,Tipo de cambio,DÃ³lar Canadiense (Can$),dev12,1,0.352,-1,55
+PD41410AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.351,-1,55
+PD41410AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.349,-1,55
+PN01228XM,Tipo de cambio,Yuan Chino,dev12,1,0.349,1,55
+PN38053GM,Empleo / ingresos,PEA Ocupada - Por Edad - 25 a 44 aÃ±os,dev12,2,0.349,-1,55
+PN02048AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,2,0.348,-1,55
+PN01241PM,Tipo de cambio,Peso Colombiano ($),dev12,2,0.348,-1,55
+PN38057GM,Empleo / ingresos,PEA Ocupada - Por CategorÃ­a Ocupacional,dev12,1,0.345,-1,55
+PN01799AM,Actividad / PBI,Pecuario,dev12,0,0.344,-1,55
+PN01715AM,Actividad / PBI,Agropecuario - Pecuario,dev12,0,0.344,-1,55
+PN02066AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.34,-1,55
+PN01228XM,Tipo de cambio,Yuan Chino,dev12,0,0.34,1,55
+PN37668AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,2,0.339,-1,55
+PN02068AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.339,-1,55
+PN01652XM,Commodities,Cobre - LME (Â¢US$ por libras),dev12,1,0.338,-1,55
+PD41404AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.336,-1,55
+PD38043AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,1,0.336,-1,55
+PD38041AM,Expectativas / confianza,Ãndice de venta respecto al mes anterio,dev12,2,0.331,-1,55
+PN37626AM,Actividad / PBI,Manufactura no primaria,dev12,2,0.331,-1,55
+PD38044AM,Expectativas / confianza,Ãndice de la situaciÃ³n actual del nego,dev12,2,0.328,-1,55
+PN38051GM,Empleo / ingresos,PEA Ocupada,dev12,2,0.326,-1,55
+PN01241PM,Tipo de cambio,Peso Colombiano ($),dev12,1,0.325,-1,55
+PN38062GM,Empleo / ingresos,PEA Subempleada,dev12,1,0.324,-1,55
+PN01240PM,Tipo de cambio,Yuan Chino,dev12,1,0.322,-1,55
+PD38043AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,0,0.322,-1,55
+PN01849AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Industrial - O,dev12,0,0.32,1,55
+PN38069GM,Empleo / ingresos,Coeficiente de OcupaciÃ³n,dev12,2,0.319,-1,55
+PN02028AM,Actividad / PBI,Manufactura no Primaria,dev12,2,0.315,-1,55
+PN01764AM,Actividad / PBI,Manufactura - Manufactura no Primaria,dev12,2,0.315,-1,55
+PN37648AM,Actividad / PBI,Manufactura no primaria - Madera y muebl,dev12,2,0.313,-1,55
+PN38057GM,Empleo / ingresos,PEA Ocupada - Por CategorÃ­a Ocupacional,dev12,0,0.312,-1,55
+PN37666AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,0,0.312,-1,55
+PN02064AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.311,-1,55
+PN37664AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.311,-1,55
+PD38046AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,2,0.308,-1,55
+PD41431AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,2,0.307,-1,55
+PD39770AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,2,0.307,-1,55
+PD41414AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Manufact,dev12,2,0.307,-1,55
+PN09529TM,Tipo de cambio,Saldo Forwards - Saldo neto - Total,dev12,2,0.306,-1,55
+PD39764AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,2,0.306,-1,55
+PN02066AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.305,-1,55
+PD38047AM,Expectativas / confianza,Ãndice de expectativas de la demanda a ,dev12,2,0.304,-1,55
+PN01254PM,Tipo de cambio,Promedio,dev12,0,0.303,-1,55
+PD41408AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,2,0.303,-1,55
+PN01244PM,Tipo de cambio,DÃ³lar Canadiense (Can$),dev12,2,0.303,-1,55
+PN37663AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.3,-1,55
+PD41411AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.3,-1,55
+PN01942AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.3,-1,55
+PN02063AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.3,-1,55
+PN09529TM,Tipo de cambio,Saldo Forwards - Saldo neto - Total,dev12,1,0.299,-1,55
+PN01240PM,Tipo de cambio,Yuan Chino,dev12,2,0.298,-1,55
+PD38048AM,Expectativas / confianza,Expectativa de PBI a 12 meses,dev12,0,0.298,-1,55
+PN01652XM,Commodities,Cobre - LME (Â¢US$ por libras),dev12,2,0.295,-1,55
+PN02048AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,1,0.295,-1,55
+PN01726AM,Actividad / PBI,Otros Servicios,dev12,0,0.293,-1,55
+PN00196MM,Tipo de cambio,Liquidez Total a Tipo de Cambio Constant,dev12,0,0.293,-1,55
+PN37626AM,Actividad / PBI,Manufactura no primaria,dev12,1,0.289,-1,55
+PN02064AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.288,-1,55
+PN37664AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.288,-1,55
+PN37675AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,2,0.287,-1,55
+PN02075AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.287,-1,55
+PN01254PM,Tipo de cambio,Promedio,dev12,1,0.287,-1,55
+PN38946BM,Actividad / PBI,MinerÃ­a - Oro,dev12,1,0.287,-1,55
+PD41411AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.287,-1,55
+PD41402AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.285,-1,55
+PD41431AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,1,0.283,-1,55
+PD39787AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,2,0.283,-1,55
+PD39790AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,2,0.282,-1,55
+PD39762AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.282,-1,55
+PN02050AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,2,0.281,-1,55
+PN37650AM,Actividad / PBI,Manufactura no primaria - Madera y muebl,dev12,2,0.281,-1,55
+PN37679AM,Actividad / PBI,Total,dev12,2,0.28,-1,55
+PN01769AM,Actividad / PBI,Derechos de ImportaciÃ³n y Otros Impuest,dev12,2,0.279,-1,55
+PN38052GM,Empleo / ingresos,PEA Ocupada - Por Edad - 14 a 24 aÃ±os,dev12,0,0.277,-1,55
+PN01903AM,Actividad / PBI,Procesadores de Recursos Primarios - Pro,dev12,0,0.277,-1,55
+PN01909AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.276,-1,55
+PN01265PM,Tipo de cambio,Colombia,dev12,2,0.276,-1,55
+PN01238PM,Tipo de cambio,Libra Esterlina (Â£),dev12,2,0.276,-1,55
+PN01727AM,Actividad / PBI,Derechos de ImportaciÃ³n y Otros Impuest,dev12,0,0.275,-1,55
+PD39768AM,Expectativas / confianza,Ãndice de producciÃ³n respecto al mes a,dev12,0,0.274,-1,55
+PN01655XM,Commodities,Plata - H. Harman (US$ por onzas troy),dev12,2,0.273,-1,55
+PN07147NM,Expectativas / confianza,Encaje exigible - Encaje Exigible / TOSE,dev12,2,0.273,1,55
+PN01226XM,Tipo de cambio,Libra Esterlina (Â£),dev12,2,0.272,-1,55
+PN01238PM,Tipo de cambio,Libra Esterlina (Â£),dev12,1,0.272,-1,55
+PD39770AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,0,0.272,-1,55
+PN38052GM,Empleo / ingresos,PEA Ocupada - Por Edad - 14 a 24 aÃ±os,dev12,1,0.272,-1,55
+PN01238PM,Tipo de cambio,Libra Esterlina (Â£),dev12,0,0.272,-1,55
+PN01254PM,Tipo de cambio,Promedio,dev12,2,0.271,-1,55
+PD41404AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.27,-1,55
+PN37668AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,1,0.268,-1,55
+PN02068AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.268,-1,55
+PN37640AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,0,0.267,-1,55
+PN37675AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,1,0.267,-1,55
+PN02075AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.267,-1,55
+PN37626AM,Actividad / PBI,Manufactura no primaria,dev12,0,0.265,-1,55
+PN01261PM,Tipo de cambio,Multilateral,dev12,2,0.264,-1,55
+PN01877AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Plata (Kilogramos),dev12,2,0.264,-1,55
+PN02028AM,Actividad / PBI,Manufactura no Primaria,dev12,1,0.263,-1,55
+PN01764AM,Actividad / PBI,Manufactura - Manufactura no Primaria,dev12,1,0.263,-1,55
+PD39770AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,1,0.262,-1,55
+PN37648AM,Actividad / PBI,Manufactura no primaria - Madera y muebl,dev12,1,0.261,-1,55
+PN09529TM,Tipo de cambio,Saldo Forwards - Saldo neto - Total,dev12,0,0.26,-1,55
+PN01265PM,Tipo de cambio,Colombia,dev12,1,0.259,-1,55
+PN38062GM,Empleo / ingresos,PEA Subempleada,dev12,0,0.259,-1,55
+PN38946BM,Actividad / PBI,MinerÃ­a - Oro,dev12,0,0.258,-1,55
+PD41434AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.258,-1,55
+PN01241PM,Tipo de cambio,Peso Colombiano ($),dev12,0,0.256,-1,55
+PN01732AM,Actividad / PBI,Indicador de Demanda Interna,dev12,0,0.255,-1,55
+PN09565TM,Tipo de cambio,Saldo de Swaps - Compras - Total,dev12,0,0.254,-1,55
+PN14204AM,Actividad / PBI,Indicador de Demanda Interna sin inventa,dev12,0,0.254,-1,55
+PN01727AM,Actividad / PBI,Derechos de ImportaciÃ³n y Otros Impuest,dev12,1,0.252,-1,55
+PN02075AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.252,-1,55
+PN37675AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,0,0.252,-1,55
+PN01929AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,1,0.252,-1,55
+PN14204AM,Actividad / PBI,Indicador de Demanda Interna sin inventa,dev12,1,0.251,-1,55
+PD38041AM,Expectativas / confianza,Ãndice de venta respecto al mes anterio,dev12,1,0.251,-1,55
+PD39768AM,Expectativas / confianza,Ãndice de producciÃ³n respecto al mes a,dev12,2,0.25,-1,55
+PD41426AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.248,-1,55
+PN01256PM,Tipo de cambio,Promedio (var% 12 meses),dev12,2,0.246,-1,55
+PD39790AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,1,0.245,-1,55
+PN01730AM,Actividad / PBI,Sectores no Primarios,dev12,0,0.245,-1,55
+PN37679AM,Actividad / PBI,Total,dev12,1,0.245,-1,55
+PN01726AM,Actividad / PBI,Otros Servicios,dev12,1,0.245,-1,55
+PN01769AM,Actividad / PBI,Derechos de ImportaciÃ³n y Otros Impuest,dev12,1,0.244,-1,55
+PN01732AM,Actividad / PBI,Indicador de Demanda Interna,dev12,1,0.244,-1,55
+PN01909AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.244,-1,55
+PN37650AM,Actividad / PBI,Manufactura no primaria - Madera y muebl,dev12,1,0.24,-1,55
+PD38047AM,Expectativas / confianza,Ãndice de expectativas de la demanda a ,dev12,1,0.24,-1,55
+PN02050AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,1,0.24,-1,55
+PN01664XM,Commodities,Aceite Soya - EEUU (US$ por toneladas),dev12,0,0.239,-1,55
+PN37640AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,1,0.239,-1,55
+PN02063AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.238,-1,55
+PN01251PM,Tipo de cambio,Bilateral,dev12,0,0.238,-1,55
+PD39764AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,1,0.238,-1,55
+PN37663AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.238,-1,55
+PN01655XM,Commodities,Plata - H. Harman (US$ por onzas troy),dev12,1,0.238,-1,55
+PD39762AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.237,-1,55
+PN02040AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.237,-1,55
+PN01728AM,Actividad / PBI,PBI,dev12,0,0.236,-1,55
+PN01226XM,Tipo de cambio,Libra Esterlina (Â£),dev12,1,0.235,-1,55
+PN38962BM,Actividad / PBI,Manufactura no primaria - Productos de c,dev12,0,0.235,-1,55
+PD41408AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,1,0.234,-1,55
+PD39762AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.234,-1,55
+PD39786AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,2,0.234,-1,55
+PN01764AM,Actividad / PBI,Manufactura - Manufactura no Primaria,dev12,0,0.233,-1,55
+PN02072AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.233,-1,55
+PN02028AM,Actividad / PBI,Manufactura no Primaria,dev12,0,0.233,-1,55
+PN02048AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,0,0.231,-1,55
+PN38968BM,Actividad / PBI,Manufactura no primaria - Productos lÃ¡c,dev12,0,0.231,1,55
+PN01653XM,Commodities,EstaÃ±o - LME (Â¢US$ por libras),dev12,0,0.231,-1,55
+PN01942AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.231,-1,55
+PD41434AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.231,-1,55
+PD39769AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,2,0.23,-1,55
+PN01261PM,Tipo de cambio,Multilateral,dev12,1,0.228,-1,55
+PD39768AM,Expectativas / confianza,Ãndice de producciÃ³n respecto al mes a,dev12,1,0.227,-1,55
+PD38046AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,1,0.227,-1,55
+PN01877AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Plata (Kilogramos),dev12,1,0.227,-1,55
+PN01232XM,Tipo de cambio,DEG por un USD,dev12,2,0.226,1,55
+PD39765AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.225,-1,55
+PD41434AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.224,-1,55
+PN07147NM,Expectativas / confianza,Encaje exigible - Encaje Exigible / TOSE,dev12,1,0.223,1,55
+PN01730AM,Actividad / PBI,Sectores no Primarios,dev12,1,0.223,-1,55
+PN01929AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,0,0.223,-1,55
+PN01235PM,Tipo de cambio,Euro (E),dev12,2,0.222,-1,55
+PD41431AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,0,0.221,-1,55
+PN01236PM,Tipo de cambio,Yen  (Â¥),dev12,2,0.221,-1,55
+PD41402AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.218,-1,55
+PN01657XM,Commodities,Zinc - LME (Â¢US$ por libras),dev12,0,0.217,-1,55
+PD38041AM,Expectativas / confianza,Ãndice de venta respecto al mes anterio,dev12,0,0.217,-1,55
+PN09566TM,Tipo de cambio,Saldo de Swaps - Ventas - Con Entrega,dev12,0,0.217,-1,55
+PD41400AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,2,0.217,-1,55
+PN01728AM,Actividad / PBI,PBI,dev12,1,0.216,-1,55
+PN37663AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.215,-1,55
+PN01266PM,Tipo de cambio,Ecuador,dev12,0,0.215,-1,55
+PN02079AM,Actividad / PBI,Total,dev12,2,0.215,-1,55
+PD41404AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.215,-1,55
+PN01762AM,Actividad / PBI,Manufactura,dev12,2,0.215,-1,55
+PN02063AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.215,-1,55
+PN14204AM,Actividad / PBI,Indicador de Demanda Interna sin inventa,dev12,2,0.213,-1,55
+PN01253PM,Tipo de cambio,Bilateral,dev12,2,0.212,-1,55
+PD39790AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,0,0.212,-1,55
+PN01727AM,Actividad / PBI,Derechos de ImportaciÃ³n y Otros Impuest,dev12,2,0.21,-1,55
+PN01799AM,Actividad / PBI,Pecuario,dev12,1,0.21,-1,55
+PN01715AM,Actividad / PBI,Agropecuario - Pecuario,dev12,1,0.21,-1,55
+PD39764AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,0,0.209,-1,55
+PN37679AM,Actividad / PBI,Total,dev12,0,0.209,-1,55
+PN01720AM,Actividad / PBI,Manufactura,dev12,0,0.209,-1,55
+PN01655XM,Commodities,Plata - H. Harman (US$ por onzas troy),dev12,0,0.207,-1,55
+PN01929AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,2,0.207,-1,55
+PN01253PM,Tipo de cambio,Bilateral,dev12,1,0.207,-1,55
+PD38047AM,Expectativas / confianza,Ãndice de expectativas de la demanda a ,dev12,0,0.207,-1,55
+PN09566TM,Tipo de cambio,Saldo de Swaps - Ventas - Con Entrega,dev12,1,0.206,-1,55
+PN07213NM,Expectativas / confianza,Ratio de liquidez promedio (%) - Confian,dev12,2,0.205,-1,55
+PN01722AM,Actividad / PBI,Manufactura - Manufactura no Primaria,dev12,0,0.205,-1,55
+PN02040AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.205,-1,55
+PD41430AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Comercio,dev12,1,0.205,-1,55
+PN38065GM,Empleo / ingresos,Tasa de Desempleo (%) - Por GÃ©nero - Mu,dev12,2,0.205,-1,55
+PN38949BM,Actividad / PBI,MinerÃ­a - Hierro,dev12,2,0.205,-1,55
+PN39524FM,Actividad / PBI,Resultado econÃ³mico (Acumulado 12 meses,dev12,2,0.204,1,55
+PN01256PM,Tipo de cambio,Promedio (var% 12 meses),dev12,1,0.204,-1,55
+PN01253PM,Tipo de cambio,Bilateral,dev12,0,0.203,-1,55
+PN01653XM,Commodities,EstaÃ±o - LME (Â¢US$ por libras),dev12,1,0.203,-1,55
+PD41402AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.203,-1,55
+PN38962BM,Actividad / PBI,Manufactura no primaria - Productos de c,dev12,1,0.201,-1,55
+PN01769AM,Actividad / PBI,Derechos de ImportaciÃ³n y Otros Impuest,dev12,0,0.201,-1,55
+PN02072AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.201,-1,55
+PN37650AM,Actividad / PBI,Manufactura no primaria - Madera y muebl,dev12,0,0.201,-1,55
+PN01226XM,Tipo de cambio,Libra Esterlina (Â£),dev12,0,0.201,-1,55
+PN02050AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,0,0.201,-1,55
+PN01720AM,Actividad / PBI,Manufactura,dev12,1,0.2,-1,55
+PN01947AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.2,-1,55
+PN01229XM,Tipo de cambio,Peso Colombiano ($),dev12,2,0.2,1,55
+PN01958AM,Actividad / PBI,Manufactura No Primaria - Servicios Indu,dev12,0,0.199,-1,55
+PN01657XM,Commodities,Zinc - LME (Â¢US$ por libras),dev12,1,0.199,-1,55
+PN14206AM,Actividad / PBI,Indicador de Demanda Interna sin inventa,dev12,2,0.198,-1,55
+PN38052GM,Empleo / ingresos,PEA Ocupada - Por Edad - 14 a 24 aÃ±os,dev12,2,0.197,-1,55
+PN01236PM,Tipo de cambio,Yen  (Â¥),dev12,1,0.197,-1,55
+PN01235PM,Tipo de cambio,Euro (E),dev12,1,0.197,-1,55
+PN01953AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.197,-1,55
+PN07247NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE I -,dev12,0,0.196,-1,55
+PN07346NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE II ,dev12,0,0.196,-1,55
+PN07412NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE III,dev12,0,0.196,-1,55
+PN09563TM,Tipo de cambio,Saldo de Swaps - Compras - Con Entrega,dev12,0,0.196,-1,55
+PN07544NM,Expectativas / confianza,Encaje exigible - Exigible - Confianza S,dev12,0,0.196,-1,55
+PN01265PM,Tipo de cambio,Colombia,dev12,0,0.196,-1,55
+PD41430AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Comercio,dev12,0,0.196,-1,55
+PN09528TM,Tipo de cambio,Saldo Forwards - Saldo neto - Sin Entreg,dev12,2,0.195,-1,55
+PN37640AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,2,0.195,-1,55
+PN01732AM,Actividad / PBI,Indicador de Demanda Interna,dev12,2,0.195,-1,55
+PN07412NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE III,dev12,1,0.194,-1,55
+PN07346NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE II ,dev12,1,0.194,-1,55
+PN07247NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE I -,dev12,1,0.194,-1,55
+PN07544NM,Expectativas / confianza,Encaje exigible - Exigible - Confianza S,dev12,1,0.194,-1,55
+PD41430AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Comercio,dev12,2,0.194,-1,55
+PN02068AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.194,-1,55
+PN37668AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,0,0.194,-1,55
+PD39760AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,2,0.193,-1,55
+PD41408AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,0,0.193,-1,55
+PN38961BM,Actividad / PBI,Manufactura no primaria - Textiles,dev12,0,0.193,-1,55
+PN01261PM,Tipo de cambio,Multilateral,dev12,0,0.193,-1,55
+PD41405AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.192,-1,55
+PN01923AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.192,-1,55
+PN02065AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.192,-1,55
+PN37665AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.192,-1,55
+PD39780AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.192,-1,55
+PN37648AM,Actividad / PBI,Manufactura no primaria - Madera y muebl,dev12,0,0.19,-1,55
+PN01722AM,Actividad / PBI,Manufactura - Manufactura no Primaria,dev12,1,0.19,-1,55
+PN01660XM,Commodities,PetrÃ³leo - WTI (US$ por barriles),dev12,0,0.189,-1,55
+PN01762AM,Actividad / PBI,Manufactura,dev12,1,0.186,-1,55
+PN02079AM,Actividad / PBI,Total,dev12,1,0.186,-1,55
+PN02043AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.186,-1,55
+PN37643AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,0,0.186,-1,55
+PN38972BM,Actividad / PBI,Total,dev12,2,0.186,-1,55
+PN37669AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,0,0.185,-1,55
+PN02069AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.185,-1,55
+PD38046AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,0,0.184,-1,55
+PN37671AM,Actividad / PBI,Manufactura no primaria - Industria del ,dev12,1,0.184,-1,55
+PN02071AM,Actividad / PBI,Manufactura No Primaria - Industria del ,dev12,1,0.184,-1,55
+PN01654XM,Commodities,Oro - LME (US$ por onzas troy),dev12,2,0.184,-1,55
+PN31882GM,Empleo / ingresos,Puestos de trabajo en el sector formal p,dev12,0,0.184,-1,55
+PN09530TM,Tipo de cambio,Forwards Pactados - Compras - Con Entreg,dev12,2,0.184,1,55
+PN01251PM,Tipo de cambio,Bilateral,dev12,1,0.184,-1,55
+PN07445NM,Expectativas / confianza,Fondos de encaje - Caja - Confianza S.A.,dev12,2,0.183,-1,55
+PN38054GM,Empleo / ingresos,PEA Ocupada - Por Edad - 45 a mÃ¡s aÃ±os,dev12,0,0.183,-1,55
+PN01236PM,Tipo de cambio,Yen  (Â¥),dev12,0,0.182,-1,55
+PN01909AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.182,-1,55
+PN37669AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,1,0.182,-1,55
+PN02069AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.182,-1,55
+PN01266PM,Tipo de cambio,Ecuador,dev12,1,0.181,-1,55
+PN09528TM,Tipo de cambio,Saldo Forwards - Saldo neto - Sin Entreg,dev12,1,0.181,-1,55
+PN09566TM,Tipo de cambio,Saldo de Swaps - Ventas - Con Entrega,dev12,2,0.18,-1,55
+PD41426AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.18,-1,55
+PN01664XM,Commodities,Aceite Soya - EEUU (US$ por toneladas),dev12,1,0.18,-1,55
+PD39769AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,1,0.18,-1,55
+PD41403AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.18,-1,55
+PN07213NM,Expectativas / confianza,Ratio de liquidez promedio (%) - Confian,dev12,1,0.18,-1,55
+PN01726AM,Actividad / PBI,Otros Servicios,dev12,2,0.179,-1,55
+PN07412NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE III,dev12,2,0.178,-1,55
+PN01235PM,Tipo de cambio,Euro (E),dev12,0,0.178,-1,55
+PN07346NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE II ,dev12,2,0.178,-1,55
+PN07544NM,Expectativas / confianza,Encaje exigible - Exigible - Confianza S,dev12,2,0.178,-1,55
+PN01914AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.178,-1,55
+PN07247NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE I -,dev12,2,0.178,-1,55
+PD41439AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,1,0.177,-1,55
+PD41439AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,2,0.177,-1,55
+PN01774AM,Actividad / PBI,Indicador de Demanda Interna,dev12,2,0.177,-1,55
+PN01662XM,Commodities,MaÃ­z - EEUU (US$ por toneladas),dev12,0,0.176,-1,55
+PN01953AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.176,-1,55
+PN01730AM,Actividad / PBI,Sectores no Primarios,dev12,2,0.175,-1,55
+PN02045AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.175,-1,55
+PN37645AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,1,0.175,-1,55
+PN01923AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.175,-1,55
+PN01232XM,Tipo de cambio,DEG por un USD,dev12,1,0.174,1,55
+PD39787AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,1,0.174,-1,55
+PN07147NM,Expectativas / confianza,Encaje exigible - Encaje Exigible / TOSE,dev12,0,0.174,1,55
+PN37645AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,0,0.173,-1,55
+PD39769AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,0,0.173,-1,55
+PN02045AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.173,-1,55
+PN01653XM,Commodities,EstaÃ±o - LME (Â¢US$ por libras),dev12,2,0.173,-1,55
+PN01223XM,Tipo de cambio,Euro (E),dev12,2,0.172,-1,55
+PD41424AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,2,0.171,-1,55
+PN02046AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.171,-1,55
+PN37646AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,2,0.171,-1,55
+PN37658AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.17,-1,55
+PN38949BM,Actividad / PBI,MinerÃ­a - Hierro,dev12,1,0.17,-1,55
+PN02058AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.17,-1,55
+PN01657XM,Commodities,Zinc - LME (Â¢US$ por libras),dev12,2,0.169,-1,55
+PN01256PM,Tipo de cambio,Promedio (var% 12 meses),dev12,0,0.169,-1,55
+PN02069AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.168,-1,55
+PN01728AM,Actividad / PBI,PBI,dev12,2,0.168,-1,55
+PD41407AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,0,0.168,-1,55
+PN37669AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,2,0.168,-1,55
+PN31884GM,Empleo / ingresos,Ingresos promedio del sector formal tota,dev12,0,0.166,-1,55
+PN09536TM,Tipo de cambio,Forwards Vencidos - Compras - Con Entreg,dev12,2,0.166,1,55
+PN01947AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.166,-1,55
+PD38045AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.166,-1,55
+PN01952AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.166,-1,55
+PN37671AM,Actividad / PBI,Manufactura no primaria - Industria del ,dev12,2,0.165,-1,55
+PN38972BM,Actividad / PBI,Total,dev12,1,0.165,-1,55
+PN02071AM,Actividad / PBI,Manufactura No Primaria - Industria del ,dev12,2,0.165,-1,55
+PD41403AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.165,-1,55
+PN37646AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,1,0.164,-1,55
+PN07081NM,Expectativas / confianza,Encaje exigible - Exigible - Confianza S,dev12,2,0.164,1,55
+PN02056AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.164,-1,55
+PN02046AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.164,-1,55
+PN01931AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.164,-1,55
+PD39789AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.163,-1,55
+PN01218PM,Tipo de cambio,Bancario - Venta,dev12,0,0.163,-1,55
+PN38953BM,Actividad / PBI,MinerÃ­a - Fosfatos de calcio,dev12,2,0.163,1,55
+PN01219PM,Tipo de cambio,Bancario - Promedio,dev12,0,0.162,-1,55
+PN38961BM,Actividad / PBI,Manufactura no primaria - Textiles,dev12,1,0.162,-1,55
+PN01903AM,Actividad / PBI,Procesadores de Recursos Primarios - Pro,dev12,1,0.162,-1,55
+PN14206AM,Actividad / PBI,Indicador de Demanda Interna sin inventa,dev12,1,0.161,-1,55
+PN01923AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.161,-1,55
+PD39767AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,2,0.161,-1,55
+PD39761AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,2,0.161,-1,55
+PN38944BM,Actividad / PBI,MinerÃ­a,dev12,2,0.161,-1,55
+PN09565TM,Tipo de cambio,Saldo de Swaps - Compras - Total,dev12,1,0.16,-1,55
+PN01217PM,Tipo de cambio,Bancario - Compra,dev12,0,0.16,-1,55
+PN01229XM,Tipo de cambio,Peso Colombiano ($),dev12,1,0.16,1,55
+PD41428AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.16,-1,55
+PN01914AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.159,-1,55
+PN07081NM,Expectativas / confianza,Encaje exigible - Exigible - Confianza S,dev12,1,0.159,1,55
+PN38054GM,Empleo / ingresos,PEA Ocupada - Por Edad - 45 a mÃ¡s aÃ±os,dev12,1,0.159,-1,55
+PN02040AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.158,-1,55
+PN37656AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.158,-1,55
+PN01931AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.158,-1,55
+PN01877AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Plata (Kilogramos),dev12,0,0.157,-1,55
+PD41407AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,2,0.157,-1,55
+PN07081NM,Expectativas / confianza,Encaje exigible - Exigible - Confianza S,dev12,0,0.154,1,55
+PN01931AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.154,-1,55
+PD39763AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.154,-1,55
+PN01720AM,Actividad / PBI,Manufactura,dev12,2,0.153,-1,55
+PN37671AM,Actividad / PBI,Manufactura no primaria - Industria del ,dev12,0,0.152,-1,55
+PN38065GM,Empleo / ingresos,Tasa de Desempleo (%) - Por GÃ©nero - Mu,dev12,1,0.152,-1,55
+PN02071AM,Actividad / PBI,Manufactura No Primaria - Industria del ,dev12,0,0.152,-1,55
+PN38947BM,Actividad / PBI,MinerÃ­a - Zinc,dev12,1,0.152,-1,55
+PN38962BM,Actividad / PBI,Manufactura no primaria - Productos de c,dev12,2,0.152,-1,55
+PN02072AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.152,-1,55
+PN01689PM,Commodities,Precio Techo - MaÃ­z,dev12,2,0.152,1,55
+PD41407AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,1,0.151,-1,55
+PN37658AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.151,-1,55
+PN01665XM,Commodities,Fr. Soya - EEUU (US$ por toneladas),dev12,0,0.151,-1,55
+PD41412AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.151,-1,55
+PN02058AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.151,-1,55
+PD41412AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.15,-1,55
+PN01654XM,Commodities,Oro - LME (US$ por onzas troy),dev12,1,0.15,-1,55
+PD39751AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.15,-1,55
+PD41403AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.15,-1,55
+PN01762AM,Actividad / PBI,Manufactura,dev12,0,0.149,-1,55
+PN07213NM,Expectativas / confianza,Ratio de liquidez promedio (%) - Confian,dev12,0,0.149,-1,55
+PN02079AM,Actividad / PBI,Total,dev12,0,0.149,-1,55
+PN09563TM,Tipo de cambio,Saldo de Swaps - Compras - Con Entrega,dev12,1,0.149,-1,55
+PN31884GM,Empleo / ingresos,Ingresos promedio del sector formal tota,dev12,1,0.149,-1,55
+PD39786AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,1,0.148,-1,55
+PD39765AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.148,-1,55
+PN38947BM,Actividad / PBI,MinerÃ­a - Zinc,dev12,0,0.148,-1,55
+PN38966BM,Actividad / PBI,Manufactura no primaria - JoyerÃ­a,dev12,2,0.148,-1,55
+PN01722AM,Actividad / PBI,Manufactura - Manufactura no Primaria,dev12,2,0.148,-1,55
+PN01958AM,Actividad / PBI,Manufactura No Primaria - Servicios Indu,dev12,1,0.147,-1,55
+PD41439AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,0,0.147,-1,55
+PD39788AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.146,-1,55
+PN01952AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.146,-1,55
+PN01723AM,Actividad / PBI,Electricidad y Agua,dev12,0,0.146,-1,55
+PN37665AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.145,-1,55
+PN02065AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.145,-1,55
+PN01266PM,Tipo de cambio,Ecuador,dev12,2,0.145,-1,55
+PN01944AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.143,-1,55
+PN01772AM,Actividad / PBI,Sectores no Primarios,dev12,2,0.143,-1,55
+PN01774AM,Actividad / PBI,Indicador de Demanda Interna,dev12,1,0.143,-1,55
+PN01849AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Industrial - O,dev12,2,0.143,1,55
+PN06850NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE I -,dev12,2,0.142,-1,55
+PN01944AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.142,-1,55
+PN06949NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE II ,dev12,2,0.142,-1,55
+PN09528TM,Tipo de cambio,Saldo Forwards - Saldo neto - Sin Entreg,dev12,0,0.141,-1,55
+PN02045AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.14,-1,55
+PN37645AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,2,0.14,-1,55
+PN01950AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.139,-1,55
+PD41400AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,0,0.139,-1,55
+PN01693PM,Commodities,Precio Piso - MaÃ­z,dev12,2,0.139,1,55
+PN01209PM,Tipo de cambio,Bancario - Venta,dev12,0,0.138,-1,55
+PN07048NM,Expectativas / confianza,Fondos de encaje - Total - Confianza S.A,dev12,2,0.137,1,55
+PN01210PM,Tipo de cambio,Bancario - Promedio,dev12,0,0.137,-1,55
+PN07445NM,Expectativas / confianza,Fondos de encaje - Caja - Confianza S.A.,dev12,1,0.137,-1,55
+PN01234PM,Tipo de cambio,DÃ³lar Americano (US$),dev12,0,0.137,-1,55
+PN38972BM,Actividad / PBI,Total,dev12,0,0.136,-1,55
+PN01208PM,Tipo de cambio,Bancario - Compra,dev12,0,0.136,-1,55
+PN02043AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.135,-1,55
+PD39760AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,1,0.135,-1,55
+PN01950AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.135,-1,55
+PN37643AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,1,0.135,-1,55
+PD41412AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.135,-1,55
+PN01248PM,Tipo de cambio,Promedio del Sistema Bancario - var% 12 ,dev12,2,0.135,-1,55
+PN07048NM,Expectativas / confianza,Fondos de encaje - Total - Confianza S.A,dev12,1,0.135,1,55
+PN01874AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - EstaÃ±o (miles de t,dev12,2,0.134,-1,55
+PN01232XM,Tipo de cambio,DEG por un USD,dev12,0,0.134,1,55
+PN01660XM,Commodities,PetrÃ³leo - WTI (US$ por barriles),dev12,1,0.134,-1,55
+PD41400AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,1,0.134,-1,55
+PN01953AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.134,-1,55
+PD39782AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,2,0.134,-1,55
+PN38942BM,Actividad / PBI,Pesca - Colas de langostinos,dev12,0,0.133,-1,55
+PN01251PM,Tipo de cambio,Bilateral,dev12,2,0.133,-1,55
+PN01693PM,Commodities,Precio Piso - MaÃ­z,dev12,1,0.133,1,55
+PN38944BM,Actividad / PBI,MinerÃ­a,dev12,1,0.133,-1,55
+PN07015NM,Expectativas / confianza,Fondos de encaje - Cuenta Corriente BCRP,dev12,0,0.133,1,55
+PN07048NM,Expectativas / confianza,Fondos de encaje - Total - Confianza S.A,dev12,0,0.132,1,55
+PN01933AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.132,-1,55
+PN39524FM,Actividad / PBI,Resultado econÃ³mico (Acumulado 12 meses,dev12,1,0.132,1,55
+PN01224XM,Tipo de cambio,Yen (Â¥),dev12,2,0.131,1,55
+PN01243PM,Tipo de cambio,Franco Suizo ($),dev12,2,0.131,-1,55
+PN38947BM,Actividad / PBI,MinerÃ­a - Zinc,dev12,2,0.131,-1,55
+PN01654XM,Commodities,Oro - LME (US$ por onzas troy),dev12,0,0.131,-1,55
+PN01927AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.131,-1,55
+PN38953BM,Actividad / PBI,MinerÃ­a - Fosfatos de calcio,dev12,1,0.13,1,55
+PN02034AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.13,-1,55
+PN37633AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.13,-1,55
+PN37665AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.129,-1,55
+PN01935AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.129,-1,55
+PN02065AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.129,-1,55
+PN09518TM,Tipo de cambio,Forwards vencidos - Ventas - Con Entrega,dev12,0,0.129,-1,55
+PN09521TM,Tipo de cambio,Saldo Forwards - Compras - Con Entrega,dev12,0,0.128,-1,55
+PD41426AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.128,-1,55
+PN09557TM,Tipo de cambio,Swaps Vencidos - Compras - Con Entrega,dev12,2,0.128,1,55
+PN09530TM,Tipo de cambio,Forwards Pactados - Compras - Con Entreg,dev12,1,0.127,1,55
+PD39780AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.127,-1,55
+PN09536TM,Tipo de cambio,Forwards Vencidos - Compras - Con Entreg,dev12,1,0.127,1,55
+PN01218PM,Tipo de cambio,Bancario - Venta,dev12,1,0.127,-1,55
+PN01725AM,Actividad / PBI,Comercio,dev12,0,0.127,-1,55
+PN01933AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.127,-1,55
+PN09547TM,Tipo de cambio,Saldo de Forwards - Ventas - Total,dev12,2,0.126,1,55
+PN01884AM,Actividad / PBI,Hidrocarburos - Gas Natural (millones de,dev12,0,0.126,1,55
+PN01770AM,Actividad / PBI,PBI,dev12,2,0.126,-1,55
+PN38949BM,Actividad / PBI,MinerÃ­a - Hierro,dev12,0,0.126,-1,55
+PN01219PM,Tipo de cambio,Bancario - Promedio,dev12,1,0.126,-1,55
+PN09536TM,Tipo de cambio,Forwards Vencidos - Compras - Con Entreg,dev12,0,0.125,1,55
+PD39787AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,0,0.125,-1,55
+PN38951BM,Actividad / PBI,MinerÃ­a - EstaÃ±o,dev12,2,0.124,-1,55
+PN01217PM,Tipo de cambio,Bancario - Compra,dev12,1,0.124,-1,55
+PN01665XM,Commodities,Fr. Soya - EEUU (US$ por toneladas),dev12,1,0.124,-1,55
+PD41432AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,2,0.124,-1,55
+PN01936AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.123,-1,55
+PD41436AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.123,-1,55
+PN37658AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.123,-1,55
+PN01693PM,Commodities,Precio Piso - MaÃ­z,dev12,0,0.123,1,55
+PN38951BM,Actividad / PBI,MinerÃ­a - EstaÃ±o,dev12,1,0.123,-1,55
+PN02058AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.123,-1,55
+PN01936AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.123,-1,55
+PN01723AM,Actividad / PBI,Electricidad y Agua,dev12,1,0.122,-1,55
+PN01915AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.122,-1,55
+PN01689PM,Commodities,Precio Techo - MaÃ­z,dev12,1,0.122,1,55
+PD39781AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.122,-1,55
+PD41413AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.122,-1,55
+PN01944AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.122,-1,55
+PN01799AM,Actividad / PBI,Pecuario,dev12,2,0.121,-1,55
+PN38961BM,Actividad / PBI,Manufactura no primaria - Textiles,dev12,2,0.121,-1,55
+PD39794AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,2,0.121,-1,55
+PN01715AM,Actividad / PBI,Agropecuario - Pecuario,dev12,2,0.121,-1,55
+PD41422AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Construc,dev12,1,0.12,-1,55
+PD39761AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,1,0.119,-1,55
+PN38059GM,Empleo / ingresos,PEA Ocupada - Por TamaÃ±o de Empresa - D,dev12,2,0.119,1,55
+PN01725AM,Actividad / PBI,Comercio,dev12,1,0.119,-1,55
+PN09518TM,Tipo de cambio,Forwards vencidos - Ventas - Con Entrega,dev12,1,0.119,-1,55
+PN02056AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.119,-1,55
+PN38951BM,Actividad / PBI,MinerÃ­a - EstaÃ±o,dev12,0,0.118,-1,55
+PN01248PM,Tipo de cambio,Promedio del Sistema Bancario - var% 12 ,dev12,1,0.118,-1,55
+PD39788AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.118,-1,55
+PN37646AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,0,0.118,-1,55
+PN02046AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.118,-1,55
+PD39761AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,0,0.117,-1,55
+PN02073AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.117,-1,55
+PN09564TM,Tipo de cambio,Saldo de Swaps - Compras - Sin Entrega,dev12,0,0.117,-1,55
+PN01651XM,Commodities,CafÃ© - Otr. S. ArÃ¡b. (US$ por tonelada,dev12,0,0.117,-1,55
+PN37673AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,2,0.117,-1,55
+PN01933AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.117,-1,55
+PN01911AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.116,-1,55
+PN01954AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.116,-1,55
+PN01223XM,Tipo de cambio,Euro (E),dev12,1,0.116,-1,55
+PN38959BM,Actividad / PBI,Manufactura no primaria,dev12,0,0.115,-1,55
+PN01221PM,Tipo de cambio,Informal - Venta,dev12,0,0.115,-1,55
+PN01766AM,Actividad / PBI,ConstrucciÃ³n,dev12,2,0.115,-1,55
+PN01649XM,Commodities,Harina de Pescado - Hamburgo (US$ por to,dev12,0,0.115,1,55
+PN37672AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,1,0.115,-1,55
+PN01926AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.115,-1,55
+PN07015NM,Expectativas / confianza,Fondos de encaje - Cuenta Corriente BCRP,dev12,1,0.114,1,55
+PN01222PM,Tipo de cambio,Informal - Promedio,dev12,0,0.114,-1,55
+PN02043AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.113,-1,55
+PN37676AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,2,0.113,-1,55
+PD39760AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,0,0.113,-1,55
+PN37643AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,2,0.113,-1,55
+PN01878AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Plomo (miles de ton,dev12,2,0.113,-1,55
+PN02076AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.113,-1,55
+PN09539TM,Tipo de cambio,Forwards Vencidos - Ventas - Con Entrega,dev12,0,0.113,-1,55
+PN02056AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.113,-1,55
+PN01220PM,Tipo de cambio,Informal - Compra,dev12,0,0.112,-1,55
+PN02049AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,2,0.112,-1,55
+PN37649AM,Actividad / PBI,Manufactura no primaria - Madera y muebl,dev12,2,0.112,-1,55
+PN09570TM,Tipo de cambio,Saldo de Swaps - Saldo Neto - Sin Entreg,dev12,0,0.111,-1,55
+PN01239PM,Tipo de cambio,Peso Chileno ($),dev12,2,0.11,-1,55
+PN01649XM,Commodities,Harina de Pescado - Hamburgo (US$ por to,dev12,1,0.11,1,55
+PN01950AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.11,-1,55
+PN01857AM,Actividad / PBI,Pesca Continental - Seco-Salado,dev12,1,0.11,1,55
+PD41436AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.11,-1,55
+PD41405AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.109,-1,55
+PD39793AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,2,0.109,-1,55
+PN37656AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.109,-1,55
+PN37656AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.109,-1,55
+PN01662XM,Commodities,MaÃ­z - EEUU (US$ por toneladas),dev12,1,0.109,-1,55
+PN01952AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.108,-1,55
+PN01225XM,Tipo de cambio,Real BrasileÃ±o (R),dev12,2,0.108,-1,55
+PN01956AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.108,-1,55
+PN01857AM,Actividad / PBI,Pesca Continental - Seco-Salado,dev12,0,0.108,1,55
+PN01248PM,Tipo de cambio,Promedio del Sistema Bancario - var% 12 ,dev12,0,0.108,-1,55
+PN37633AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.107,-1,55
+PD41422AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Construc,dev12,2,0.107,-1,55
+PN01656XM,Commodities,Plomo - LME (Â¢US$ por libras),dev12,1,0.107,-1,55
+PN38944BM,Actividad / PBI,MinerÃ­a,dev12,0,0.107,-1,55
+PN02034AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.107,-1,55
+PD39791AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.106,-1,55
+PN01656XM,Commodities,Plomo - LME (Â¢US$ por libras),dev12,0,0.106,-1,55
+PN01914AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.106,-1,55
+PN01955AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.106,-1,55
+PD41424AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,1,0.106,-1,55
+PD39786AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,0,0.105,-1,55
+PN01772AM,Actividad / PBI,Sectores no Primarios,dev12,1,0.105,-1,55
+PD39789AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.105,-1,55
+PN09539TM,Tipo de cambio,Forwards Vencidos - Ventas - Con Entrega,dev12,1,0.105,-1,55
+PN01947AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.105,-1,55
+PN01879AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Zinc (miles de tone,dev12,2,0.104,-1,55
+PN01209PM,Tipo de cambio,Bancario - Venta,dev12,1,0.104,-1,55
+PN01243PM,Tipo de cambio,Franco Suizo ($),dev12,1,0.104,-1,55
+PN01664XM,Commodities,Aceite Soya - EEUU (US$ por toneladas),dev12,2,0.104,-1,55
+PN09521TM,Tipo de cambio,Saldo Forwards - Compras - Con Entrega,dev12,1,0.104,-1,55
+PN01936AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.103,-1,55
+PN01234PM,Tipo de cambio,DÃ³lar Americano (US$),dev12,1,0.103,-1,55
+PN01210PM,Tipo de cambio,Bancario - Promedio,dev12,1,0.103,-1,55
+PN37672AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,0,0.102,-1,55
+PN01208PM,Tipo de cambio,Bancario - Compra,dev12,1,0.102,-1,55
+PN01729AM,Actividad / PBI,Sectores Primarios,dev12,0,0.102,-1,55
+PN37673AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,1,0.102,-1,55
+PN01916AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.102,-1,55
+PN02073AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.102,-1,55
+PN31884GM,Empleo / ingresos,Ingresos promedio del sector formal tota,dev12,2,0.102,-1,55
+PD41428AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.101,-1,55
+PN14225AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.101,-1,55
+PN09543TM,Tipo de cambio,Saldo de Forwards - Compras - Sin Entreg,dev12,0,0.101,1,55
+PD39794AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,1,0.101,-1,55
+PN01926AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.1,-1,55
+PN38065GM,Empleo / ingresos,Tasa de Desempleo (%) - Por GÃ©nero - Mu,dev12,0,0.099,-1,55
+PN31882GM,Empleo / ingresos,Puestos de trabajo en el sector formal p,dev12,1,0.099,-1,55
+PN01935AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.099,-1,55
+PN01874AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - EstaÃ±o (miles de t,dev12,1,0.099,-1,55
+PN02037AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.099,-1,55
+PN01958AM,Actividad / PBI,Manufactura No Primaria - Servicios Indu,dev12,2,0.099,-1,55
+PD39752AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,2,0.099,-1,55
+PN01932AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.099,-1,55
+PN37638AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.099,-1,55
+PN01932AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.098,-1,55
+PN01916AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.098,-1,55
+PN01955AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.098,-1,55
+PN09526TM,Tipo de cambio,Saldo Forwards - Ventas - Total,dev12,2,0.098,1,55
+PN01239PM,Tipo de cambio,Peso Chileno ($),dev12,1,0.098,-1,55
+PN09563TM,Tipo de cambio,Saldo de Swaps - Compras - Con Entrega,dev12,2,0.098,-1,55
+PN07015NM,Expectativas / confianza,Fondos de encaje - Cuenta Corriente BCRP,dev12,2,0.098,1,55
+PN01229XM,Tipo de cambio,Peso Colombiano ($),dev12,0,0.098,1,55
+PN09546TM,Tipo de cambio,Saldo de Forwards - Ventas - Sin Entrega,dev12,2,0.097,1,55
+PN01729AM,Actividad / PBI,Sectores Primarios,dev12,1,0.097,-1,55
+PN01731AM,Actividad / PBI,PBI Desestacionalizado - Var% mensual,dev12,0,0.097,1,55
+PD38042AM,Expectativas / confianza,Ãndice de inventarios respecto al mes a,dev12,2,0.096,1,55
+PN14226AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.096,-1,55
+PD41436AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.096,-1,55
+PD39788AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.096,-1,55
+PD39753AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.096,-1,55
+PN07445NM,Expectativas / confianza,Fondos de encaje - Caja - Confianza S.A.,dev12,0,0.096,-1,55
+PN01903AM,Actividad / PBI,Procesadores de Recursos Primarios - Pro,dev12,2,0.096,-1,55
+PD41418AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.096,-1,55
+PN38954BM,Actividad / PBI,MinerÃ­a - Plata refinada,dev12,2,0.096,-1,55
+PN09525TM,Tipo de cambio,Saldo Forwards - Ventas - Sin Entrega,dev12,2,0.096,1,55
+PN01916AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.095,-1,55
+PN37672AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,2,0.095,-1,55
+PN38942BM,Actividad / PBI,Pesca - Colas de langostinos,dev12,1,0.095,-1,55
+PN38967BM,Actividad / PBI,Manufactura no primaria - Manufacturas d,dev12,0,0.095,-1,55
+PN01224XM,Tipo de cambio,Yen (Â¥),dev12,1,0.094,1,55
+PN38964BM,Actividad / PBI,Manufactura no primaria - MolinerÃ­a y p,dev12,0,0.094,1,55
+PN37633AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.094,-1,55
+PN01264PM,Tipo de cambio,Chile,dev12,2,0.094,-1,55
+PN01218PM,Tipo de cambio,Bancario - Venta,dev12,2,0.094,-1,55
+PN02034AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.094,-1,55
+PN09521TM,Tipo de cambio,Saldo Forwards - Compras - Con Entrega,dev12,2,0.094,-1,55
+PN01956AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.094,-1,55
+PN01651XM,Commodities,CafÃ© - Otr. S. ArÃ¡b. (US$ por tonelada,dev12,1,0.093,-1,55
+PN06883NM,Expectativas / confianza,Obligaciones sujetas a encaje - VariaciÃ,dev12,2,0.093,1,55
+PN09530TM,Tipo de cambio,Forwards Pactados - Compras - Con Entreg,dev12,0,0.093,1,55
+PN01649XM,Commodities,Harina de Pescado - Hamburgo (US$ por to,dev12,2,0.093,1,55
+PN01219PM,Tipo de cambio,Bancario - Promedio,dev12,2,0.093,-1,55
+PN01954AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.092,-1,55
+PN09515TM,Tipo de cambio,Forwards vencidos - Compras - Con Entreg,dev12,2,0.092,1,55
+PN01217PM,Tipo de cambio,Bancario - Compra,dev12,2,0.092,-1,55
+PN09527TM,Tipo de cambio,Saldo Forwards - Saldo neto - Con Entreg,dev12,0,0.092,-1,55
+PN09544TM,Tipo de cambio,Saldo de Forwards - Compras - Total,dev12,0,0.092,1,55
+PN01922AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.091,-1,55
+PN01665XM,Commodities,Fr. Soya - EEUU (US$ por toneladas),dev12,2,0.091,-1,55
+PN01770AM,Actividad / PBI,PBI,dev12,1,0.091,-1,55
+PN38959BM,Actividad / PBI,Manufactura no primaria,dev12,1,0.091,-1,55
+PN01926AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.09,-1,55
+PN38059GM,Empleo / ingresos,PEA Ocupada - Por TamaÃ±o de Empresa - D,dev12,1,0.09,1,55
+PN01239PM,Tipo de cambio,Peso Chileno ($),dev12,0,0.09,-1,55
+PN09568TM,Tipo de cambio,Saldo de Swaps - Ventas - Total,dev12,0,0.09,-1,55
+PN38942BM,Actividad / PBI,Pesca - Colas de langostinos,dev12,2,0.09,-1,55
+PN38964BM,Actividad / PBI,Manufactura no primaria - MolinerÃ­a y p,dev12,1,0.09,1,55
+PN01212PM,Tipo de cambio,Informal - Venta,dev12,0,0.089,-1,55
+PN00197MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Consta,dev12,0,0.089,1,55
+PN09540TM,Tipo de cambio,Forwards Vencidos - Ventas - Sin Entrega,dev12,1,0.088,1,55
+PN01723AM,Actividad / PBI,Electricidad y Agua,dev12,2,0.088,-1,55
+PN01945AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.088,-1,55
+PN01213PM,Tipo de cambio,Informal - Promedio,dev12,0,0.088,-1,55
+PN38067GM,Empleo / ingresos,Tasa de Desempleo (%) - Por Grupos de Ed,dev12,2,0.088,-1,55
+PN38063GM,Empleo / ingresos,Tasa de Desempleo (%),dev12,2,0.088,-1,55
+PN09547TM,Tipo de cambio,Saldo de Forwards - Ventas - Total,dev12,1,0.087,1,55
+PD39755AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,2,0.087,-1,55
+PN01264PM,Tipo de cambio,Chile,dev12,1,0.087,-1,55
+PN01211PM,Tipo de cambio,Informal - Compra,dev12,0,0.087,-1,55
+PD38045AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.087,-1,55
+PN01221PM,Tipo de cambio,Informal - Venta,dev12,1,0.086,-1,55
+PN01656XM,Commodities,Plomo - LME (Â¢US$ por libras),dev12,2,0.086,-1,55
+PN01689PM,Commodities,Precio Techo - MaÃ­z,dev12,0,0.086,1,55
+PN01774AM,Actividad / PBI,Indicador de Demanda Interna,dev12,0,0.086,-1,55
+PN01222PM,Tipo de cambio,Informal - Promedio,dev12,1,0.085,-1,55
+PN01945AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.085,-1,55
+PN01725AM,Actividad / PBI,Comercio,dev12,2,0.085,-1,55
+PN14206AM,Actividad / PBI,Indicador de Demanda Interna sin inventa,dev12,0,0.085,-1,55
+PN01928AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,1,0.085,-1,55
+PN01932AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.084,-1,55
+PN01220PM,Tipo de cambio,Informal - Compra,dev12,1,0.084,-1,55
+PD41432AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,1,0.084,-1,55
+PN38938BM,Actividad / PBI,Pesca - Harina de pescado,dev12,0,0.084,-1,55
+PN38967BM,Actividad / PBI,Manufactura no primaria - Manufacturas d,dev12,1,0.084,-1,55
+PN07676NM,Expectativas / confianza,Ratio de liquidez promedio (%) - Confian,dev12,2,0.084,1,55
+PD39773AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,2,0.083,-1,55
+PN06850NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE I -,dev12,1,0.083,-1,55
+PN02049AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,1,0.083,-1,55
+PN38950BM,Actividad / PBI,MinerÃ­a - Productos de zinc,dev12,1,0.083,-1,55
+PN01920AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.083,-1,55
+PN09557TM,Tipo de cambio,Swaps Vencidos - Compras - Con Entrega,dev12,1,0.083,1,55
+PN06883NM,Expectativas / confianza,Obligaciones sujetas a encaje - VariaciÃ,dev12,0,0.083,1,55
+PN06949NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE II ,dev12,1,0.083,-1,55
+PN37649AM,Actividad / PBI,Manufactura no primaria - Madera y muebl,dev12,1,0.083,-1,55
+PN01784AM,Actividad / PBI,AgrÃ­cola - PlÃ¡tano,dev12,2,0.082,-1,55
+PN01920AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.082,-1,55
+PN09518TM,Tipo de cambio,Forwards vencidos - Ventas - Con Entrega,dev12,2,0.081,-1,55
+PN09519TM,Tipo de cambio,Forwards vencidos - Ventas - Sin Entrega,dev12,0,0.081,1,55
+PN09512TM,Tipo de cambio,Forwards pactados - Ventas - Con Entrega,dev12,0,0.081,-1,55
+PN01911AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.081,-1,55
+PN01264PM,Tipo de cambio,Chile,dev12,0,0.081,-1,55
+PN38966BM,Actividad / PBI,Manufactura no primaria - JoyerÃ­a,dev12,1,0.08,-1,55
+PN02076AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.08,-1,55
+PN09540TM,Tipo de cambio,Forwards Vencidos - Ventas - Sin Entrega,dev12,2,0.08,1,55
+PN00195MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Corrie,dev12,2,0.08,-1,55
+PN01922AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.08,-1,55
+PN37676AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,1,0.08,-1,55
+PN01225XM,Tipo de cambio,Real BrasileÃ±o (R),dev12,1,0.08,-1,55
+PN09570TM,Tipo de cambio,Saldo de Swaps - Saldo Neto - Sin Entreg,dev12,1,0.08,-1,55
+PN01724AM,Actividad / PBI,ConstrucciÃ³n,dev12,1,0.08,-1,55
+PN09551TM,Tipo de cambio,Swaps Pactados - Compras - Con Entrega,dev12,1,0.079,-1,55
+PN14224AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.079,-1,55
+PN38969BM,Actividad / PBI,Manufactura no primaria - Pisos cerÃ¡mic,dev12,2,0.079,-1,55
+PN09540TM,Tipo de cambio,Forwards Vencidos - Ventas - Sin Entrega,dev12,0,0.079,1,55
+PN37637AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.079,-1,55
+PN38959BM,Actividad / PBI,Manufactura no primaria,dev12,2,0.079,-1,55
+PN01935AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.078,-1,55
+PD39763AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.078,-1,55
+PD41413AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.078,-1,55
+PN38967BM,Actividad / PBI,Manufactura no primaria - Manufacturas d,dev12,2,0.078,-1,55
+PN01243PM,Tipo de cambio,Franco Suizo ($),dev12,0,0.078,-1,55
+PN01918AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.078,-1,55
+PN01873AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Cobre (miles de ton,dev12,0,0.078,1,55
+PN09519TM,Tipo de cambio,Forwards vencidos - Ventas - Sin Entrega,dev12,1,0.078,1,55
+PD41405AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.077,-1,55
+PN09551TM,Tipo de cambio,Swaps Pactados - Compras - Con Entrega,dev12,2,0.077,-1,55
+PD41422AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Construc,dev12,0,0.077,-1,55
+PN09557TM,Tipo de cambio,Swaps Vencidos - Compras - Con Entrega,dev12,0,0.077,1,55
+PN01724AM,Actividad / PBI,ConstrucciÃ³n,dev12,0,0.077,-1,55
+PN38953BM,Actividad / PBI,MinerÃ­a - Fosfatos de calcio,dev12,0,0.076,1,55
+PN09512TM,Tipo de cambio,Forwards pactados - Ventas - Con Entrega,dev12,1,0.076,-1,55
+PN01768AM,Actividad / PBI,Otros Servicios,dev12,2,0.076,-1,55
+PN01884AM,Actividad / PBI,Hidrocarburos - Gas Natural (millones de,dev12,1,0.076,1,55
+PN01209PM,Tipo de cambio,Bancario - Venta,dev12,2,0.076,-1,55
+PN09548TM,Tipo de cambio,Saldo de Forwards - Saldo Neto - Con Ent,dev12,0,0.076,-1,55
+PN01918AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.076,-1,55
+PN01225XM,Tipo de cambio,Real BrasileÃ±o (R),dev12,0,0.075,-1,55
+PN09565TM,Tipo de cambio,Saldo de Swaps - Compras - Total,dev12,2,0.075,-1,55
+PN01208PM,Tipo de cambio,Bancario - Compra,dev12,2,0.075,-1,55
+PN01210PM,Tipo de cambio,Bancario - Promedio,dev12,2,0.075,-1,55
+PN01940AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.075,-1,55
+PN01234PM,Tipo de cambio,DÃ³lar Americano (US$),dev12,2,0.075,-1,55
+PN09526TM,Tipo de cambio,Saldo Forwards - Ventas - Total,dev12,1,0.074,1,55
+PN09568TM,Tipo de cambio,Saldo de Swaps - Ventas - Total,dev12,1,0.074,-1,55
+PN01766AM,Actividad / PBI,ConstrucciÃ³n,dev12,1,0.074,-1,55
+PD39767AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,1,0.074,-1,55
+PN09571TM,Tipo de cambio,Saldo de Swaps - Saldo Neto - Total,dev12,0,0.073,-1,55
+PD39759AM,Expectativas / confianza,Ãndice de producciÃ³n respecto al mes a,dev12,2,0.073,-1,55
+PN38964BM,Actividad / PBI,Manufactura no primaria - MolinerÃ­a y p,dev12,2,0.073,1,55
+PN01857AM,Actividad / PBI,Pesca Continental - Seco-Salado,dev12,2,0.073,1,55
+PN01927AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.073,-1,55
+PD39765AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.073,-1,55
+PN09539TM,Tipo de cambio,Forwards Vencidos - Ventas - Con Entrega,dev12,2,0.073,-1,55
+PN09542TM,Tipo de cambio,Saldo de Forwards - Compras - Con Entreg,dev12,2,0.072,-1,55
+PN01223XM,Tipo de cambio,Euro (E),dev12,0,0.072,-1,55
+PN37676AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,0,0.072,-1,55
+PN01915AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.072,-1,55
+PN01949AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.072,-1,55
+PN02076AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.072,-1,55
+PN01915AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.072,-1,55
+PN01804AM,Actividad / PBI,Pecuario - Leche,dev12,0,0.072,-1,55
+PN38059GM,Empleo / ingresos,PEA Ocupada - Por TamaÃ±o de Empresa - D,dev12,0,0.071,1,55
+PN09551TM,Tipo de cambio,Swaps Pactados - Compras - Con Entrega,dev12,0,0.071,-1,55
+PN01224XM,Tipo de cambio,Yen (Â¥),dev12,0,0.071,1,55
+PN06883NM,Expectativas / confianza,Obligaciones sujetas a encaje - VariaciÃ,dev12,1,0.071,1,55
+PD39766AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.071,-1,55
+PN38950BM,Actividad / PBI,MinerÃ­a - Productos de zinc,dev12,0,0.071,-1,55
+PN01928AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,0,0.071,-1,55
+PN01946AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.07,-1,55
+PN01806AM,Actividad / PBI,Total,dev12,0,0.07,-1,55
+PD39751AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.07,-1,55
+PN09525TM,Tipo de cambio,Saldo Forwards - Ventas - Sin Entrega,dev12,1,0.07,1,55
+PN01784AM,Actividad / PBI,AgrÃ­cola - PlÃ¡tano,dev12,1,0.07,-1,55
+PN38969BM,Actividad / PBI,Manufactura no primaria - Pisos cerÃ¡mic,dev12,0,0.07,-1,55
+PN01713AM,Actividad / PBI,Agropecuario,dev12,0,0.07,-1,55
+PD39780AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.069,-1,55
+PN37627AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.069,-1,55
+PN14226AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.069,-1,55
+PN09523TM,Tipo de cambio,Saldo Forwards - Compras - Total,dev12,0,0.069,-1,55
+PD41418AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.069,-1,55
+PN01729AM,Actividad / PBI,Sectores Primarios,dev12,2,0.068,-1,55
+PN09509TM,Tipo de cambio,Forwards pactados - Compras - Con Entreg,dev12,2,0.068,1,55
+PN02073AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.068,-1,55
+PN07676NM,Expectativas / confianza,Ratio de liquidez promedio (%) - Confian,dev12,1,0.068,1,55
+PN01957AM,Actividad / PBI,Manufactura No Primaria - Manufacturas D,dev12,0,0.068,-1,55
+PN01943AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.068,-1,55
+PN37673AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,0,0.068,-1,55
+PN38068GM,Empleo / ingresos,Tasa de Desempleo (%) - Por Grupos de Ed,dev12,2,0.068,-1,55
+PN38950BM,Actividad / PBI,MinerÃ­a - Productos de zinc,dev12,2,0.067,-1,55
+PN01946AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.067,-1,55
+PN01955AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.067,-1,55
+PN01945AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.067,-1,55
+PN01918AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.067,-1,55
+PN09527TM,Tipo de cambio,Saldo Forwards - Saldo neto - Con Entreg,dev12,1,0.067,-1,55
+PN09545TM,Tipo de cambio,Saldo de Forwards - Ventas - Con Entrega,dev12,0,0.067,1,55
+PN01949AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.066,-1,55
+PD38049AM,Expectativas / confianza,Expectativa de TC a 12 meses,dev12,0,0.066,-1,55
+PN01943AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.066,-1,55
+PD41428AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.066,-1,55
+PD39794AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,0,0.065,-1,55
+PN02037AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.065,-1,55
+PN01221PM,Tipo de cambio,Informal - Venta,dev12,2,0.065,-1,55
+PN37638AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.065,-1,55
+PN09519TM,Tipo de cambio,Forwards vencidos - Ventas - Sin Entrega,dev12,2,0.065,1,55
+PD41432AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,0,0.065,-1,55
+PN01268PM,Tipo de cambio,Uruguay,dev12,2,0.064,1,55
+PD39753AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.064,-1,55
+PN38082AM,Actividad / PBI,PBI Desestacionalizado - Var% promedio m,dev12,0,0.064,1,55
+PN01876AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Oro (Kilogramos),dev12,2,0.064,-1,55
+PN01954AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.064,-1,55
+PN01212PM,Tipo de cambio,Informal - Venta,dev12,1,0.064,-1,55
+PN01222PM,Tipo de cambio,Informal - Promedio,dev12,2,0.064,-1,55
+PN01220PM,Tipo de cambio,Informal - Compra,dev12,2,0.064,-1,55
+PN01925AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.064,-1,55
+PN01878AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Plomo (miles de ton,dev12,1,0.064,-1,55
+PN01940AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.064,-1,55
+PN37629AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.063,-1,55
+PD39771AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.063,-1,55
+PN01211PM,Tipo de cambio,Informal - Compra,dev12,1,0.063,-1,55
+PN01956AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.063,-1,55
+PN02030AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.063,-1,55
+PN01213PM,Tipo de cambio,Informal - Promedio,dev12,1,0.063,-1,55
+PN09533TM,Tipo de cambio,Forwards Pactados - Ventas - Con Entrega,dev12,0,0.062,-1,55
+PN09512TM,Tipo de cambio,Forwards pactados - Ventas - Con Entrega,dev12,2,0.062,-1,55
+PD39789AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.062,-1,55
+PN14225AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.062,-1,55
+PN01785AM,Actividad / PBI,AgrÃ­cola - Yuca,dev12,0,0.062,1,55
+PN09559TM,Tipo de cambio,Swaps Vencidos - Compras - Total,dev12,2,0.062,1,55
+PN01925AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.062,-1,55
+PN37647AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,2,0.062,1,55
+PN02047AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.062,1,55
+PN38968BM,Actividad / PBI,Manufactura no primaria - Productos lÃ¡c,dev12,1,0.061,1,55
+PN01928AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,2,0.061,-1,55
+PD39783AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.061,-1,55
+PN38969BM,Actividad / PBI,Manufactura no primaria - Pisos cerÃ¡mic,dev12,1,0.061,-1,55
+PD39773AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,1,0.061,-1,55
+PN01957AM,Actividad / PBI,Manufactura No Primaria - Manufacturas D,dev12,1,0.061,-1,55
+PD41424AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,0,0.061,-1,55
+PN02051AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.06,-1,55
+PN39524FM,Actividad / PBI,Resultado econÃ³mico (Acumulado 12 meses,dev12,0,0.06,1,55
+PN09548TM,Tipo de cambio,Saldo de Forwards - Saldo Neto - Con Ent,dev12,1,0.06,-1,55
+PN38937BM,Actividad / PBI,Pesca,dev12,0,0.06,-1,55
+PD38042AM,Expectativas / confianza,Ãndice de inventarios respecto al mes a,dev12,1,0.06,1,55
+PN09543TM,Tipo de cambio,Saldo de Forwards - Compras - Sin Entreg,dev12,1,0.059,1,55
+PN01788AM,Actividad / PBI,AgrÃ­cola - LimÃ³n,dev12,1,0.058,-1,55
+PN09541TM,Tipo de cambio,Forwards Vencidos - Ventas - Total,dev12,1,0.058,1,55
+PN09564TM,Tipo de cambio,Saldo de Swaps - Compras - Sin Entrega,dev12,1,0.058,-1,55
+PN01765AM,Actividad / PBI,Electricidad y Agua,dev12,2,0.058,-1,55
+PD41416AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,2,0.058,-1,55
+PN38054GM,Empleo / ingresos,PEA Ocupada - Por Edad - 45 a mÃ¡s aÃ±os,dev12,2,0.058,-1,55
+PN38061GM,Empleo / ingresos,PEA Adecuadamente Empleada,dev12,0,0.057,-1,55
+PN38928BM,Actividad / PBI,"Agropecuario - Frutas, legumbres y horta",dev12,2,0.057,-1,55
+PN09546TM,Tipo de cambio,Saldo de Forwards - Ventas - Sin Entrega,dev12,1,0.057,1,55
+PN01660XM,Commodities,PetrÃ³leo - WTI (US$ por barriles),dev12,2,0.057,-1,55
+PN09541TM,Tipo de cambio,Forwards Vencidos - Ventas - Total,dev12,2,0.056,1,55
+PN01651XM,Commodities,CafÃ© - Otr. S. ArÃ¡b. (US$ por tonelada,dev12,2,0.056,-1,55
+PD41435AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.056,-1,55
+PD39782AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,1,0.056,-1,55
+PN38960BM,Actividad / PBI,Manufactura no primaria - Papeles y quÃ­,dev12,0,0.056,-1,55
+PN00194MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Corrie,dev12,0,0.055,1,55
+PN02124PM,Empleo / ingresos,RemuneraciÃ³n MÃ­nima Vital - Nominal (S,dev12,2,0.055,1,55
+PN14226AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.055,-1,55
+PN01879AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Zinc (miles de tone,dev12,1,0.055,-1,55
+PN01724AM,Actividad / PBI,ConstrucciÃ³n,dev12,2,0.055,-1,55
+PN09568TM,Tipo de cambio,Saldo de Swaps - Ventas - Total,dev12,2,0.055,-1,55
+PN09523TM,Tipo de cambio,Saldo Forwards - Compras - Total,dev12,1,0.054,-1,55
+PN09533TM,Tipo de cambio,Forwards Pactados - Ventas - Con Entrega,dev12,1,0.054,-1,55
+PN09515TM,Tipo de cambio,Forwards vencidos - Compras - Con Entreg,dev12,1,0.054,1,55
+PN01874AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - EstaÃ±o (miles de t,dev12,0,0.054,-1,55
+PN01758AM,Actividad / PBI,Pesca,dev12,2,0.054,-1,55
+PD41413AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.054,-1,55
+PN09527TM,Tipo de cambio,Saldo Forwards - Saldo neto - Con Entreg,dev12,2,0.053,-1,55
+PN01768AM,Actividad / PBI,Otros Servicios,dev12,1,0.053,-1,55
+PN01911AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.053,-1,55
+PN37651AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,2,0.053,-1,55
+PN02029AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.053,-1,55
+PN09548TM,Tipo de cambio,Saldo de Forwards - Saldo Neto - Con Ent,dev12,2,0.053,-1,55
+PN09554TM,Tipo de cambio,Swaps Pactados - Ventas - Con Entrega,dev12,1,0.053,-1,55
+PN38957BM,Actividad / PBI,Hidrocarburos - PetrÃ³leo crudo y deriva,dev12,0,0.053,-1,55
+PN09542TM,Tipo de cambio,Saldo de Forwards - Compras - Con Entreg,dev12,0,0.052,-1,55
+PN01788AM,Actividad / PBI,AgrÃ­cola - LimÃ³n,dev12,0,0.052,-1,55
+PN01717AM,Actividad / PBI,MinerÃ­a e Hidrocarburos,dev12,0,0.052,-1,55
+PN01231XM,Tipo de cambio,Franco Suizo ($),dev12,2,0.052,-1,55
+PN01885AM,Actividad / PBI,Total,dev12,0,0.052,-1,55
+PD39772AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.052,-1,55
+PN01904AM,Actividad / PBI,Procesadores de Recursos Primarios - Har,dev12,0,0.051,-1,55
+PN01920AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.051,-1,55
+PD39753AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.051,-1,55
+PN01924AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.051,-1,55
+PN01662XM,Commodities,MaÃ­z - EEUU (US$ por toneladas),dev12,2,0.051,-1,55
+PN38956BM,Actividad / PBI,Hidrocarburos,dev12,1,0.051,-1,55
+PN01951AM,Actividad / PBI,Manufactura No Primaria - Industria del ,dev12,1,0.051,-1,55
+PN01875AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Hierro (miles de to,dev12,2,0.051,-1,55
+PN09515TM,Tipo de cambio,Forwards vencidos - Compras - Con Entreg,dev12,0,0.05,1,55
+PN37653AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,2,0.05,-1,55
+PN09513TM,Tipo de cambio,Forwards pactados - Ventas - Sin Entrega,dev12,1,0.05,1,55
+PN09542TM,Tipo de cambio,Saldo de Forwards - Compras - Con Entreg,dev12,1,0.05,-1,55
+PN02053AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.05,-1,55
+PN01872AM,Actividad / PBI,MinerÃ­a MetÃ¡lica,dev12,0,0.049,-1,55
+PN09541TM,Tipo de cambio,Forwards Vencidos - Ventas - Total,dev12,0,0.049,1,55
+PN01713AM,Actividad / PBI,Agropecuario,dev12,1,0.049,-1,55
+PN01718AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - MinerÃ­a MetÃ,dev12,0,0.049,-1,55
+PN38970BM,Actividad / PBI,Manufactura no primaria - Vidrio y artÃ­,dev12,1,0.049,1,55
+PN38938BM,Actividad / PBI,Pesca - Harina de pescado,dev12,1,0.049,-1,55
+PN01806AM,Actividad / PBI,Total,dev12,1,0.049,-1,55
+PD41438AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Servicio,dev12,1,0.049,-1,55
+PN01948AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.049,-1,55
+PN09544TM,Tipo de cambio,Saldo de Forwards - Compras - Total,dev12,1,0.049,1,55
+PN01213PM,Tipo de cambio,Informal - Promedio,dev12,2,0.048,-1,55
+PD39781AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.048,-1,55
+PN38954BM,Actividad / PBI,MinerÃ­a - Plata refinada,dev12,1,0.048,-1,55
+PN01758AM,Actividad / PBI,Pesca,dev12,1,0.048,-1,55
+PN38954BM,Actividad / PBI,MinerÃ­a - Plata refinada,dev12,0,0.048,-1,55
+PN01951AM,Actividad / PBI,Manufactura No Primaria - Industria del ,dev12,0,0.048,-1,55
+PN01212PM,Tipo de cambio,Informal - Venta,dev12,2,0.048,-1,55
+PN01211PM,Tipo de cambio,Informal - Compra,dev12,2,0.048,-1,55
+PN01924AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.048,-1,55
+PN09520TM,Tipo de cambio,Forwards vencidos - Ventas - Total,dev12,0,0.048,1,55
+PN09534TM,Tipo de cambio,Forwards Pactados - Ventas - Sin Entrega,dev12,2,0.047,1,55
+PN38970BM,Actividad / PBI,Manufactura no primaria - Vidrio y artÃ­,dev12,2,0.047,1,55
+PN38948BM,Actividad / PBI,MinerÃ­a - Plomo,dev12,0,0.047,-1,55
+PN09513TM,Tipo de cambio,Forwards pactados - Ventas - Sin Entrega,dev12,2,0.047,1,55
+PN09550TM,Tipo de cambio,Saldo de Forwards - Saldo Neto - Total,dev12,2,0.047,-1,55
+PN38956BM,Actividad / PBI,Hidrocarburos,dev12,0,0.047,-1,55
+PN09533TM,Tipo de cambio,Forwards Pactados - Ventas - Con Entrega,dev12,2,0.046,-1,55
+PN01847AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Industrial,dev12,0,0.046,-1,55
+PN09520TM,Tipo de cambio,Forwards vencidos - Ventas - Total,dev12,1,0.046,1,55
+PN01772AM,Actividad / PBI,Sectores no Primarios,dev12,0,0.046,-1,55
+PN01784AM,Actividad / PBI,AgrÃ­cola - PlÃ¡tano,dev12,0,0.046,-1,55
+PN09545TM,Tipo de cambio,Saldo de Forwards - Ventas - Con Entrega,dev12,1,0.046,1,55
+PD41420AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.045,-1,55
+PN37622AM,Actividad / PBI,Procesadores de recursos primarios - Har,dev12,2,0.045,-1,55
+PD39759AM,Expectativas / confianza,Ãndice de producciÃ³n respecto al mes a,dev12,1,0.045,-1,55
+PN38960BM,Actividad / PBI,Manufactura no primaria - Papeles y quÃ­,dev12,1,0.045,-1,55
+PN09523TM,Tipo de cambio,Saldo Forwards - Compras - Total,dev12,2,0.045,-1,55
+PN38973BM,Actividad / PBI,Otros,dev12,0,0.045,-1,55
+PN02024AM,Actividad / PBI,Procesadores de Recursos Primarios - Har,dev12,2,0.045,-1,55
+PN00197MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Consta,dev12,1,0.045,1,55
+PN01776AM,Actividad / PBI,AgrÃ­cola,dev12,0,0.045,-1,55
+PN01714AM,Actividad / PBI,Agropecuario - AgrÃ­cola,dev12,0,0.045,-1,55
+PD39757AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.045,1,55
+PN01946AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.044,-1,55
+PN14224AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.044,-1,55
+PN38064GM,Empleo / ingresos,Tasa de Desempleo (%) - Por GÃ©nero - Ho,dev12,0,0.044,1,55
+PN09552TM,Tipo de cambio,Swaps Pactados - Compras - Sin Entrega,dev12,0,0.044,1,55
+PN01783AM,Actividad / PBI,AgrÃ­cola - Tomate,dev12,2,0.044,-1,55
+PN09555TM,Tipo de cambio,Swaps Pactados - Ventas - Sin Entrega,dev12,0,0.044,1,55
+PN37637AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.044,-1,55
+PN14227AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.044,-1,55
+PN09552TM,Tipo de cambio,Swaps Pactados - Compras - Sin Entrega,dev12,2,0.043,1,55
+PD41418AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.043,-1,55
+PD39792AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.043,-1,55
+PN01934AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.043,-1,55
+PN01922AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.043,-1,55
+PN09534TM,Tipo de cambio,Forwards Pactados - Ventas - Sin Entrega,dev12,1,0.043,1,55
+PD39791AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.043,-1,55
+PN01930AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,1,0.043,-1,55
+PN01948AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.043,-1,55
+PN02051AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.042,-1,55
+PN07676NM,Expectativas / confianza,Ratio de liquidez promedio (%) - Confian,dev12,0,0.042,1,55
+PN01785AM,Actividad / PBI,AgrÃ­cola - Yuca,dev12,1,0.042,1,55
+PN01717AM,Actividad / PBI,MinerÃ­a e Hidrocarburos,dev12,1,0.042,-1,55
+PN01934AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.042,-1,55
+PN01943AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.042,-1,55
+PN01885AM,Actividad / PBI,Total,dev12,1,0.042,-1,55
+PN37627AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.042,-1,55
+PN09570TM,Tipo de cambio,Saldo de Swaps - Saldo Neto - Sin Entreg,dev12,2,0.042,-1,55
+PN38948BM,Actividad / PBI,MinerÃ­a - Plomo,dev12,2,0.042,-1,55
+PN01848AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Industrial - A,dev12,2,0.041,-1,55
+PD39772AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.041,-1,55
+PN01921AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.041,-1,55
+PN01917AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.041,-1,55
+PN01904AM,Actividad / PBI,Procesadores de Recursos Primarios - Har,dev12,2,0.041,-1,55
+PN01912AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.041,-1,55
+PN01940AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.041,-1,55
+PN31882GM,Empleo / ingresos,Puestos de trabajo en el sector formal p,dev12,2,0.041,-1,55
+PN09520TM,Tipo de cambio,Forwards vencidos - Ventas - Total,dev12,2,0.041,1,55
+PN38948BM,Actividad / PBI,MinerÃ­a - Plomo,dev12,1,0.04,-1,55
+PN09513TM,Tipo de cambio,Forwards pactados - Ventas - Sin Entrega,dev12,0,0.04,1,55
+PD41416AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,1,0.04,-1,55
+PD39755AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,1,0.04,-1,55
+PN09559TM,Tipo de cambio,Swaps Vencidos - Compras - Total,dev12,1,0.04,1,55
+PN37651AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,1,0.04,-1,55
+PN01872AM,Actividad / PBI,MinerÃ­a MetÃ¡lica,dev12,1,0.04,-1,55
+PN01718AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - MinerÃ­a MetÃ,dev12,1,0.04,-1,55
+PN41682EM,Expectativas / confianza,MN - Transferencias de crÃ©dito - Financ,dev12,1,0.04,1,55
+PN01854AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,2,0.04,-1,55
+PN01731AM,Actividad / PBI,PBI Desestacionalizado - Var% mensual,dev12,1,0.04,1,55
+PN01441PM,Commodities,Precios de Combustibles - PetrÃ³leo Dies,dev12,0,0.04,-1,55
+PD39785AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,2,0.039,-1,55
+PN37654AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,1,0.039,-1,55
+PN00198MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Consta,dev12,2,0.039,-1,55
+PN01925AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.039,-1,55
+PN02054AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.039,-1,55
+PN01937AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.039,-1,55
+PN01882AM,Actividad / PBI,Hidrocarburos - PetrÃ³leo (miles de barr,dev12,0,0.039,-1,55
+PN37651AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,0,0.038,-1,55
+PN37649AM,Actividad / PBI,Manufactura no primaria - Madera y muebl,dev12,0,0.038,-1,55
+PD39755AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,0,0.038,-1,55
+PD38045AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.038,-1,55
+PN38935BM,Actividad / PBI,Agropecuario - Mangos,dev12,1,0.038,-1,55
+PN02051AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.038,-1,55
+PN01790AM,Actividad / PBI,AgrÃ­cola - CaÃ±a de AzÃºcar,dev12,0,0.038,1,55
+PN01949AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.038,-1,55
+PN14227AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.038,-1,55
+PN37624AM,Actividad / PBI,Procesadores de recursos primarios - Ref,dev12,0,0.038,1,55
+PN37622AM,Actividad / PBI,Procesadores de recursos primarios - Har,dev12,1,0.038,-1,55
+PN09526TM,Tipo de cambio,Saldo Forwards - Ventas - Total,dev12,0,0.038,1,55
+PN01957AM,Actividad / PBI,Manufactura No Primaria - Manufacturas D,dev12,2,0.038,-1,55
+PN02026AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,0,0.038,1,55
+PN38958BM,Actividad / PBI,Hidrocarburos - Gas natural,dev12,1,0.038,-1,55
+PN38082AM,Actividad / PBI,PBI Desestacionalizado - Var% promedio m,dev12,2,0.038,-1,55
+PN02024AM,Actividad / PBI,Procesadores de Recursos Primarios - Har,dev12,1,0.038,-1,55
+PD37981AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.038,-1,55
+PN09554TM,Tipo de cambio,Swaps Pactados - Ventas - Con Entrega,dev12,2,0.038,-1,55
+PN02049AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,0,0.038,-1,55
+PN01847AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Industrial,dev12,2,0.038,-1,55
+PD38049AM,Expectativas / confianza,Expectativa de TC a 12 meses,dev12,1,0.038,-1,55
+PD39773AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,0,0.037,-1,55
+PN01770AM,Actividad / PBI,PBI,dev12,0,0.037,-1,55
+PN01904AM,Actividad / PBI,Procesadores de Recursos Primarios - Har,dev12,1,0.037,-1,55
+PN00504MM,Tipo de cambio,Total a Tipo de Cambio Corriente,dev12,2,0.037,-1,55
+PN38945BM,Actividad / PBI,MinerÃ­a - Cobre,dev12,2,0.037,-1,55
+PN09509TM,Tipo de cambio,Forwards pactados - Compras - Con Entreg,dev12,1,0.037,1,55
+PN37654AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,2,0.036,-1,55
+PN01788AM,Actividad / PBI,AgrÃ­cola - LimÃ³n,dev12,2,0.036,-1,55
+PN09555TM,Tipo de cambio,Swaps Pactados - Ventas - Sin Entrega,dev12,2,0.036,1,55
+PN01806AM,Actividad / PBI,Total,dev12,2,0.036,-1,55
+PN02054AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.036,-1,55
+PN01713AM,Actividad / PBI,Agropecuario,dev12,2,0.036,-1,55
+PN01855AM,Actividad / PBI,Pesca Continental,dev12,0,0.036,-1,55
+PN09547TM,Tipo de cambio,Saldo de Forwards - Ventas - Total,dev12,0,0.036,1,55
+PN01716AM,Actividad / PBI,Pesca,dev12,1,0.036,-1,55
+PD39771AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.035,-1,55
+PN01930AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,0,0.035,-1,55
+PN01765AM,Actividad / PBI,Electricidad y Agua,dev12,1,0.035,-1,55
+PN00197MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Consta,dev12,2,0.035,1,55
+PN01921AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.035,-1,55
+PN38960BM,Actividad / PBI,Manufactura no primaria - Papeles y quÃ­,dev12,2,0.035,-1,55
+PD41416AM,Expectativas / confianza,Ãndice de expectativas de la situaciÃ³n,dev12,0,0.035,-1,55
+PN09571TM,Tipo de cambio,Saldo de Swaps - Saldo Neto - Total,dev12,1,0.035,-1,55
+PN09522TM,Tipo de cambio,Saldo Forwards - Compras - Sin Entrega,dev12,0,0.035,-1,55
+PN01848AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Industrial - A,dev12,1,0.035,-1,55
+PN01917AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.035,-1,55
+PN38939BM,Actividad / PBI,Pesca - Pota,dev12,2,0.035,1,55
+PD39759AM,Expectativas / confianza,Ãndice de producciÃ³n respecto al mes a,dev12,0,0.034,-1,55
+PN37662AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.034,-1,55
+PN01767AM,Actividad / PBI,Comercio,dev12,2,0.034,-1,55
+PN09525TM,Tipo de cambio,Saldo Forwards - Ventas - Sin Entrega,dev12,0,0.034,1,55
+PN09552TM,Tipo de cambio,Swaps Pactados - Compras - Sin Entrega,dev12,1,0.034,1,55
+PN38063GM,Empleo / ingresos,Tasa de Desempleo (%),dev12,1,0.034,-1,55
+PN01938AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.034,-1,55
+PN01846AM,Actividad / PBI,Pesca MarÃ­tima,dev12,1,0.034,-1,55
+PN09559TM,Tipo de cambio,Swaps Vencidos - Compras - Total,dev12,0,0.034,1,55
+PN02062AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.034,-1,55
+PN01804AM,Actividad / PBI,Pecuario - Leche,dev12,1,0.033,-1,55
+PN01263PM,Tipo de cambio,Brasil,dev12,0,0.033,-1,55
+PD39777AM,Expectativas / confianza,Ãndice de producciÃ³n respecto al mes a,dev12,2,0.033,-1,55
+PN01847AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Industrial,dev12,1,0.033,-1,55
+PN00195MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Corrie,dev12,1,0.033,-1,55
+PD41419AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.033,-1,55
+PN38956BM,Actividad / PBI,Hidrocarburos,dev12,2,0.033,-1,55
+PN09555TM,Tipo de cambio,Swaps Pactados - Ventas - Sin Entrega,dev12,1,0.032,1,55
+PN09535TM,Tipo de cambio,Forwards Pactados - Ventas - Total,dev12,2,0.032,1,55
+PD39793AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,1,0.032,-1,55
+PN06850NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE I -,dev12,0,0.032,-1,55
+PD39756AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.032,-1,55
+PN09558TM,Tipo de cambio,Swaps Vencidos - Compras - Sin Entrega,dev12,2,0.032,1,55
+PN01714AM,Actividad / PBI,Agropecuario - AgrÃ­cola,dev12,1,0.032,-1,55
+PN01721AM,Actividad / PBI,Manufactura - Procesadores Recursos Prim,dev12,1,0.032,-1,55
+PN02030AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.032,-1,55
+PD39757AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.032,1,55
+PN37629AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.032,-1,55
+PN06949NM,Expectativas / confianza,Obligaciones sujetas a encaje - TOSE II ,dev12,0,0.032,-1,55
+PN38970BM,Actividad / PBI,Manufactura no primaria - Vidrio y artÃ­,dev12,0,0.032,1,55
+PN01776AM,Actividad / PBI,AgrÃ­cola,dev12,1,0.032,-1,55
+PN01885AM,Actividad / PBI,Total,dev12,2,0.031,-1,55
+PN41682EM,Expectativas / confianza,MN - Transferencias de crÃ©dito - Financ,dev12,2,0.031,1,55
+PN37657AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.031,-1,55
+PN09569TM,Tipo de cambio,Saldo de Swaps - Saldo Neto - Con Entreg,dev12,2,0.031,1,55
+PD39763AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.031,-1,55
+PN38958BM,Actividad / PBI,Hidrocarburos - Gas natural,dev12,2,0.031,-1,55
+PN02057AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.031,-1,55
+PN01717AM,Actividad / PBI,MinerÃ­a e Hidrocarburos,dev12,2,0.031,-1,55
+PN38066GM,Empleo / ingresos,Tasa de Desempleo (%) - Por Grupos de Ed,dev12,2,0.031,-1,55
+PD39754AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.031,-1,55
+PN38973BM,Actividad / PBI,Otros,dev12,1,0.031,-1,55
+PN01761AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - Hidrocarburos,dev12,0,0.03,1,55
+PN01948AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.03,-1,55
+PN01872AM,Actividad / PBI,MinerÃ­a MetÃ¡lica,dev12,2,0.03,-1,55
+PN01718AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - MinerÃ­a MetÃ,dev12,2,0.03,-1,55
+PN09514TM,Tipo de cambio,Forwards pactados - Ventas - Total,dev12,2,0.03,1,55
+PN01230XM,Tipo de cambio,Peso Mexicano ($),dev12,0,0.03,-1,55
+PN14225AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.03,-1,55
+PN09514TM,Tipo de cambio,Forwards pactados - Ventas - Total,dev12,1,0.03,1,55
+PN38928BM,Actividad / PBI,"Agropecuario - Frutas, legumbres y horta",dev12,1,0.03,-1,55
+PN07577NM,Expectativas / confianza,Encaje exigible - SuperÃ¡vit-DÃ©ficit - ,dev12,2,0.029,1,55
+PN01884AM,Actividad / PBI,Hidrocarburos - Gas Natural (millones de,dev12,2,0.029,1,55
+PN38056GM,Empleo / ingresos,PEA Ocupada - Por CategorÃ­a Ocupacional,dev12,0,0.029,-1,55
+PN01951AM,Actividad / PBI,Manufactura No Primaria - Industria del ,dev12,2,0.029,-1,55
+PN37627AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.029,-1,55
+PN02029AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.029,-1,55
+PN01854AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,0,0.029,-1,55
+PN01853AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,2,0.029,-1,55
+PN02042AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.028,1,55
+PD41437AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.028,-1,55
+PN38937BM,Actividad / PBI,Pesca,dev12,1,0.028,-1,55
+PN07478NM,Expectativas / confianza,Fondos de encaje - Cuenta Corriente BCRP,dev12,2,0.028,1,55
+PN01873AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Cobre (miles de ton,dev12,1,0.028,1,55
+PN09522TM,Tipo de cambio,Saldo Forwards - Compras - Sin Entrega,dev12,1,0.028,-1,55
+PN02124PM,Empleo / ingresos,RemuneraciÃ³n MÃ­nima Vital - Nominal (S,dev12,1,0.028,1,55
+PN01938AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.028,-1,55
+PN01924AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.028,-1,55
+PN38957BM,Actividad / PBI,Hidrocarburos - PetrÃ³leo crudo y deriva,dev12,1,0.028,-1,55
+PN37642AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,2,0.028,1,55
+PN38958BM,Actividad / PBI,Hidrocarburos - Gas natural,dev12,0,0.028,-1,55
+PN38067GM,Empleo / ingresos,Tasa de Desempleo (%) - Por Grupos de Ed,dev12,1,0.028,-1,55
+PN37654AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,0,0.028,-1,55
+PN02054AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.028,-1,55
+PN09554TM,Tipo de cambio,Swaps Pactados - Ventas - Con Entrega,dev12,0,0.027,-1,55
+PN01856AM,Actividad / PBI,Pesca Continental - Fresco,dev12,0,0.027,-1,55
+PN01441PM,Commodities,Precios de Combustibles - PetrÃ³leo Dies,dev12,2,0.027,1,55
+PN09535TM,Tipo de cambio,Forwards Pactados - Ventas - Total,dev12,1,0.027,1,55
+PD41427AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.027,1,55
+PN37630AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.027,-1,55
+PN38935BM,Actividad / PBI,Agropecuario - Mangos,dev12,2,0.027,-1,55
+PD39767AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,0,0.027,-1,55
+PN02031AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.027,-1,55
+PD39777AM,Expectativas / confianza,Ãndice de producciÃ³n respecto al mes a,dev12,1,0.027,-1,55
+PN02035AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.026,-1,55
+PN01714AM,Actividad / PBI,Agropecuario - AgrÃ­cola,dev12,2,0.026,-1,55
+PN37635AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.026,-1,55
+PN38941BM,Actividad / PBI,"Pesca - Pescados y filetes frescos, cong",dev12,0,0.026,-1,55
+PN38945BM,Actividad / PBI,MinerÃ­a - Cobre,dev12,1,0.026,-1,55
+PN01930AM,Actividad / PBI,Manufactura No Primaria - Madera y Muebl,dev12,2,0.026,-1,55
+PN14227AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.026,-1,55
+PN37624AM,Actividad / PBI,Procesadores de recursos primarios - Ref,dev12,2,0.026,1,55
+PN01767AM,Actividad / PBI,Comercio,dev12,1,0.026,-1,55
+PN01716AM,Actividad / PBI,Pesca,dev12,0,0.026,-1,55
+PD39782AM,Expectativas / confianza,Ãndice de expectativas del sector a 3 m,dev12,0,0.026,-1,55
+PN01776AM,Actividad / PBI,AgrÃ­cola,dev12,2,0.026,-1,55
+PN02026AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,2,0.026,1,55
+PN01850AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,1,0.026,-1,55
+PD41438AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Servicio,dev12,2,0.026,-1,55
+PN01716AM,Actividad / PBI,Pesca,dev12,2,0.025,-1,55
+PN38963BM,Actividad / PBI,Manufactura no primaria - Alimentos prep,dev12,2,0.025,1,55
+PD39752AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,1,0.025,-1,55
+PN01759AM,Actividad / PBI,MinerÃ­a e Hidrocarburos,dev12,0,0.025,1,55
+PN01237PM,Tipo de cambio,Real BrasileÃ±o (R),dev12,2,0.025,1,55
+PN07577NM,Expectativas / confianza,Encaje exigible - SuperÃ¡vit-DÃ©ficit - ,dev12,0,0.025,1,55
+PN01661XM,Commodities,Trigo - EEUU (US$ por toneladas),dev12,0,0.025,-1,55
+PN01876AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Oro (Kilogramos),dev12,1,0.025,-1,55
+PD39795AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,2,0.025,-1,55
+PN09545TM,Tipo de cambio,Saldo de Forwards - Ventas - Con Entrega,dev12,2,0.025,1,55
+PN02047AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.024,1,55
+PN41778EM,Expectativas / confianza,ME - Transferencias de crÃ©dito - Financ,dev12,2,0.024,-1,55
+PN37637AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.024,-1,55
+PN02125PM,Empleo / ingresos,RemuneraciÃ³n MÃ­nima Vital - Ãndice Re,dev12,0,0.024,-1,55
+PN37647AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,1,0.024,1,55
+PN02062AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.024,-1,55
+PN02026AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,1,0.024,1,55
+PN37624AM,Actividad / PBI,Procesadores de recursos primarios - Ref,dev12,1,0.024,1,55
+PN14224AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.024,-1,55
+PN37695PM,Empleo / ingresos,RemuneraciÃ³n MÃ­nima Vital - Real (S/ d,dev12,0,0.024,-1,55
+PN38935BM,Actividad / PBI,Agropecuario - Mangos,dev12,0,0.024,-1,55
+PN01268PM,Tipo de cambio,Uruguay,dev12,1,0.024,1,55
+PN00194MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Corrie,dev12,1,0.024,1,55
+PN09537TM,Tipo de cambio,Forwards Vencidos - Compras - Sin Entreg,dev12,2,0.024,-1,55
+PN37662AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.024,-1,55
+PN07577NM,Expectativas / confianza,Encaje exigible - SuperÃ¡vit-DÃ©ficit - ,dev12,1,0.024,1,55
+PN09534TM,Tipo de cambio,Forwards Pactados - Ventas - Sin Entrega,dev12,0,0.024,1,55
+PN37655AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,0,0.023,-1,55
+PN01921AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.023,-1,55
+PN01850AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,2,0.023,-1,55
+PN01846AM,Actividad / PBI,Pesca MarÃ­tima,dev12,0,0.023,-1,55
+PN01846AM,Actividad / PBI,Pesca MarÃ­tima,dev12,2,0.023,-1,55
+PN01917AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.023,-1,55
+PN38930BM,Actividad / PBI,Agropecuario - Uvas,dev12,2,0.023,-1,55
+PN38940BM,Actividad / PBI,Pesca - Aceite de pescado,dev12,0,0.023,-1,55
+PN02055AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.023,-1,55
+PN09509TM,Tipo de cambio,Forwards pactados - Compras - Con Entreg,dev12,0,0.022,1,55
+PN09543TM,Tipo de cambio,Saldo de Forwards - Compras - Sin Entreg,dev12,2,0.022,1,55
+PN02029AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.022,-1,55
+PN01763AM,Actividad / PBI,Manufactura - Procesadores Recursos Prim,dev12,2,0.022,-1,55
+PN02020AM,Actividad / PBI,Procesadores de Recursos Primarios,dev12,2,0.022,-1,55
+PN01263PM,Tipo de cambio,Brasil,dev12,1,0.022,-1,55
+PN01855AM,Actividad / PBI,Pesca Continental,dev12,1,0.022,-1,55
+PN09522TM,Tipo de cambio,Saldo Forwards - Compras - Sin Entrega,dev12,2,0.022,-1,55
+PN38663FM,Empleo / ingresos,Resultado Primario - Gastos No Financier,dev12,2,0.022,-1,55
+PD39783AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.022,-1,55
+PN00506MM,Tipo de cambio,Total a Tipo de Cambio Constante,dev12,2,0.022,1,55
+PN01927AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,2,0.022,-1,55
+PN01721AM,Actividad / PBI,Manufactura - Procesadores Recursos Prim,dev12,0,0.022,-1,55
+PN01803AM,Actividad / PBI,Pecuario - Porcino,dev12,0,0.022,1,55
+PN38941BM,Actividad / PBI,"Pesca - Pescados y filetes frescos, cong",dev12,1,0.022,-1,55
+PN01227XM,Tipo de cambio,Peso Chileno ($),dev12,2,0.022,1,55
+PN01793AM,Actividad / PBI,AgrÃ­cola - Uva,dev12,2,0.022,-1,55
+PN01758AM,Actividad / PBI,Pesca,dev12,0,0.022,-1,55
+PN00509MM,Tipo de cambio,Total mÃ¡s CrÃ©ditos de Sucursales en el,dev12,2,0.021,1,55
+PN01854AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,1,0.021,-1,55
+PN37620AM,Actividad / PBI,Procesadores de recursos primarios - AzÃ,dev12,0,0.021,1,55
+PN38943BM,Actividad / PBI,Pesca - Resto,dev12,2,0.021,-1,55
+PN01780AM,Actividad / PBI,AgrÃ­cola - Mandarina,dev12,2,0.021,1,55
+PN37667AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,0,0.021,-1,55
+PN02067AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,0,0.021,-1,55
+PN37661AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.021,-1,55
+PN02061AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.021,-1,55
+PN02078AM,Actividad / PBI,Manufactura No Primaria - Servicios Indu,dev12,2,0.021,-1,55
+PN38939BM,Actividad / PBI,Pesca - Pota,dev12,1,0.021,1,55
+PN01763AM,Actividad / PBI,Manufactura - Procesadores Recursos Prim,dev12,1,0.021,-1,55
+PN02022AM,Actividad / PBI,Procesadores de Recursos Primarios - AzÃ,dev12,0,0.021,1,55
+PN02020AM,Actividad / PBI,Procesadores de Recursos Primarios,dev12,1,0.021,-1,55
+PN02037AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.021,-1,55
+PN01910AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.021,-1,55
+PN37678AM,Actividad / PBI,Manufactura no primaria - Servicios indu,dev12,2,0.021,-1,55
+PN01912AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.021,-1,55
+PN02393FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,0,0.021,1,55
+PD41438AM,Expectativas / confianza,SituaciÃ³n actual del negocio - Servicio,dev12,0,0.021,-1,55
+PN37638AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.021,-1,55
+PN09514TM,Tipo de cambio,Forwards pactados - Ventas - Total,dev12,0,0.02,1,55
+PN38621FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones,dev12,2,0.02,-1,55
+PN02038AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.02,-1,55
+PD39758AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,2,0.02,-1,55
+PN00505MM,Tipo de cambio,Total a Tipo de Cambio Constante (millon,dev12,0,0.02,1,55
+PN37639AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.02,-1,55
+PN01934AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.02,-1,55
+PN38061GM,Empleo / ingresos,PEA Adecuadamente Empleada,dev12,1,0.02,-1,55
+PD38049AM,Expectativas / confianza,Expectativa de TC a 12 meses,dev12,2,0.02,-1,55
+PN09558TM,Tipo de cambio,Swaps Vencidos - Compras - Sin Entrega,dev12,1,0.02,1,55
+PD39772AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.02,-1,55
+PN38932BM,Actividad / PBI,Agropecuario - EspÃ¡rragos frescos,dev12,0,0.019,1,55
+PN01760AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - MinerÃ­a MetÃ,dev12,2,0.019,-1,55
+PN01761AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - Hidrocarburos,dev12,1,0.019,1,55
+PN01851AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,2,0.019,1,55
+PN07180NM,Expectativas / confianza,Depositos overnight BCRP (promedio diari,dev12,2,0.019,1,55
+PN00508MM,Tipo de cambio,Total mÃ¡s CrÃ©ditos de Sucursales en el,dev12,0,0.019,1,55
+PN09549TM,Tipo de cambio,Saldo de Forwards - Saldo Neto - Sin Ent,dev12,2,0.019,-1,55
+PN38622FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,2,0.019,-1,55
+PN01878AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Plomo (miles de ton,dev12,0,0.019,-1,55
+PN02055AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.019,-1,55
+PN37655AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,2,0.019,-1,55
+PN00508MM,Tipo de cambio,Total mÃ¡s CrÃ©ditos de Sucursales en el,dev12,1,0.018,1,55
+PN01783AM,Actividad / PBI,AgrÃ­cola - Tomate,dev12,1,0.018,-1,55
+PN01765AM,Actividad / PBI,Electricidad y Agua,dev12,0,0.018,-1,55
+PN02053AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.018,-1,55
+PN02062AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.018,-1,55
+PN01805AM,Actividad / PBI,Pecuario - Otros Pecuarios,dev12,0,0.018,-1,55
+PN02055AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.018,-1,55
+PN00505MM,Tipo de cambio,Total a Tipo de Cambio Constante (millon,dev12,1,0.018,1,55
+PN00194MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Corrie,dev12,2,0.018,1,55
+PN01938AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.018,-1,55
+PN02025AM,Actividad / PBI,Procesadores de Recursos Primarios - Con,dev12,2,0.018,1,55
+PN09564TM,Tipo de cambio,Saldo de Swaps - Compras - Sin Entrega,dev12,2,0.018,-1,55
+PN37653AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,1,0.018,-1,55
+PN09510TM,Tipo de cambio,Forwards pactados - Compras - Sin Entreg,dev12,2,0.018,-1,55
+PN37623AM,Actividad / PBI,Procesadores de recursos primarios - Con,dev12,2,0.018,1,55
+PN37655AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,1,0.018,-1,55
+PD39776AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,0,0.018,1,55
+PN37662AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.018,-1,55
+PN01785AM,Actividad / PBI,AgrÃ­cola - Yuca,dev12,2,0.018,1,55
+PN01230XM,Tipo de cambio,Peso Mexicano ($),dev12,1,0.018,-1,55
+PD41420AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.018,-1,55
+PN00504MM,Tipo de cambio,Total a Tipo de Cambio Corriente,dev12,1,0.017,-1,55
+PN07478NM,Expectativas / confianza,Fondos de encaje - Cuenta Corriente BCRP,dev12,1,0.017,1,55
+PD39795AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,1,0.017,-1,55
+PN02031AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.017,-1,55
+PN37630AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.017,-1,55
+PN00506MM,Tipo de cambio,Total a Tipo de Cambio Constante,dev12,1,0.017,1,55
+PN01760AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - MinerÃ­a MetÃ,dev12,0,0.017,1,55
+PN09558TM,Tipo de cambio,Swaps Vencidos - Compras - Sin Entrega,dev12,0,0.017,1,55
+PN38965BM,Actividad / PBI,Manufactura no primaria - Productos de h,dev12,2,0.017,1,55
+PD41427AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,2,0.017,-1,55
+PN01782AM,Actividad / PBI,AgrÃ­cola - Alfalfa,dev12,0,0.017,-1,55
+PN07180NM,Expectativas / confianza,Depositos overnight BCRP (promedio diari,dev12,1,0.016,1,55
+PN02047AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.016,1,55
+PN01781AM,Actividad / PBI,AgrÃ­cola - Naranja,dev12,2,0.016,1,55
+PD41421AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.016,1,55
+PN41682EM,Expectativas / confianza,MN - Transferencias de crÃ©dito - Financ,dev12,0,0.016,1,55
+PN07180NM,Expectativas / confianza,Depositos overnight BCRP (promedio diari,dev12,0,0.016,1,55
+PN02223FM,Empleo / ingresos,Resultado Primario - Gastos No Financier,dev12,0,0.016,1,55
+PN01910AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.016,-1,55
+PN01850AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,0,0.016,-1,55
+PN09549TM,Tipo de cambio,Saldo de Forwards - Saldo Neto - Sin Ent,dev12,0,0.016,1,55
+PN38623FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,2,0.016,-1,55
+PN01906AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,2,0.016,1,55
+PN02024AM,Actividad / PBI,Procesadores de Recursos Primarios - Har,dev12,0,0.016,-1,55
+PN37647AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,0,0.016,1,55
+PN01721AM,Actividad / PBI,Manufactura - Procesadores Recursos Prim,dev12,2,0.016,-1,55
+PN01766AM,Actividad / PBI,ConstrucciÃ³n,dev12,0,0.016,-1,55
+PN01879AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Zinc (miles de tone,dev12,0,0.016,-1,55
+PN37622AM,Actividad / PBI,Procesadores de recursos primarios - Har,dev12,0,0.016,-1,55
+PN01848AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Industrial - A,dev12,0,0.016,-1,55
+PN38068GM,Empleo / ingresos,Tasa de Desempleo (%) - Por Grupos de Ed,dev12,1,0.016,-1,55
+PN01795AM,Actividad / PBI,AgrÃ­cola - Mango,dev12,1,0.016,-1,55
+PN38941BM,Actividad / PBI,"Pesca - Pescados y filetes frescos, cong",dev12,2,0.016,-1,55
+PN41794EM,Expectativas / confianza,ME - Transferencias de crÃ©dito - Monto ,dev12,2,0.015,-1,55
+PN09569TM,Tipo de cambio,Saldo de Swaps - Saldo Neto - Con Entreg,dev12,1,0.015,1,55
+PN38933BM,Actividad / PBI,Agropecuario - ArÃ¡ndanos,dev12,0,0.015,1,55
+PN07478NM,Expectativas / confianza,Fondos de encaje - Cuenta Corriente BCRP,dev12,0,0.015,1,55
+PN01771AM,Actividad / PBI,Sectores Primarios,dev12,2,0.015,-1,55
+PN01768AM,Actividad / PBI,Otros Servicios,dev12,0,0.015,-1,55
+PN01941AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.015,-1,55
+PN01789AM,Actividad / PBI,AgrÃ­cola - CafÃ©,dev12,2,0.015,1,55
+PN09562TM,Tipo de cambio,Swaps Vencidos - Ventas - Total,dev12,0,0.015,1,55
+PN01231XM,Tipo de cambio,Franco Suizo ($),dev12,1,0.015,-1,55
+PN00509MM,Tipo de cambio,Total mÃ¡s CrÃ©ditos de Sucursales en el,dev12,1,0.015,1,55
+PN01937AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.015,-1,55
+PN01796AM,Actividad / PBI,AgrÃ­cola - Cacao,dev12,2,0.015,1,55
+PN38971BM,Actividad / PBI,Manufactura no primaria - Resto,dev12,2,0.015,-1,55
+PN37674AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,2,0.014,-1,55
+PN09546TM,Tipo de cambio,Saldo de Forwards - Ventas - Sin Entrega,dev12,0,0.014,1,55
+PN01759AM,Actividad / PBI,MinerÃ­a e Hidrocarburos,dev12,2,0.014,-1,55
+PN37677AM,Actividad / PBI,Manufactura no primaria - Manufacturas d,dev12,2,0.014,-1,55
+PN38943BM,Actividad / PBI,Pesca - Resto,dev12,1,0.014,-1,55
+PN38940BM,Actividad / PBI,Pesca - Aceite de pescado,dev12,1,0.014,-1,55
+PN01853AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,1,0.014,-1,55
+PN37678AM,Actividad / PBI,Manufactura no primaria - Servicios indu,dev12,1,0.014,-1,55
+PN37695PM,Empleo / ingresos,RemuneraciÃ³n MÃ­nima Vital - Real (S/ d,dev12,1,0.014,-1,55
+PN01719AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - Hidrocarburos,dev12,0,0.014,-1,55
+PN01881AM,Actividad / PBI,Hidrocarburos,dev12,0,0.014,-1,55
+PN37625AM,Actividad / PBI,Procesadores de recursos primarios - Ref,dev12,2,0.014,-1,55
+PN01252PM,Tipo de cambio,Bilateral,dev12,1,0.014,-1,55
+PD39774AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.014,1,55
+PN02027AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,2,0.014,-1,55
+PN02078AM,Actividad / PBI,Manufactura No Primaria - Servicios Indu,dev12,1,0.014,-1,55
+PN02125PM,Empleo / ingresos,RemuneraciÃ³n MÃ­nima Vital - Ãndice Re,dev12,1,0.014,-1,55
+PN02074AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,2,0.014,-1,55
+PN02077AM,Actividad / PBI,Manufactura No Primaria - Manufacturas D,dev12,2,0.014,-1,55
+PD39795AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,0,0.014,-1,55
+PN38945BM,Actividad / PBI,MinerÃ­a - Cobre,dev12,0,0.013,-1,55
+PD39778AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,2,0.013,-1,55
+PD39781AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.013,-1,55
+PN09561TM,Tipo de cambio,Swaps Vencidos - Ventas - Sin Entrega,dev12,0,0.013,1,55
+PN01790AM,Actividad / PBI,AgrÃ­cola - CaÃ±a de AzÃºcar,dev12,1,0.013,1,55
+PN41698EM,Expectativas / confianza,MN - Transferencias de crÃ©dito - Monto ,dev12,0,0.013,-1,55
+PD39784AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.013,1,55
+PN01793AM,Actividad / PBI,AgrÃ­cola - Uva,dev12,1,0.013,-1,55
+PN07114NM,Expectativas / confianza,Encaje exigible - SuperÃ¡vit - DÃ©ficit ,dev12,2,0.013,-1,55
+PN38943BM,Actividad / PBI,Pesca - Resto,dev12,0,0.013,-1,55
+PD39784AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.013,-1,55
+PD41420AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.013,-1,55
+PN37659AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.013,1,55
+PN38663FM,Empleo / ingresos,Resultado Primario - Gastos No Financier,dev12,1,0.013,-1,55
+PN38624FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,2,0.013,-1,55
+PN37631AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.013,-1,55
+PD39766AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.013,-1,55
+PN02032AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.013,-1,55
+PN02059AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.013,1,55
+PN01880AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Molibdeno (miles de,dev12,2,0.013,-1,55
+PD39775AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.012,-1,55
+PN38927BM,Actividad / PBI,Agropecuario,dev12,2,0.012,-1,55
+PN38934BM,Actividad / PBI,"Agropecuario - Cereales, leguminosas y s",dev12,2,0.012,-1,55
+PN38623FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,0,0.012,1,55
+PN01230XM,Tipo de cambio,Peso Mexicano ($),dev12,2,0.012,-1,55
+PN01252PM,Tipo de cambio,Bilateral,dev12,0,0.012,-1,55
+PN06982NM,Expectativas / confianza,Fondos de encaje - Caja - Confianza S.A.,dev12,2,0.012,1,55
+PN00507MM,Tipo de cambio,Total a Tipo de Cambio Constante,dev12,0,0.012,1,55
+PN01798AM,Actividad / PBI,AgrÃ­cola - Quinua,dev12,0,0.012,-1,55
+PN02391FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones,dev12,0,0.012,1,55
+PD39751AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.012,-1,55
+PN38966BM,Actividad / PBI,Manufactura no primaria - JoyerÃ­a,dev12,0,0.012,-1,55
+PD37981AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.011,1,55
+PN38973BM,Actividad / PBI,Otros,dev12,2,0.011,-1,55
+PN09535TM,Tipo de cambio,Forwards Pactados - Ventas - Total,dev12,0,0.011,1,55
+PN01802AM,Actividad / PBI,Pecuario - Huevos,dev12,0,0.011,1,55
+PD39792AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.011,1,55
+PN01901AM,Actividad / PBI,Procesadores de Recursos Primarios - Arr,dev12,2,0.011,1,55
+PN37674AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,1,0.011,-1,55
+PN38965BM,Actividad / PBI,Manufactura no primaria - Productos de h,dev12,1,0.011,1,55
+PN09544TM,Tipo de cambio,Saldo de Forwards - Compras - Total,dev12,2,0.011,1,55
+PD39777AM,Expectativas / confianza,Ãndice de producciÃ³n respecto al mes a,dev12,0,0.011,-1,55
+PN02124PM,Empleo / ingresos,RemuneraciÃ³n MÃ­nima Vital - Nominal (S,dev12,0,0.011,1,55
+PN38621FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones,dev12,1,0.011,-1,55
+PN01782AM,Actividad / PBI,AgrÃ­cola - Alfalfa,dev12,1,0.011,-1,55
+PN38938BM,Actividad / PBI,Pesca - Harina de pescado,dev12,2,0.011,-1,55
+PN37653AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,0,0.011,-1,55
+PN38066GM,Empleo / ingresos,Tasa de Desempleo (%) - Por Grupos de Ed,dev12,1,0.011,-1,55
+PN14223AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.011,1,55
+PN37630AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.011,-1,55
+PN02031AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.011,-1,55
+PN01941AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.011,-1,55
+PN37634AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.011,1,55
+PN02074AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,1,0.011,-1,55
+PN01777AM,Actividad / PBI,AgrÃ­cola - Papa,dev12,0,0.011,-1,55
+PN01719AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - Hidrocarburos,dev12,1,0.011,-1,55
+PN01881AM,Actividad / PBI,Hidrocarburos,dev12,1,0.011,-1,55
+PN01883AM,Actividad / PBI,Hidrocarburos - LÃ­quidos de gas natural,dev12,0,0.011,1,55
+PN02053AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.011,-1,55
+PN01795AM,Actividad / PBI,AgrÃ­cola - Mango,dev12,2,0.01,-1,55
+PN01227XM,Tipo de cambio,Peso Chileno ($),dev12,1,0.01,1,55
+PN00502MM,Tipo de cambio,Total a Tipo de Cambio Corriente (millon,dev12,0,0.01,-1,55
+PD41435AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.01,-1,55
+PN38064GM,Empleo / ingresos,Tasa de Desempleo (%) - Por GÃ©nero - Ho,dev12,2,0.01,-1,55
+PD41429AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.01,-1,55
+PN38928BM,Actividad / PBI,"Agropecuario - Frutas, legumbres y horta",dev12,0,0.01,-1,55
+PN09516TM,Tipo de cambio,Forwards vencidos - Compras - Sin Entreg,dev12,2,0.01,-1,55
+PN02057AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.01,-1,55
+PD41419AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.01,-1,55
+PN37657AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.01,-1,55
+PN38930BM,Actividad / PBI,Agropecuario - Uvas,dev12,1,0.01,-1,55
+PN01941AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.01,-1,55
+PN01787AM,Actividad / PBI,AgrÃ­cola - Ajo,dev12,0,0.01,1,55
+PN38622FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,1,0.01,-1,55
+PN00502MM,Tipo de cambio,Total a Tipo de Cambio Corriente (millon,dev12,2,0.01,-1,55
+PN38056GM,Empleo / ingresos,PEA Ocupada - Por CategorÃ­a Ocupacional,dev12,2,0.01,1,55
+PN00510MM,Tipo de cambio,Total mÃ¡s CrÃ©ditos de Sucursales en el,dev12,0,0.01,1,55
+PN09550TM,Tipo de cambio,Saldo de Forwards - Saldo Neto - Total,dev12,1,0.01,-1,55
+PN01798AM,Actividad / PBI,AgrÃ­cola - Quinua,dev12,1,0.01,-1,55
+PN38623FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,1,0.01,-1,55
+PN37629AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.009,-1,55
+PN07511NM,Expectativas / confianza,Fondos de encaje - Total - Confianza S.A,dev12,2,0.009,1,55
+PN02059AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.009,1,55
+PN37659AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.009,1,55
+PN01771AM,Actividad / PBI,Sectores Primarios,dev12,1,0.009,-1,55
+PN01661XM,Commodities,Trigo - EEUU (US$ por toneladas),dev12,1,0.009,-1,55
+PN38624FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,1,0.009,-1,55
+PN01907AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,0,0.009,-1,55
+PN01761AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - Hidrocarburos,dev12,2,0.009,1,55
+PN02030AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.009,-1,55
+PD39771AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.009,-1,55
+PN01902AM,Actividad / PBI,Procesadores de Recursos Primarios - AzÃ,dev12,1,0.009,-1,55
+PN01267PM,Tipo de cambio,MÃ©xico,dev12,1,0.009,-1,55
+PN01780AM,Actividad / PBI,AgrÃ­cola - Mandarina,dev12,1,0.009,1,55
+PN01786AM,Actividad / PBI,AgrÃ­cola - MaÃ­z AmilÃ¡ceo,dev12,2,0.009,1,55
+PN02223FM,Empleo / ingresos,Resultado Primario - Gastos No Financier,dev12,2,0.009,-1,55
+PN09537TM,Tipo de cambio,Forwards Vencidos - Compras - Sin Entreg,dev12,1,0.009,-1,55
+PN09556TM,Tipo de cambio,Swaps Pactados - Ventas - Total,dev12,0,0.008,1,55
+PN01902AM,Actividad / PBI,Procesadores de Recursos Primarios - AzÃ,dev12,2,0.008,-1,55
+PN02391FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones,dev12,2,0.008,-1,55
+PN01795AM,Actividad / PBI,AgrÃ­cola - Mango,dev12,0,0.008,-1,55
+PD39754AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.008,-1,55
+PN00198MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Consta,dev12,1,0.008,-1,55
+PN01875AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Hierro (miles de to,dev12,1,0.008,-1,55
+PN01777AM,Actividad / PBI,AgrÃ­cola - Papa,dev12,1,0.008,-1,55
+PN07280NM,Expectativas / confianza,Obligaciones sujetas a encaje - VariaciÃ,dev12,1,0.008,-1,55
+PN37631AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.008,-1,55
+PN01882AM,Actividad / PBI,Hidrocarburos - PetrÃ³leo (miles de barr,dev12,1,0.008,-1,55
+PN02042AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,1,0.008,1,55
+PN37642AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,1,0.008,1,55
+PN02032AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.008,-1,55
+PN01247PM,Tipo de cambio,Promedio del Sistema Bancario - var% men,dev12,0,0.008,-1,55
+PN01650XM,Commodities,AzÃºcar - Cont.14 (US$ por toneladas),dev12,1,0.008,1,55
+PN01262PM,Tipo de cambio,Argentina,dev12,0,0.008,-1,55
+PN38939BM,Actividad / PBI,Pesca - Pota,dev12,0,0.008,1,55
+PN09571TM,Tipo de cambio,Saldo de Swaps - Saldo Neto - Total,dev12,2,0.008,-1,55
+PN09562TM,Tipo de cambio,Swaps Vencidos - Ventas - Total,dev12,1,0.008,1,55
+PD38042AM,Expectativas / confianza,Ãndice de inventarios respecto al mes a,dev12,0,0.007,1,55
+PN02038AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.007,-1,55
+PN01267PM,Tipo de cambio,MÃ©xico,dev12,2,0.007,-1,55
+PN01855AM,Actividad / PBI,Pesca Continental,dev12,2,0.007,-1,55
+PN41778EM,Expectativas / confianza,ME - Transferencias de crÃ©dito - Financ,dev12,0,0.007,-1,55
+PN00502MM,Tipo de cambio,Total a Tipo de Cambio Corriente (millon,dev12,1,0.007,-1,55
+PN02393FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,2,0.007,-1,55
+PN02392FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,2,0.007,-1,55
+PN37674AM,Actividad / PBI,Manufactura no primaria - Productos metÃ,dev12,0,0.007,-1,55
+PN09538TM,Tipo de cambio,Forwards Vencidos - Compras - Total,dev12,2,0.007,-1,55
+PN37639AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.007,-1,55
+PN01851AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,1,0.007,1,55
+PN38933BM,Actividad / PBI,Agropecuario - ArÃ¡ndanos,dev12,1,0.007,1,55
+PN07280NM,Expectativas / confianza,Obligaciones sujetas a encaje - VariaciÃ,dev12,2,0.007,-1,55
+PN07114NM,Expectativas / confianza,Encaje exigible - SuperÃ¡vit - DÃ©ficit ,dev12,1,0.007,-1,55
+PN38663FM,Empleo / ingresos,Resultado Primario - Gastos No Financier,dev12,0,0.007,1,55
+PN09511TM,Tipo de cambio,Forwards pactados - Compras - Total,dev12,2,0.007,-1,55
+PN37634AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.007,1,55
+PD39779AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,2,0.007,-1,55
+PN09561TM,Tipo de cambio,Swaps Vencidos - Ventas - Sin Entrega,dev12,1,0.007,1,55
+PN09532TM,Tipo de cambio,Forwards Pactados - Compras - Total,dev12,1,0.007,1,55
+PN02074AM,Actividad / PBI,Manufactura No Primaria - Productos MetÃ,dev12,0,0.007,-1,55
+PN01267PM,Tipo de cambio,MÃ©xico,dev12,0,0.007,-1,55
+PN14223AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.007,1,55
+PN01650XM,Commodities,AzÃºcar - Cont.14 (US$ por toneladas),dev12,0,0.007,1,55
+PD39775AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.007,1,55
+PD39778AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,1,0.007,-1,55
+PN01853AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,0,0.006,-1,55
+PN01852AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,2,0.006,-1,55
+PN00508MM,Tipo de cambio,Total mÃ¡s CrÃ©ditos de Sucursales en el,dev12,2,0.006,1,55
+PN01804AM,Actividad / PBI,Pecuario - Leche,dev12,2,0.006,-1,55
+PN38971BM,Actividad / PBI,Manufactura no primaria - Resto,dev12,0,0.006,-1,55
+PN01731AM,Actividad / PBI,PBI Desestacionalizado - Var% mensual,dev12,2,0.006,1,55
+PN38963BM,Actividad / PBI,Manufactura no primaria - Alimentos prep,dev12,1,0.006,1,55
+PN41794EM,Expectativas / confianza,ME - Transferencias de crÃ©dito - Monto ,dev12,0,0.006,-1,55
+PN38971BM,Actividad / PBI,Manufactura no primaria - Resto,dev12,1,0.006,-1,55
+PN37678AM,Actividad / PBI,Manufactura no primaria - Servicios indu,dev12,0,0.006,-1,55
+PN01783AM,Actividad / PBI,AgrÃ­cola - Tomate,dev12,0,0.006,-1,55
+PN02078AM,Actividad / PBI,Manufactura No Primaria - Servicios Indu,dev12,0,0.006,-1,55
+PN01781AM,Actividad / PBI,AgrÃ­cola - Naranja,dev12,1,0.006,1,55
+PN01910AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.006,-1,55
+PN01907AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,1,0.006,-1,55
+PN01875AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Hierro (miles de to,dev12,0,0.006,-1,55
+PN38931BM,Actividad / PBI,Agropecuario - Paltas,dev12,2,0.006,1,55
+PN01252PM,Tipo de cambio,Bilateral,dev12,2,0.006,-1,55
+PN01247PM,Tipo de cambio,Promedio del Sistema Bancario - var% men,dev12,1,0.006,-1,55
+PN07114NM,Expectativas / confianza,Encaje exigible - SuperÃ¡vit - DÃ©ficit ,dev12,0,0.006,-1,55
+PN37623AM,Actividad / PBI,Procesadores de recursos primarios - Con,dev12,1,0.006,1,55
+PN37618AM,Actividad / PBI,Procesadores de recursos primarios,dev12,2,0.006,-1,55
+PN02025AM,Actividad / PBI,Procesadores de Recursos Primarios - Con,dev12,1,0.006,1,55
+PN02020AM,Actividad / PBI,Procesadores de Recursos Primarios,dev12,0,0.006,-1,55
+PN01763AM,Actividad / PBI,Manufactura - Procesadores Recursos Prim,dev12,0,0.006,-1,55
+PN37625AM,Actividad / PBI,Procesadores de recursos primarios - Ref,dev12,1,0.006,-1,55
+PN37631AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.006,-1,55
+PN07511NM,Expectativas / confianza,Fondos de encaje - Total - Confianza S.A,dev12,0,0.006,1,55
+PN38957BM,Actividad / PBI,Hidrocarburos - PetrÃ³leo crudo y deriva,dev12,2,0.006,-1,55
+PN02027AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,1,0.006,-1,55
+PN02032AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.006,-1,55
+PN02061AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.005,-1,55
+PN37619AM,Actividad / PBI,Procesadores de recursos primarios - Arr,dev12,0,0.005,-1,55
+PN01658XM,Commodities,NÃ­quel - LME (Â¢US$ por libras),dev12,0,0.005,-1,55
+PN37657AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.005,-1,55
+PN37661AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.005,-1,55
+PN01778AM,Actividad / PBI,AgrÃ­cola - Arroz CÃ¡scara,dev12,0,0.005,-1,55
+PD39785AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,1,0.005,-1,55
+PN02021AM,Actividad / PBI,Procesadores de Recursos Primarios - Arr,dev12,0,0.005,-1,55
+PN37618AM,Actividad / PBI,Procesadores de recursos primarios,dev12,1,0.005,-1,55
+PN01779AM,Actividad / PBI,AgrÃ­cola - Cebolla,dev12,2,0.005,-1,55
+PD39779AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,1,0.005,-1,55
+PN02392FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,0,0.005,1,55
+PN01782AM,Actividad / PBI,AgrÃ­cola - Alfalfa,dev12,2,0.005,-1,55
+PN06982NM,Expectativas / confianza,Fondos de encaje - Caja - Confianza S.A.,dev12,1,0.005,1,55
+PN01794AM,Actividad / PBI,AgrÃ­cola - Aceituna,dev12,0,0.005,-1,55
+PN00503MM,Tipo de cambio,Total a Tipo de Cambio Corriente,dev12,2,0.005,1,55
+PN09560TM,Tipo de cambio,Swaps Vencidos - Ventas - Con Entrega,dev12,0,0.005,1,55
+PN09560TM,Tipo de cambio,Swaps Vencidos - Ventas - Con Entrega,dev12,1,0.005,1,55
+PN01905AM,Actividad / PBI,Procesadores de Recursos Primarios - Con,dev12,1,0.005,-1,55
+PN01905AM,Actividad / PBI,Procesadores de Recursos Primarios - Con,dev12,0,0.005,-1,55
+PN00505MM,Tipo de cambio,Total a Tipo de Cambio Constante (millon,dev12,2,0.005,1,55
+PD41437AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.005,-1,55
+PN38061GM,Empleo / ingresos,PEA Adecuadamente Empleada,dev12,2,0.005,1,55
+PN09532TM,Tipo de cambio,Forwards Pactados - Compras - Total,dev12,0,0.005,1,55
+PN07511NM,Expectativas / confianza,Fondos de encaje - Total - Confianza S.A,dev12,1,0.005,1,55
+PN01912AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.005,-1,55
+PN02057AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.005,-1,55
+PD39756AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.005,-1,55
+PN01755AM,Actividad / PBI,Agropecuario,dev12,0,0.005,-1,55
+PN01756AM,Actividad / PBI,Agropecuario - AgrÃ­cola,dev12,0,0.005,-1,55
+PN38621FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones,dev12,0,0.005,1,55
+PN38931BM,Actividad / PBI,Agropecuario - Paltas,dev12,0,0.005,-1,55
+PD41421AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.005,1,55
+PN09510TM,Tipo de cambio,Forwards pactados - Compras - Sin Entreg,dev12,1,0.005,-1,55
+PN02394FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,2,0.005,-1,55
+PN09537TM,Tipo de cambio,Forwards Vencidos - Compras - Sin Entreg,dev12,0,0.005,-1,55
+PN01907AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,2,0.005,-1,55
+PN38063GM,Empleo / ingresos,Tasa de Desempleo (%),dev12,0,0.005,-1,55
+PN38064GM,Empleo / ingresos,Tasa de Desempleo (%) - Por GÃ©nero - Ho,dev12,1,0.005,1,55
+PN37667AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,1,0.004,-1,55
+PN01227XM,Tipo de cambio,Peso Chileno ($),dev12,0,0.004,1,55
+PD39776AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,1,0.004,1,55
+PN09567TM,Tipo de cambio,Saldo de Swaps - Ventas - Sin Entrega,dev12,2,0.004,1,55
+PN02067AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,1,0.004,-1,55
+PD39774AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,1,0.004,1,55
+PN37636AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.004,1,55
+PN38955BM,Actividad / PBI,MinerÃ­a - Resto,dev12,2,0.004,1,55
+PD39757AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,2,0.004,1,55
+PN37632AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.004,-1,55
+PN02033AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.004,-1,55
+PD39792AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.004,-1,55
+PN37695PM,Empleo / ingresos,RemuneraciÃ³n MÃ­nima Vital - Real (S/ d,dev12,2,0.004,-1,55
+PN01873AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Cobre (miles de ton,dev12,2,0.004,1,55
+PN09550TM,Tipo de cambio,Saldo de Forwards - Saldo Neto - Total,dev12,0,0.004,1,55
+PN01852AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,1,0.004,-1,55
+PN01851AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,0,0.004,1,55
+PN01787AM,Actividad / PBI,AgrÃ­cola - Ajo,dev12,2,0.004,-1,55
+PN01237PM,Tipo de cambio,Real BrasileÃ±o (R),dev12,1,0.004,1,55
+PN02125PM,Empleo / ingresos,RemuneraciÃ³n MÃ­nima Vital - Ãndice Re,dev12,2,0.004,-1,55
+PN02223FM,Empleo / ingresos,Resultado Primario - Gastos No Financier,dev12,1,0.004,-1,55
+PN38083AM,Actividad / PBI,Pesca Continental - Congelado,dev12,2,0.004,-1,55
+PN38929BM,Actividad / PBI,Agropecuario - CafÃ©,dev12,0,0.004,1,55
+PN01719AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - Hidrocarburos,dev12,2,0.004,-1,55
+PN38968BM,Actividad / PBI,Manufactura no primaria - Productos lÃ¡c,dev12,2,0.004,1,55
+PD39754AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.004,-1,55
+PN38937BM,Actividad / PBI,Pesca,dev12,2,0.004,-1,55
+PN01901AM,Actividad / PBI,Procesadores de Recursos Primarios - Arr,dev12,1,0.004,1,55
+PD39756AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.004,-1,55
+PN01881AM,Actividad / PBI,Hidrocarburos,dev12,2,0.004,-1,55
+PN02036AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.004,1,55
+PN01906AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,0,0.003,-1,55
+PN01856AM,Actividad / PBI,Pesca Continental - Fresco,dev12,1,0.003,-1,55
+PN01757AM,Actividad / PBI,Agropecuario - Pecuario,dev12,0,0.003,-1,55
+PN02036AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.003,1,55
+PN09510TM,Tipo de cambio,Forwards pactados - Compras - Sin Entreg,dev12,0,0.003,-1,55
+PN38934BM,Actividad / PBI,"Agropecuario - Cereales, leguminosas y s",dev12,1,0.003,-1,55
+PN01792AM,Actividad / PBI,AgrÃ­cola - EspÃ¡rrago,dev12,0,0.003,1,55
+PN01791AM,Actividad / PBI,AgrÃ­cola - MaÃ­z Amarillo Duro,dev12,2,0.003,1,55
+PN02393FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,1,0.003,-1,55
+PN38940BM,Actividad / PBI,Pesca - Aceite de pescado,dev12,2,0.003,-1,55
+PN09532TM,Tipo de cambio,Forwards Pactados - Compras - Total,dev12,2,0.003,1,55
+PN00503MM,Tipo de cambio,Total a Tipo de Cambio Corriente,dev12,1,0.003,1,55
+PN01247PM,Tipo de cambio,Promedio del Sistema Bancario - var% men,dev12,2,0.003,-1,55
+PN37636AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.003,1,55
+PN02052AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,0,0.003,1,55
+PN02022AM,Actividad / PBI,Procesadores de Recursos Primarios - AzÃ,dev12,1,0.003,1,55
+PN14222AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.003,-1,55
+PN09569TM,Tipo de cambio,Saldo de Swaps - Saldo Neto - Con Entreg,dev12,0,0.003,1,55
+PN01268PM,Tipo de cambio,Uruguay,dev12,0,0.003,1,55
+PN38056GM,Empleo / ingresos,PEA Ocupada - Por CategorÃ­a Ocupacional,dev12,1,0.003,-1,55
+PN01803AM,Actividad / PBI,Pecuario - Porcino,dev12,1,0.003,1,55
+PN38066GM,Empleo / ingresos,Tasa de Desempleo (%) - Por Grupos de Ed,dev12,0,0.003,-1,55
+PD39779AM,Expectativas / confianza,Ãndice de Ã³rdenes de compra respecto a,dev12,0,0.003,-1,55
+PN09561TM,Tipo de cambio,Swaps Vencidos - Ventas - Sin Entrega,dev12,2,0.003,1,55
+PN38955BM,Actividad / PBI,MinerÃ­a - Resto,dev12,1,0.003,1,55
+PN09556TM,Tipo de cambio,Swaps Pactados - Ventas - Total,dev12,2,0.003,1,55
+PN02021AM,Actividad / PBI,Procesadores de Recursos Primarios - Arr,dev12,2,0.003,1,55
+PN02391FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones,dev12,1,0.003,-1,55
+PN01767AM,Actividad / PBI,Comercio,dev12,0,0.003,-1,55
+PN37620AM,Actividad / PBI,Procesadores de recursos primarios - AzÃ,dev12,1,0.003,1,55
+PN37619AM,Actividad / PBI,Procesadores de recursos primarios - Arr,dev12,2,0.003,1,55
+PN37628AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.003,-1,55
+PN37652AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,0,0.003,1,55
+PN01650XM,Commodities,AzÃºcar - Cont.14 (US$ por toneladas),dev12,2,0.003,1,55
+PN09562TM,Tipo de cambio,Swaps Vencidos - Ventas - Total,dev12,2,0.002,1,55
+PN01262PM,Tipo de cambio,Argentina,dev12,2,0.002,1,55
+PN01260PM,Tipo de cambio,Multilateral,dev12,1,0.002,-1,55
+PN02392FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,1,0.002,-1,55
+PN01790AM,Actividad / PBI,AgrÃ­cola - CaÃ±a de AzÃºcar,dev12,2,0.002,1,55
+PN01939AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.002,-1,55
+PN01787AM,Actividad / PBI,AgrÃ­cola - Ajo,dev12,1,0.002,1,55
+PN37660AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,1,0.002,-1,55
+PN37625AM,Actividad / PBI,Procesadores de recursos primarios - Ref,dev12,0,0.002,-1,55
+PN37660AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,2,0.002,-1,55
+PN41698EM,Expectativas / confianza,MN - Transferencias de crÃ©dito - Monto ,dev12,1,0.002,-1,55
+PD39758AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,1,0.002,-1,55
+PD39752AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,0,0.002,-1,55
+PN38963BM,Actividad / PBI,Manufactura no primaria - Alimentos prep,dev12,0,0.002,-1,55
+PN02052AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,2,0.002,-1,55
+PN01883AM,Actividad / PBI,Hidrocarburos - LÃ­quidos de gas natural,dev12,1,0.002,1,55
+PD41421AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,2,0.002,-1,55
+PN38932BM,Actividad / PBI,Agropecuario - EspÃ¡rragos frescos,dev12,1,0.002,1,55
+PN01757AM,Actividad / PBI,Agropecuario - Pecuario,dev12,1,0.002,-1,55
+PN38083AM,Actividad / PBI,Pesca Continental - Congelado,dev12,1,0.002,-1,55
+PN38929BM,Actividad / PBI,Agropecuario - CafÃ©,dev12,1,0.002,1,55
+PN01902AM,Actividad / PBI,Procesadores de Recursos Primarios - AzÃ,dev12,0,0.002,-1,55
+PN01856AM,Actividad / PBI,Pesca Continental - Fresco,dev12,2,0.002,1,55
+PN01880AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Molibdeno (miles de,dev12,1,0.002,-1,55
+PN01876AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Oro (Kilogramos),dev12,0,0.002,-1,55
+PN38927BM,Actividad / PBI,Agropecuario,dev12,0,0.002,1,55
+PN41778EM,Expectativas / confianza,ME - Transferencias de crÃ©dito - Financ,dev12,1,0.002,-1,55
+PN41698EM,Expectativas / confianza,MN - Transferencias de crÃ©dito - Monto ,dev12,2,0.002,-1,55
+PN00195MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Corrie,dev12,0,0.002,-1,55
+PN00507MM,Tipo de cambio,Total a Tipo de Cambio Constante,dev12,1,0.002,1,55
+PN01801AM,Actividad / PBI,Pecuario - Vacuno,dev12,0,0.002,-1,55
+PN01802AM,Actividad / PBI,Pecuario - Huevos,dev12,2,0.002,-1,55
+PN00506MM,Tipo de cambio,Total a Tipo de Cambio Constante,dev12,0,0.002,1,55
+PN09517TM,Tipo de cambio,Forwards vencidos - Compras - Total,dev12,2,0.002,-1,55
+PN00198MM,Tipo de cambio,Liquidez Total - a Tipo de Cambio Consta,dev12,0,0.002,1,55
+PN01796AM,Actividad / PBI,AgrÃ­cola - Cacao,dev12,1,0.002,1,55
+PD39791AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.002,-1,55
+PD39793AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,0,0.002,-1,55
+PN00510MM,Tipo de cambio,Total mÃ¡s CrÃ©ditos de Sucursales en el,dev12,1,0.002,1,55
+PN01792AM,Actividad / PBI,AgrÃ­cola - EspÃ¡rrago,dev12,1,0.002,1,55
+PN02394FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,1,0.002,-1,55
+PN01913AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.002,-1,55
+PN37623AM,Actividad / PBI,Procesadores de recursos primarios - Con,dev12,0,0.002,1,55
+PN09567TM,Tipo de cambio,Saldo de Swaps - Ventas - Sin Entrega,dev12,1,0.002,1,55
+PD39778AM,Expectativas / confianza,Ãndice de ventas respecto al mes anteri,dev12,0,0.002,-1,55
+PN01666XM,Commodities,Harina Soya - EEUU (US$ por toneladas),dev12,2,0.002,-1,55
+PD37981AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.002,-1,55
+PN37652AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,1,0.002,1,55
+PN02027AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,0,0.002,-1,55
+PN01263PM,Tipo de cambio,Brasil,dev12,2,0.002,-1,55
+PN01789AM,Actividad / PBI,AgrÃ­cola - CafÃ©,dev12,1,0.002,1,55
+PN02060AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.002,-1,55
+PN02052AM,Actividad / PBI,Manufactura No Primaria - Industria de P,dev12,1,0.002,1,55
+PN41794EM,Expectativas / confianza,ME - Transferencias de crÃ©dito - Monto ,dev12,1,0.002,-1,55
+PN01757AM,Actividad / PBI,Agropecuario - Pecuario,dev12,2,0.002,-1,55
+PN37652AM,Actividad / PBI,Manufactura no primaria - Industria de p,dev12,2,0.002,-1,55
+PN02060AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,2,0.002,-1,55
+PN02025AM,Actividad / PBI,Procesadores de Recursos Primarios - Con,dev12,0,0.002,1,55
+PN37634AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.001,1,55
+PN02023AM,Actividad / PBI,Procesadores de Recursos Primarios - Pro,dev12,0,0.001,1,55
+PN02023AM,Actividad / PBI,Procesadores de Recursos Primarios - Pro,dev12,2,0.001,1,55
+PD39766AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,0,0.001,1,55
+PN37632AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.001,-1,55
+PN37619AM,Actividad / PBI,Procesadores de recursos primarios - Arr,dev12,1,0.001,-1,55
+PN01666XM,Commodities,Harina Soya - EEUU (US$ por toneladas),dev12,1,0.001,-1,55
+PN02061AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.001,-1,55
+PN02033AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.001,-1,55
+PN37628AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.001,-1,55
+PN01658XM,Commodities,NÃ­quel - LME (Â¢US$ por libras),dev12,1,0.001,-1,55
+PN01658XM,Commodities,NÃ­quel - LME (Â¢US$ por libras),dev12,2,0.001,1,55
+PN01778AM,Actividad / PBI,AgrÃ­cola - Arroz CÃ¡scara,dev12,2,0.001,1,55
+PN01778AM,Actividad / PBI,AgrÃ­cola - Arroz CÃ¡scara,dev12,1,0.001,-1,55
+PN01777AM,Actividad / PBI,AgrÃ­cola - Papa,dev12,2,0.001,-1,55
+PN37661AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.001,-1,55
+PN09553TM,Tipo de cambio,Swaps Pactados - Compras - Total,dev12,1,0.001,-1,55
+PN01939AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.001,-1,55
+PN01939AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,1,0.001,-1,55
+PN38952BM,Actividad / PBI,MinerÃ­a - Molibdeno,dev12,2,0.001,1,55
+PN01793AM,Actividad / PBI,AgrÃ­cola - Uva,dev12,0,0.001,-1,55
+PN01237PM,Tipo de cambio,Real BrasileÃ±o (R),dev12,0,0.001,1,55
+PN01786AM,Actividad / PBI,AgrÃ­cola - MaÃ­z AmilÃ¡ceo,dev12,1,0.001,1,55
+PN01786AM,Actividad / PBI,AgrÃ­cola - MaÃ­z AmilÃ¡ceo,dev12,0,0.001,-1,55
+PN01242PM,Tipo de cambio,Peso Mexicano ($),dev12,0,0.001,1,55
+PN37667AM,Actividad / PBI,Manufactura no primaria - Minerales no m,dev12,2,0.001,-1,55
+PN01255PM,Tipo de cambio,Promedio (var% mensual),dev12,1,0.001,-1,55
+PN02067AM,Actividad / PBI,Manufactura No Primaria - Minerales no M,dev12,2,0.001,-1,55
+PD39776AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,2,0.001,-1,55
+PD39774AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,2,0.001,-1,55
+PN01780AM,Actividad / PBI,AgrÃ­cola - Mandarina,dev12,0,0.001,1,55
+PN09567TM,Tipo de cambio,Saldo de Swaps - Ventas - Sin Entrega,dev12,0,0.001,1,55
+PN01779AM,Actividad / PBI,AgrÃ­cola - Cebolla,dev12,1,0.001,-1,55
+PN01771AM,Actividad / PBI,Sectores Primarios,dev12,0,0.001,-1,55
+PN02021AM,Actividad / PBI,Procesadores de Recursos Primarios - Arr,dev12,1,0.001,-1,55
+PN14222AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.001,-1,55
+PN14223AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.001,1,55
+PN37621AM,Actividad / PBI,Procesadores de recursos primarios - Pro,dev12,0,0.001,1,55
+PN37621AM,Actividad / PBI,Procesadores de recursos primarios - Pro,dev12,2,0.001,1,55
+PN37635AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.001,-1,55
+PN01661XM,Commodities,Trigo - EEUU (US$ por toneladas),dev12,2,0.001,-1,55
+PN01913AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.001,-1,55
+PN01794AM,Actividad / PBI,AgrÃ­cola - Aceituna,dev12,1,0.001,-1,55
+PN01791AM,Actividad / PBI,AgrÃ­cola - MaÃ­z Amarillo Duro,dev12,0,0.001,-1,55
+PN02394FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,0,0.001,1,55
+PN06982NM,Expectativas / confianza,Fondos de encaje - Caja - Confianza S.A.,dev12,0,0.001,1,55
+PN01794AM,Actividad / PBI,AgrÃ­cola - Aceituna,dev12,2,0.001,1,55
+PN00504MM,Tipo de cambio,Total a Tipo de Cambio Corriente,dev12,0,0.001,-1,55
+PN01905AM,Actividad / PBI,Procesadores de Recursos Primarios - Con,dev12,2,0.001,-1,55
+PN38067GM,Empleo / ingresos,Tasa de Desempleo (%) - Por Grupos de Ed,dev12,0,0.001,-1,55
+PD41429AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.001,1,55
+PD41423AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,0,0.001,-1,55
+PN38083AM,Actividad / PBI,Pesca Continental - Congelado,dev12,0,0.001,-1,55
+PN09531TM,Tipo de cambio,Forwards Pactados - Compras - Sin Entreg,dev12,2,0.001,-1,55
+PN01796AM,Actividad / PBI,AgrÃ­cola - Cacao,dev12,0,0.001,-1,55
+PN09538TM,Tipo de cambio,Forwards Vencidos - Compras - Total,dev12,1,0.001,-1,55
+PD41437AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,0,0.001,1,55
+PN01797AM,Actividad / PBI,AgrÃ­cola - Palma Aceitera,dev12,0,0.001,-1,55
+PN01798AM,Actividad / PBI,AgrÃ­cola - Quinua,dev12,2,0.001,-1,55
+PN09549TM,Tipo de cambio,Saldo de Forwards - Saldo Neto - Sin Ent,dev12,1,0.001,-1,55
+PN01801AM,Actividad / PBI,Pecuario - Vacuno,dev12,2,0.001,1,55
+PN01802AM,Actividad / PBI,Pecuario - Huevos,dev12,1,0.001,1,55
+PD41435AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.001,-1,55
+PN01805AM,Actividad / PBI,Pecuario - Otros Pecuarios,dev12,1,0.001,-1,55
+PN01791AM,Actividad / PBI,AgrÃ­cola - MaÃ­z Amarillo Duro,dev12,1,0.001,1,55
+PN00509MM,Tipo de cambio,Total mÃ¡s CrÃ©ditos de Sucursales en el,dev12,0,0.001,1,55
+PN38927BM,Actividad / PBI,Agropecuario,dev12,1,0.001,-1,55
+PN09516TM,Tipo de cambio,Forwards vencidos - Compras - Sin Entreg,dev12,1,0.001,-1,55
+PN09524TM,Tipo de cambio,Saldo Forwards - Ventas - Con Entrega,dev12,2,0.001,-1,55
+PN01852AM,Actividad / PBI,Pesca MarÃ­tima - Consumo Humano Directo,dev12,0,0.001,-1,55
+PN07280NM,Expectativas / confianza,Obligaciones sujetas a encaje - VariaciÃ,dev12,0,0.001,-1,55
+PN38622FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,0,0.001,1,55
+PN38936BM,Actividad / PBI,Agropecuario - Resto,dev12,1,0.001,1,55
+PN09511TM,Tipo de cambio,Forwards pactados - Compras - Total,dev12,0,0.001,-1,55
+PN09511TM,Tipo de cambio,Forwards pactados - Compras - Total,dev12,1,0.001,-1,55
+PD41419AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,0,0.001,-1,55
+PN01756AM,Actividad / PBI,Agropecuario - AgrÃ­cola,dev12,1,0.001,-1,55
+PN02035AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.001,-1,55
+PN01755AM,Actividad / PBI,Agropecuario,dev12,1,0.001,-1,55
+PN38965BM,Actividad / PBI,Manufactura no primaria - Productos de h,dev12,0,0.001,1,55
+PN02033AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.0,-1,55
+PN37639AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,0,0.0,1,55
+PN01755AM,Actividad / PBI,Agropecuario,dev12,2,0.0,1,55
+PN01756AM,Actividad / PBI,Agropecuario - AgrÃ­cola,dev12,2,0.0,1,55
+PN02035AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.0,-1,55
+PN02036AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.0,-1,55
+PN02038AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,0,0.0,1,55
+PN02059AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.0,-1,55
+PD39758AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,0,0.0,1,55
+PN38932BM,Actividad / PBI,Agropecuario - EspÃ¡rragos frescos,dev12,2,0.0,-1,55
+PN38933BM,Actividad / PBI,Agropecuario - ArÃ¡ndanos,dev12,2,0.0,1,55
+PN38934BM,Actividad / PBI,"Agropecuario - Cereales, leguminosas y s",dev12,0,0.0,-1,55
+PN07610NM,Expectativas / confianza,Encaje exigible - Encaje Exigible / TOSE,dev12,2,0.0,1,55
+PN01882AM,Actividad / PBI,Hidrocarburos - PetrÃ³leo (miles de barr,dev12,2,0.0,1,55
+PN01883AM,Actividad / PBI,Hidrocarburos - LÃ­quidos de gas natural,dev12,2,0.0,1,55
+PN01901AM,Actividad / PBI,Procesadores de Recursos Primarios - Arr,dev12,0,0.0,1,55
+PN09524TM,Tipo de cambio,Saldo Forwards - Ventas - Con Entrega,dev12,1,0.0,-1,55
+PN38929BM,Actividad / PBI,Agropecuario - CafÃ©,dev12,2,0.0,-1,55
+PN38930BM,Actividad / PBI,Agropecuario - Uvas,dev12,0,0.0,-1,55
+PN38931BM,Actividad / PBI,Agropecuario - Paltas,dev12,1,0.0,1,55
+PN01880AM,Actividad / PBI,MinerÃ­a MetÃ¡lica - Molibdeno (miles de,dev12,0,0.0,-1,55
+PN09516TM,Tipo de cambio,Forwards vencidos - Compras - Sin Entreg,dev12,0,0.0,-1,55
+PN38624FM,Empleo / ingresos,Gastos Corrientes - Remuneraciones - Gob,dev12,0,0.0,-1,55
+PN09517TM,Tipo de cambio,Forwards vencidos - Compras - Total,dev12,0,0.0,1,55
+PN09517TM,Tipo de cambio,Forwards vencidos - Compras - Total,dev12,1,0.0,1,55
+PN09524TM,Tipo de cambio,Saldo Forwards - Ventas - Con Entrega,dev12,0,0.0,-1,55
+PN01906AM,Actividad / PBI,Procesadores de Recursos Primarios - Ref,dev12,1,0.0,1,55
+PN07610NM,Expectativas / confianza,Encaje exigible - Encaje Exigible / TOSE,dev12,0,0.0,-1,55
+PN07610NM,Expectativas / confianza,Encaje exigible - Encaje Exigible / TOSE,dev12,1,0.0,-1,55
+PN38936BM,Actividad / PBI,Agropecuario - Resto,dev12,0,0.0,-1,55
+PN38936BM,Actividad / PBI,Agropecuario - Resto,dev12,2,0.0,1,55
+PN01803AM,Actividad / PBI,Pecuario - Porcino,dev12,2,0.0,-1,55
+PN38068GM,Empleo / ingresos,Tasa de Desempleo (%) - Por Grupos de Ed,dev12,0,0.0,-1,55
+PD41423AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,1,0.0,-1,55
+PD41423AM,Expectativas / confianza,Nivel de demanda respecto a lo esperado ,dev12,2,0.0,-1,55
+PD41427AM,Expectativas / confianza,Ãndice de expectativas de contrataciÃ³n,dev12,1,0.0,1,55
+PN38082AM,Actividad / PBI,PBI Desestacionalizado - Var% promedio m,dev12,1,0.0,-1,55
+PN09531TM,Tipo de cambio,Forwards Pactados - Compras - Sin Entreg,dev12,0,0.0,1,55
+PN09531TM,Tipo de cambio,Forwards Pactados - Compras - Sin Entreg,dev12,1,0.0,1,55
+PD41429AM,Expectativas / confianza,Ãndice de expectativas de inversiÃ³n a ,dev12,1,0.0,-1,55
+PN01801AM,Actividad / PBI,Pecuario - Vacuno,dev12,1,0.0,-1,55
+PN01800AM,Actividad / PBI,Pecuario - Ave,dev12,0,0.0,-1,55
+PN01800AM,Actividad / PBI,Pecuario - Ave,dev12,1,0.0,-1,55
+PN01800AM,Actividad / PBI,Pecuario - Ave,dev12,2,0.0,-1,55
+PN01805AM,Actividad / PBI,Pecuario - Otros Pecuarios,dev12,2,0.0,-1,55
+PN09538TM,Tipo de cambio,Forwards Vencidos - Compras - Total,dev12,0,0.0,-1,55
+PN01913AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,2,0.0,1,55
+PD39784AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.0,-1,55
+PD39785AM,Expectativas / confianza,Ãndice de expectativas del sector a 12 ,dev12,0,0.0,1,55
+PN01792AM,Actividad / PBI,AgrÃ­cola - EspÃ¡rrago,dev12,2,0.0,-1,55
+PN00510MM,Tipo de cambio,Total mÃ¡s CrÃ©ditos de Sucursales en el,dev12,2,0.0,-1,55
+PN00503MM,Tipo de cambio,Total a Tipo de Cambio Corriente,dev12,0,0.0,-1,55
+PN01797AM,Actividad / PBI,AgrÃ­cola - Palma Aceitera,dev12,1,0.0,-1,55
+PN01797AM,Actividad / PBI,AgrÃ­cola - Palma Aceitera,dev12,2,0.0,-1,55
+PN09560TM,Tipo de cambio,Swaps Vencidos - Ventas - Con Entrega,dev12,2,0.0,1,55
+PN37677AM,Actividad / PBI,Manufactura no primaria - Manufacturas d,dev12,0,0.0,-1,55
+PN37677AM,Actividad / PBI,Manufactura no primaria - Manufacturas d,dev12,1,0.0,-1,55
+PN00507MM,Tipo de cambio,Total a Tipo de Cambio Constante,dev12,2,0.0,-1,55
+PN09553TM,Tipo de cambio,Swaps Pactados - Compras - Total,dev12,0,0.0,1,55
+PN09553TM,Tipo de cambio,Swaps Pactados - Compras - Total,dev12,2,0.0,1,55
+PN09556TM,Tipo de cambio,Swaps Pactados - Ventas - Total,dev12,1,0.0,1,55
+PN01937AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.0,-1,55
+PD39783AM,Expectativas / confianza,Ãndice de expectativas de demanda por s,dev12,0,0.0,1,55
+PN38952BM,Actividad / PBI,MinerÃ­a - Molibdeno,dev12,0,0.0,1,55
+PN38952BM,Actividad / PBI,MinerÃ­a - Molibdeno,dev12,1,0.0,1,55
+PN02077AM,Actividad / PBI,Manufactura No Primaria - Manufacturas D,dev12,0,0.0,-1,55
+PN01789AM,Actividad / PBI,AgrÃ­cola - CafÃ©,dev12,0,0.0,-1,55
+PN01242PM,Tipo de cambio,Peso Mexicano ($),dev12,1,0.0,1,55
+PN01242PM,Tipo de cambio,Peso Mexicano ($),dev12,2,0.0,1,55
+PN01231XM,Tipo de cambio,Franco Suizo ($),dev12,0,0.0,-1,55
+PN01255PM,Tipo de cambio,Promedio (var% mensual),dev12,2,0.0,-1,55
+PN01260PM,Tipo de cambio,Multilateral,dev12,0,0.0,-1,55
+PN01260PM,Tipo de cambio,Multilateral,dev12,2,0.0,-1,55
+PN01262PM,Tipo de cambio,Argentina,dev12,1,0.0,-1,55
+PN01255PM,Tipo de cambio,Promedio (var% mensual),dev12,0,0.0,-1,55
+PN01781AM,Actividad / PBI,AgrÃ­cola - Naranja,dev12,0,0.0,1,55
+PN02077AM,Actividad / PBI,Manufactura No Primaria - Manufacturas D,dev12,1,0.0,-1,55
+PD39775AM,Expectativas / confianza,Ãndice de expectativas de la economÃ­a ,dev12,1,0.0,1,55
+PN38955BM,Actividad / PBI,MinerÃ­a - Resto,dev12,0,0.0,1,55
+PN01779AM,Actividad / PBI,AgrÃ­cola - Cebolla,dev12,0,0.0,-1,55
+PN37618AM,Actividad / PBI,Procesadores de recursos primarios,dev12,0,0.0,1,55
+PN01441PM,Commodities,Precios de Combustibles - PetrÃ³leo Dies,dev12,1,0.0,-1,55
+PN14222AM,Actividad / PBI,Manufactura No Primaria - Alimentos y Be,dev12,1,0.0,-1,55
+PN37620AM,Actividad / PBI,Procesadores de recursos primarios - AzÃ,dev12,2,0.0,-1,55
+PN37621AM,Actividad / PBI,Procesadores de recursos primarios - Pro,dev12,1,0.0,1,55
+PN37659AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.0,-1,55
+PN37660AM,Actividad / PBI,Manufactura no primaria - Productos quÃ­,dev12,0,0.0,-1,55
+PN37628AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,1,0.0,-1,55
+PN37635AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.0,-1,55
+PN01759AM,Actividad / PBI,MinerÃ­a e Hidrocarburos,dev12,1,0.0,1,55
+PN01760AM,Actividad / PBI,MinerÃ­a e Hidrocarburos - MinerÃ­a MetÃ,dev12,1,0.0,-1,55
+PN37636AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.0,-1,55
+PN37642AM,Actividad / PBI,"Manufactura no primaria - Textil, cuero ",dev12,0,0.0,-1,55
+PN01666XM,Commodities,Harina Soya - EEUU (US$ por toneladas),dev12,0,0.0,-1,55
+PN37632AM,Actividad / PBI,Manufactura no primaria - Alimentos y be,dev12,2,0.0,-1,55
+PN02022AM,Actividad / PBI,Procesadores de Recursos Primarios - AzÃ,dev12,2,0.0,-1,55
+PN02023AM,Actividad / PBI,Procesadores de Recursos Primarios - Pro,dev12,1,0.0,1,55
+PN02060AM,Actividad / PBI,Manufactura No Primaria - Productos QuÃ­,dev12,0,0.0,-1,55
+PN02042AM,Actividad / PBI,"Manufactura No Primaria - Textil, Cuero ",dev12,0,0.0,-1,55

@@ -1,0 +1,5 @@
+01 RD historica TC No Bancarizado | meses=77 | LRA global (median, excl COVID+spike)=11.6425% | meses excluidos=24
+   LRA estandarizada a la mezcla de 202411+: 5.6370% sobre 8 meses (cruda 11.6425%, delta -601 bps)
+     por nodo: N1 2.4084%  N2 4.7826%  N3 7.1443%   coherencia nodos<->global -19.6 bps
+     lra_by_driver[nodo_final] reemplazado por las estandarizadas (es lo que consume el paso 06)
+  export: rd_mensual.csv, lra.json

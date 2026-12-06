@@ -1,0 +1,189 @@
+{
+  "resumen": {
+    "OK": 21,
+    "REPARO": 6,
+    "NOTA": 3
+  },
+  "checks": [
+    {
+      "bloque": "A",
+      "chk": "maestro: filas y meses",
+      "estado": "OK",
+      "magnitud": "1,690,263 filas, 88 meses, 201902..202605"
+    },
+    {
+      "bloque": "A",
+      "chk": "pd disponible en la ventana declarada",
+      "estado": "OK",
+      "magnitud": "39 meses 202303..202605"
+    },
+    {
+      "bloque": "A",
+      "chk": "flg_clean reconcilia y no existe el bucket 98",
+      "estado": "OK",
+      "magnitud": "99=1,268,032  1=401,950  0=20,281  de 1,690,263"
+    },
+    {
+      "bloque": "A",
+      "chk": "frontera de madurez de target_12m",
+      "estado": "OK",
+      "magnitud": "cerrado hasta 202506, 1,473,266 filas maduras"
+    },
+    {
+      "bloque": "A",
+      "chk": "Z1 y Z2 del parquet contra pit_transformation.json",
+      "estado": "OK",
+      "magnitud": "Z1 103,656 vs 103,656  ·  Z2 39,642 vs 39,642"
+    },
+    {
+      "bloque": "B",
+      "chk": "lra_global es la estandarizada, no la cruda",
+      "estado": "OK",
+      "magnitud": "usada 6.9834%, cruda 53m 11.6425%, brecha 4.66 pp"
+    },
+    {
+      "bloque": "B",
+      "chk": "meses excluidos de la LRA declarados",
+      "estado": "OK",
+      "magnitud": "['202307', '202308', '202309', '202310'] en ventana ['202303', '202506']"
+    },
+    {
+      "bloque": "B",
+      "chk": "n_obs_total presente en toda celda de ancla",
+      "estado": "OK",
+      "magnitud": "3/3 celdas, el default .get(...,1) de _rescale_lras no dispara"
+    },
+    {
+      "bloque": "B",
+      "chk": "lra_by_driver cubre toda celda del driver",
+      "estado": "REPARO",
+      "magnitud": "6 celdas ['A', 'B', 'C', 'D', 'E', 'F'], y 25,349 filas de Z1 (24.5%) con arquetipo NULO sin ancla"
+    },
+    {
+      "bloque": "C",
+      "chk": "rho usa el piso, no el medido",
+      "estado": "NOTA",
+      "magnitud": "medido 0.0244, piso 0.0332, usado 0.0332, floor_applied=True"
+    },
+    {
+      "bloque": "C",
+      "chk": "lambda aplicada dentro de (0,1]",
+      "estado": "OK",
+      "magnitud": "lambda_pit = 1.0000"
+    },
+    {
+      "bloque": "C",
+      "chk": "el MLE de lambda no respalda 1 en ninguna ventana",
+      "estado": "REPARO",
+      "magnitud": "completa 202303-202506 n=28 L=2.60 IC95corr[1.72,3.47] | pre-quiebre 202303-202410 n=20 L=2.61 IC95corr[1.91,3.31] | post-quiebre 202411-202506 n=8 L=2.05 IC95corr[1.18,2.92]"
+    },
+    {
+      "bloque": "C",
+      "chk": "la SE binomial publicada esta subestimada",
+      "estado": "REPARO",
+      "magnitud": "json IC95 [2.479, 2.713] con SE 0.0597, que ignora el factor sistemico: x7.4"
+    },
+    {
+      "bloque": "D",
+      "chk": "calendario de F sin huecos",
+      "estado": "OK",
+      "magnitud": "39 meses 202303..202605"
+    },
+    {
+      "bloque": "D",
+      "chk": "meses topeados = los declarados",
+      "estado": "OK",
+      "magnitud": "14 de 39 (36%) contra 14 en el json"
+    },
+    {
+      "bloque": "D",
+      "chk": "el tramo proyectado no tiene variacion propia",
+      "estado": "NOTA",
+      "magnitud": "6 meses de 202508 a 202601 clavados en el techo 0.2705, y 202605 cae a -0.2798"
+    },
+    {
+      "bloque": "E",
+      "chk": "monotona: a>=0 y b>=0 en los tres nodos",
+      "estado": "OK",
+      "magnitud": "N1 a=1.826 b=0.079  N2 a=1.464 b=0.000  N3 a=1.328 b=0.000"
+    },
+    {
+      "bloque": "E",
+      "chk": "el corrimiento probit cierra el nivel a la LRA del nodo",
+      "estado": "OK",
+      "magnitud": "N1 128 bps -> 9e-17  N2 308 bps -> 7e-18  N3 478 bps -> 0e+00"
+    },
+    {
+      "bloque": "F",
+      "chk": "pd_raw -> pd_pit reproduce el parquet",
+      "estado": "OK",
+      "magnitud": "n=143,298, dif max 5.11e-09"
+    },
+    {
+      "bloque": "F",
+      "chk": "score = floor(1000*(1-pd_pit)) dentro de rango",
+      "estado": "OK",
+      "magnitud": "[293, 998]"
+    },
+    {
+      "bloque": "G",
+      "chk": "umbrales estrictamente decrecientes",
+      "estado": "OK",
+      "magnitud": "972 | 964 | 938 | 899 | 768"
+    },
+    {
+      "bloque": "G",
+      "chk": "cero cruces mensuales en G1..G5",
+      "estado": "OK",
+      "magnitud": "0 cruces sobre 8 meses"
+    },
+    {
+      "bloque": "G",
+      "chk": "todo grupo con al menos 3% del volumen",
+      "estado": "OK",
+      "magnitud": "G1 36.5%  G2 9.6%  G3 20.2%  G4 15.4%  G5 14.6%  R 3.6%"
+    },
+    {
+      "bloque": "G",
+      "chk": "R separa de G5 al menos 3 pp",
+      "estado": "OK",
+      "magnitud": "R 13.50% vs G5 10.48%, gap +3.02 pp"
+    },
+    {
+      "bloque": "G",
+      "chk": "apetito dentro del IC95 de Jeffreys (ajuste)",
+      "estado": "REPARO",
+      "magnitud": "1 de 5 fuera: G3 ap 7.6% vs [5.40%, 7.06%]"
+    },
+    {
+      "bloque": "G",
+      "chk": "apetito dentro del IC95 de Jeffreys (ajuste+OOT)",
+      "estado": "REPARO",
+      "magnitud": "3 de 5 fuera: G3 ap 7.6% vs [5.44%, 6.91%]; G4 ap 9.4% vs [7.31%, 9.23%]; G5 ap 11.8% vs [9.42%, 11.62%]"
+    },
+    {
+      "bloque": "H",
+      "chk": "MoC derivado por categoria",
+      "estado": "OK",
+      "magnitud": "categorias ['C'], ponderado 5.95 bps, global 0.0 bps, N1 +0.0  N2 +21.8  N3 +0.0"
+    },
+    {
+      "bloque": "H",
+      "chk": "la corrida registra si el MoC se aplico",
+      "estado": "REPARO",
+      "magnitud": "pit_transformation.json no trae ningun campo moc_*: no es auditable desde el artefacto"
+    },
+    {
+      "bloque": "I",
+      "chk": "coeficientes del SQL identicos a los json",
+      "estado": "OK",
+      "magnitud": "9 BetaCal + 3 probit + delta_0 + driver exactos, 39 F con dif max 4.5e-11"
+    },
+    {
+      "bloque": "I",
+      "chk": "la tabla scr_ construida",
+      "estado": "NOTA",
+      "magnitud": "no verificable sin Athena: correr proyectos/tcnobank/sql_val_scr"
+    }
+  ]
+}

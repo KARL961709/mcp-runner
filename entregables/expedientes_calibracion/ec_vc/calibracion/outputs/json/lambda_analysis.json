@@ -1,0 +1,25 @@
+{
+ "lam_mle_fit": 1.864,
+ "lam_desplegado": 1.86,
+ "detrend_por_regimen": {
+  "fit": {
+   "n": 21,
+   "r2_ft": 0.466,
+   "r2_tend": 0.549,
+   "ft_aporta_sobre_tend": 0.0
+  },
+  "inflacion_2022_2023": {
+   "n": 24,
+   "r2_ft": 0.846,
+   "r2_tend": 0.226,
+   "ft_aporta_sobre_tend": 0.633
+  },
+  "full": {
+   "n": 55,
+   "r2_ft": 0.911,
+   "r2_tend": 0.231,
+   "ft_aporta_sobre_tend": 0.692
+  }
+ },
+ "nota": "EC IBK-only: no hay lam_panel (sin panel). ft REUSADO de TC. lambda = MLE sobre EC IBK."
+}

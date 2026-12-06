@@ -1,0 +1,15 @@
+============================================================
+  09 — EXCEL RESUMEN TRIMESTRAL TC No Bancarizado
+============================================================
+Loaded: 143,298 obs, 39 meses, 14 trimestres
+  Sheet COEFICIENTES: 90 rows
+  Sheet GLOBAL: 14 rows, 39 cols
+    Trimestres incompletos: ['2023Q1', '2026Q2']
+  Sheet nodo_final: 14 rows, 108 cols
+  Sheet seg_arq_salud: 12 rows, 213 cols
+
+Export: C:\Users\CARLOS\Documents\2026\GDM\Calibración\New\TCNOBANK\ENTREGA_TCNB\Reportes\resumen_trimestral_TC No Bancarizado.xlsx
+
+============================================================
+  09 COMPLETADO — EXCEL RESUMEN TRIMESTRAL TC No Bancarizado
+============================================================

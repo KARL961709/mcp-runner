@@ -1,0 +1,143 @@
+============================================================
+  06 — PIT TRANSFORMATION TC No Bancarizado
+============================================================
+Z1: 103,656 | Z2: 39,642
+MoC aplicado (bps): N1=0  N2=22  N3=0  global=0
+F centrado sobre 24 meses [201902-202506, excl=lra]  mu=-7.930319
+ρ = 0.033200
+ρ scaling = constant
+PIT method = vasicek_individual
+λ = 1.0
+ρ_eff = 0.033200
+LRA global = 6.9834%
+ft calendario: 39 meses
+F_vasicek mean (pre-center): -7.9303, post-center: -0.046729
+F_vasicek range: [-0.7256, 0.2705]
+F cap [-0.7256, 0.2705] (P5/P95), 14 months capped
+  N1: a=1.825693, b=0.079454, m=1.469515, δ=-0.160355
+  N2: a=1.464358, b=0.000000, m=0.902603, δ=-0.266690
+  N3: a=1.327667, b=0.000000, m=0.949176, δ=-0.274082
+
+============================================================
+  CADENA COMPLETA — Z1
+============================================================
+
+  Driver calibration (Z1):
+    Z1 LRA rescale: δ_rescale=-0.086542
+      seg_arq_salud          A            5.14% -> 4.29%
+      seg_arq_salud          B            5.67% -> 4.75%
+      seg_arq_salud          C            7.79% -> 6.60%
+      seg_arq_salud          D            8.65% -> 7.37%
+      seg_arq_salud          E            10.38% -> 8.91%
+      seg_arq_salud          F            12.19% -> 10.53%
+
+    Z1 SEQUENTIAL DRIVER SELECTION (threshold=30.0bps)
+    ────────────────────────────────────────────────────────────
+    R0: RMSE: seg_arq_salud:79   |  max_gap: seg_arq_salud:162
+    R0: entra seg_arq_salud por RMSE+max_gap  (RMSE 79.5 / max_gap 162.2)
+    Selected: seg_arq_salud (RMSE=79.5bps)
+    Z1 Selected drivers (1): ['seg_arq_salud']
+
+    Z1 SIMULTANEOUS OPTIMIZATION (1 drivers) | ventana de anclaje: 202411 (20,348 filas)
+      delta_0 = +0.182368
+      delta(seg_arq_salud=C) = -0.035017
+
+    Z1 Calibration check (vs rescaled LRAs):
+      Target                          LRA_adj   Realized  Gap_bps
+      seg_arq_salud=A                   4.29%      5.85%    +155
+      seg_arq_salud=B                   4.75%      7.29%    +253
+      seg_arq_salud=C                   6.60%      8.32%    +172
+      seg_arq_salud=D                   7.37%      9.96%    +259
+      seg_arq_salud=E                   8.91%     11.66%    +276
+      seg_arq_salud=F                  10.53%     11.77%    +124
+      nodo_final=N1                     3.33%      5.44%    +211
+      nodo_final=N2                     4.63%      7.22%    +260
+      nodo_final=N3                     7.84%     12.09%    +426
+      GLOBAL                            6.98%      9.48%    +249
+
+  pd_ree mean:     11.1054%
+  pd_cal mean:     10.7780%
+  pd_ttc mean:     7.1270%
+  pd_ttc_adj mean: 9.4775%
+  pd_pit mean:     9.7743%
+  RD obs:          10.7780%
+
+  N1:
+    pd_ttc_adj: 5.4401%
+    pd_pit:     5.3475%
+    RD obs:     5.3133%
+
+  N2:
+    pd_ttc_adj: 7.2242%
+    pd_pit:     7.5549%
+    RD obs:     8.3861%
+
+  N3:
+    pd_ttc_adj: 12.0950%
+    pd_pit:     12.5067%
+    RD obs:     13.9606%
+
+============================================================
+  CADENA COMPLETA — Z2 (coefs fijos de Z1)
+============================================================
+
+  Applying Z1-fitted driver coefs to Z2:
+    Z2 deltas aplicados: 39,642 de 39,642
+    Z2 pd_ttc mean:     6.3169%
+    Z2 pd_ttc_adj mean: 8.4840%
+
+  pd_ree mean:     10.0819%
+  pd_pit mean:     8.0944%
+  pd_pit asignado: 39,642 de 39,642
+
+Z1+Z2: 143,298
+
+============================================================
+  CONTINUITY CHECK Z1 → Z2
+============================================================
+  codmes     pd_ttc pd_ttc_adj   pd_pit
+  202504      5.22%      7.09%    6.33%
+  202505      5.38%      7.28%    6.55%
+  202506      5.28%      7.16%    6.43%
+  202507      6.17%      8.27%    7.47% <-Z2
+  202508      5.87%      7.90%    7.01% <-Z2
+  202509      6.13%      8.23%    7.32% <-Z2
+
+============================================================
+  TABLA CALIBRACION TTC POR DRIVER (Z1): pd_ttc_adj vs LRA
+============================================================
+  Driver                 Celda                   n      LRA  TTC_adj      Gap    OK
+  ────────────────────── ──────────────── ──────── ──────── ──────── ──────── ─────
+  nodo_final             N1                 18,802    4.03%    5.44%  +141.2     X
+  nodo_final             N2                 30,014    5.53%    7.22%  +169.6     X
+  nodo_final             N3                 54,840    9.18%   12.09%  +291.2     X
+  seg_arq_salud          A                  10,549    5.14%    5.85%   +70.4     X
+  seg_arq_salud          B                  11,563    5.67%    7.29%  +161.3     X
+  seg_arq_salud          C                  19,661    7.79%    8.32%   +53.7     X
+  seg_arq_salud          D                   7,057    8.65%    9.96%  +130.6     X
+  seg_arq_salud          E                  12,227   10.38%   11.66%  +128.0     X
+  seg_arq_salud          F                  17,250   12.19%   11.77%   -42.5    OK
+  GLOBAL                                   103,656    6.98%    9.48%  +249.4     X
+
+============================================================
+  TABLA PIT POR DRIVER (Z1): pd_pit vs RD_obs
+============================================================
+  Driver                 Celda                   n   RD_obs   PD_pit      Gap    OK
+  ────────────────────── ──────────────── ──────── ──────── ──────── ──────── ─────
+  nodo_final             N1                 18,802    5.31%    5.35%    +3.4    OK
+  nodo_final             N2                 30,014    8.39%    7.55%   -83.1     X
+  nodo_final             N3                 54,840   13.96%   12.51%  -145.4     X
+  seg_arq_salud          A                  10,549    5.16%    5.63%   +47.5    OK
+  seg_arq_salud          B                  11,563    6.64%    7.08%   +44.2    OK
+  seg_arq_salud          C                  19,661    8.09%    8.08%    -0.4    OK
+  seg_arq_salud          D                   7,057    9.28%    9.65%   +37.3    OK
+  seg_arq_salud          E                  12,227   12.33%   11.37%   -96.0     X
+  seg_arq_salud          F                  17,250   12.95%   11.55%  -139.9     X
+
+Export: C:\Users\CARLOS\Documents\2026\GDM\Calibración\New\TCNOBANK\ENTREGA_TCNB\Resultados\json\pit_transformation.json
+Export: C:\Users\CARLOS\Documents\2026\GDM\Calibración\New\TCNOBANK\ENTREGA_TCNB\Resultados\parquets\full_calibrated.parquet
+Export: C:\Users\CARLOS\Documents\2026\GDM\Calibración\New\TCNOBANK\ENTREGA_TCNB\Resultados\csv\pit_mensual.csv
+
+============================================================
+  06 COMPLETADO — PIT TRANSFORMATION TC No Bancarizado
+============================================================

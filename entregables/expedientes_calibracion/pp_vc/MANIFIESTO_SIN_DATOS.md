@@ -1,0 +1,160 @@
+# MANIFIESTO PP_VC sin datos (2026-12-04)
+
+Origen: PP VC.zip (14,073,017 bytes, sha256 9f565b410b114f74bd9affe1bdcc734606d62b8a2b58c6b54c64ac99d4dc94dd)
+Cada archivo incluido es copia byte a byte del original (sha256 abajo). Excluido: data fila a fila,
+salidas de Athena, .git, bytecode, temporales de Office y zips anidados con parquet.
+
+## Incluidos (136)
+
+sha256  bytes  ruta
+4c482f80ac0f48d0ac16248bfa29aa9d72a4fb4d709941c7b3905da2f6d631da  5619  PP VC/00_DECISIONES_INSPECCION.md
+c5dbb29becfad44f12d96526ba9337c24ab420c706b397fbff7b5d422705a227  145157  PP VC/Recibidos/01_Reproceso_origen_pp_construccion.sql
+b6cbafc90877c2e42d549f35636dedd375268d4f5312631d4eb8e8fb61792867  40047  PP VC/Recibidos/02_Logica_nodos.sql
+33f5efb57101132a5d83e74d4c114b6f53626949107750dd8d27ed7bed7ccaac  4654  PP VC/Recibidos/03_Reproceso_origen_pp_nodos.sql
+63422186a0b67201fee40101d02e28c0ea5ca16974b3bbcf1b0b7bddd46fb238  6711  PP VC/calibracion/COUNCIL_HALLAZGOS.md
+d7311d8f0be44b91f19a572ed45d671116a164be59c1cdbdfaea14a97f2de192  4999  PP VC/calibracion/RESUMEN_CALIBRACION.md
+2049a7934eb0122d09a9564db33899e0f8cb28ecb47c0137e36851d0ef6c9203  6121  PP VC/calibracion/VALIDACION_MRM.md
+8bf8328d113b73f2f0c1297e8eec736b379ee0a222e87bdd7f22c1c35eb62e9d  186248  PP VC/calibracion/bosquejo_variable.pptx
+b8809352e6b121d2cd8acc7283db46dd3375f26458a623a24a4863bcc580aa6f  47237  PP VC/calibracion/ciclo_inflacion_mora.pptx
+31bd9a418312aea4412c8eafd968bec3adeacc794a66b8b2ca114262da28545e  4894  PP VC/calibracion/config_ppvc.py
+13bd555ef65e84f3fa12e3399b857c3ea33d8312024a27ce7e24641f4f02f32a  11599  PP VC/calibracion/data/build_panel_ssff.py
+849a9a5c0b51cb357cf90a4db30350d087de1da75cff03323eda47603dd462c1  5349  PP VC/calibracion/data/ssff_panel_cd.csv
+36dba8753bf6b3850c24daf0a154a861e072af16036e47b49f843c0f6f831460  5223  PP VC/calibracion/data/ssff_panel_clean.csv
+5be6bdb0383abd40633ee48abb08132dbc8df1d6d2dd4c68fb6f191daf5971b7  831741  PP VC/calibracion/diferencial_metodologias.html
+ecff76fa384bde2c9a4e68ec01386572ae48f952cdf568da75b9279113e97255  4866  PP VC/calibracion/macro/ar13_test.py
+eabfac9feea322e8fa6c62d1c141f00c2754ae69295d95ec23fd69b77c469ffa  3992  PP VC/calibracion/macro/build_rd_series.py
+9189284c5a7d74762f9a34df4bb3f4b4abfa27e59b3887dfeaf79ffcb27f4d55  4951  PP VC/calibracion/macro/ciclo_panel.py
+748d7e9d308c743af14dd938e4631052fd917fe54bf7cf9c82539e224fdc58a0  7534  PP VC/calibracion/macro/dosfactores.py
+fd75bf73c06a13d2629726a79c9b03f2839d659010247768a5486d35e0cd1c65  17466  PP VC/calibracion/macro/gen_visual.py
+cb78dd14a146735f0423de0735f4026ed8051af4e8a4546b20b2404cc15e8f29  2801  PP VC/calibracion/macro/review_ma.py
+68fb31ccf2ed95cd1c7921e081d8c6a811556bb183c987e55bd038abe50b7acd  4471  PP VC/calibracion/macro/revision_macro.py
+dd156e2b46198a3db44942468d1a05ed9cbee28aa9cbc523defdb3b74de92cb6  6368  PP VC/calibracion/macro/sae_factor.py
+fe3587ce80160c63b9f258991d633b2d8521f38628ad3dfb8066b7cb17230fed  4562  PP VC/calibracion/macro/seleccion_macro.py
+b81b379b8e1f0d77ff565944554df1bc3444361bc9e24608849eb3ef3306f124  3551  PP VC/calibracion/macro/timing_check.py
+1974f820d6d910eaaa9a7980399b03d3f050179746822dcccf28f9e273cc95e2  26612  PP VC/calibracion/outputs/calibracion_pp_benchmark.html
+d42e2abe10f61fb6e8c4f133f2d0a7dfd81584b008f096174f78872972ce2af8  58621  PP VC/calibracion/outputs/calibracion_pp_benchmark.pptx
+9cb834c55b1e63bcb003f7168558dc326f4a9c6ecb054daad69b1b2522da9f4b  26762  PP VC/calibracion/outputs/calibracion_pp_comparativo.html
+793bd3ae9e66c5aff4e19de1cd4c6b1fd777fc9472ddf29a3b6395b8fde50b4f  13999  PP VC/calibracion/outputs/calibracion_pp_ibk.html
+42e4a9262e8c500ad3410c4548dca80505eceb98b1f4d413b76f819d58e45d65  13559  PP VC/calibracion/outputs/calibracion_pp_inflacion.html
+c7443e577af6ff1c2cd18a71d981733e48dae780f3246a68b1d89c87d303c8bd  7598  PP VC/calibracion/outputs/comparacion_ancla.html
+848e073f6f9b8b9e09591b7160766e37c104ba72cc7885ef5e1c12efb95fcd6e  830  PP VC/calibracion/outputs/csv/celdas_coef.csv
+39befe58bcacdd0aede99c4da14f3e77feff0007c8b1b897387c93bc779dea75  4318  PP VC/calibracion/outputs/csv/ciclo_panel_clean.csv
+b9b7fb35e3694715c779cff39a6ea0b105474c7b89a682a2633173efd4e63661  4322  PP VC/calibracion/outputs/csv/ciclo_panel_clean_dirty.csv
+c0675d32680627bbfd365facf1804ce4ac6159199462d23eeca08d0628365fd7  3755  PP VC/calibracion/outputs/csv/coef_ft_mes.csv
+bf436a8c8beb231acb28d7f52df5021fa9e374c1f389114427b33559fa70090e  2214  PP VC/calibracion/outputs/csv/coef_iso_ppcd.csv
+3311a0f6bbd8055e8ff701fcf26a2e18ccc42b232e2191e9d952df151eb19d31  1309925  PP VC/calibracion/outputs/csv/macro_candidatas_lag0.csv
+37d81908dfefe38608fa89d047d52fe7788350270f55476a2a502425f063d6ba  1024  PP VC/calibracion/outputs/csv/monitoreo_celda_fina.csv
+eef4a9f3600eb414f7df65d9aeacd2d2551714fdd8a843cf9624573a0b90abc9  1240  PP VC/calibracion/outputs/csv/monitoreo_final_celda.csv
+a647f7e6c339d952949950908823bfff12fedb81121e400bfffe98ca88dcd282  1731  PP VC/calibracion/outputs/csv/monitoreo_pit.csv
+dcc4b4b630fa1c3b1cfe4b5dd2bf231111d6a330ecbfbed9fec350d31773b8eb  354  PP VC/calibracion/outputs/csv/pd_forward_cohorte.csv
+d98c5c20c294ea324957a12c1b84cf6b9e59f72b3223a42834d4dda411d63282  600  PP VC/calibracion/outputs/csv/proyeccion_v1.csv
+b0ae2106d38f6e1acb1417c3b3d86e1af35f031e21263b46a0e3b760940e8fe0  7808  PP VC/calibracion/outputs/csv/rd_series_ppvc.csv
+e261c34b23c47fa2412354555c0632503ad5eaaf965576bc6598c0552a77b7e1  7332  PP VC/calibracion/outputs/dos_metricas.html
+aa9abff788d21c4638a7bc5714882bc519fcd43b39d0016cc2686b529bcf29f7  7158  PP VC/calibracion/outputs/dosfactores.html
+3414656449cabd9793b160f3d55c3ac2bf8bdf27435fe1a9608e4cc32f17d32f  8884  PP VC/calibracion/outputs/estrategia_ppfacil.html
+71e26f61ef6b2a247937d758dbd25a0c7adebefc484f0b7ac9abeb182fd23282  7202  PP VC/calibracion/outputs/exp_oscilacion.py
+8d555c01d8ef52337f6e33398433b2ea0a38ff30b1032515da90a2eef5c99986  9933  PP VC/calibracion/outputs/facil_agregado.html
+718e31151fc269a4d60e711dc5e36b2a52c0f4629ac0e15d528004e7df09099a  6176  PP VC/calibracion/outputs/gen_aligned.py
+bda486ab9a4c4af8fdbf8e366b934d5285d25e3cb3fa0c72a7e2df53bbdba230  11766  PP VC/calibracion/outputs/gen_compare.py
+8e6391bc411b15745c9efa2693ac78ed74d00c6c2be958e2e0e9f13c1aefa9c2  6237  PP VC/calibracion/outputs/gen_dos_metricas.py
+86276ab662f9a0db617eb9450bb2c477c41cc3fa042ebf9b8e1505ffee150c36  6102  PP VC/calibracion/outputs/gen_dosfactores.py
+b1e767d488328a22f4939aaaff1745bdcb10e34350251b5427d6f154cb794cff  8485  PP VC/calibracion/outputs/gen_estrategia.py
+fd36770d99edf2436840d2de16555b44291554b884d75fe164dad1e284c5ae46  7753  PP VC/calibracion/outputs/gen_facil_agg.py
+3d13f9f6ba44ab85e519fac5d346eb044c228813b667c35b3e6ecbbef1777dba  9743  PP VC/calibracion/outputs/gen_ibk_slide.py
+4b976b369d9e37561ade50a3d45b8536133749b13995594a1152a2475fbf81d3  6748  PP VC/calibracion/outputs/gen_leadlag.py
+3aa0788fb35a620236cf2545f63504350a3c6ff4638e0e11487455b4fba3b6fc  10012  PP VC/calibracion/outputs/gen_macro_ft.py
+4c5c20e14b47dd3b09b9552f7f35f2dddcd91ec015426d5f769b3e08bac144a3  6728  PP VC/calibracion/outputs/gen_macrotest.py
+47dd22c600d5155e5c295bb9611476f430988f0f77441f98bfab8abfb313b5fc  10759  PP VC/calibracion/outputs/gen_osc.py
+7d7969d43fdb1d1b4c98c1dad43d654710cd9e460e3d1835590a69204b7d91da  8507  PP VC/calibracion/outputs/gen_pdrd_facil.py
+b61d5b1ca2370db7f6579f4a27effb0dc044b82298adb4bab77f8ad0f0754e23  7752  PP VC/calibracion/outputs/gen_perprod.py
+bd4f86debc365adca8a0064dce24decc07e8d2f2ddb354d5383c79d765fb743a  15203  PP VC/calibracion/outputs/gen_pit_final.py
+7c82fbd198b8758336243a172bb62137aa016ab1d06efa286b5edfc295ca369c  14508  PP VC/calibracion/outputs/gen_pptx_benchmark.py
+fffb2d4cbe5034283cefd16aeae81d3bed90d75577030afdabfd38b517e1e4f7  22386  PP VC/calibracion/outputs/gen_report.py
+fd1e3a6975e0776958ec3f0768f7680fd79617e5e47cf2e36956618cefb748c3  6614  PP VC/calibracion/outputs/gen_scopes.py
+a7310c1a57919c7130c41fa167eaacef5efa69661ec35f2ebecbb559de32c298  14456  PP VC/calibracion/outputs/gen_slide_benchmark.py
+9854ac7e942081b02708ce2d54a7f78761765a712170842b05190a4438a7ef34  14362  PP VC/calibracion/outputs/gen_slide_comparativo.py
+c374d82e2bcd82e11192b470bc860b829bd33415b0bf229de52d214a61a96e59  9362  PP VC/calibracion/outputs/gen_slide_final2.py
+405713aed34197da3c21612e6e5f831af2031ecd1e29d6b6b7a499ea461ac502  8159  PP VC/calibracion/outputs/gen_slide_ibk_fmt.py
+f5f8bdbe62c0cae1dd3ab0c032c9a9658308b6eb78e83cc7497adc37692716c8  10820  PP VC/calibracion/outputs/gen_slide_inflacion.py
+cfaddb0bf19c8a8f3bd1463fc67fdf1e4ec632509083eea57a1e6a996d95fcc3  6684  PP VC/calibracion/outputs/gen_volumen.py
+4f760858a1f102b1e0dcbc48a8cc19b26812d4991cfefeefaa8fd46f4d32a433  4617  PP VC/calibracion/outputs/ibk_slide_data.py
+32c32344a13fb28d26af936ef486bf871c3f1f94b915b56338dd1aed08018283  18713  PP VC/calibracion/outputs/ibk_vs_inflacion.html
+3eb5bb776dd44e24b402c03ebf3bec04f4112d03c88f9a865df6a379f936519d  4358  PP VC/calibracion/outputs/ibkplus_fit.py
+3c89ad137802ac17db592d9afe68e1862c70a9dbaaf61b337fd207e983abeb04  6034  PP VC/calibracion/outputs/json/benchmark_calib.json
+2030772f4d3f555bd899a7f625d1b077773cc9389e5216bf371122989c0869ec  599  PP VC/calibracion/outputs/json/ciclo_panel.json
+10b6bbe7598f9b3b81641ae67183096472e2852e1cab4d1dac51d7ad076a72fd  1906  PP VC/calibracion/outputs/json/coeficientes_finales.json
+a48dfc881d456bb6ecb5e3e7ea3c37534faf4a8437db941a0a0e19659999a72e  106  PP VC/calibracion/outputs/json/dirty_overlay.json
+2e84109d6b31759eacc14fed459fd78f7f74fcd64822ecfb38e20f5e1898e2f7  5261  PP VC/calibracion/outputs/json/dosfactores.json
+b80b1d57ef1b4845e19b568016b2a87aa9e2fc5fbbab8c421daddeb6a19feea7  16766  PP VC/calibracion/outputs/json/ibk_slide.json
+65413808ab08df098866f7947e9998fc7ed18ea492e33b62f156a8b85d182947  2072  PP VC/calibracion/outputs/json/lra_rho.json
+927516e42cee2037f170eb9730efdbb430a5a79591de699f0c34d2b1f5bba5dd  1882  PP VC/calibracion/outputs/json/madurez.json
+5ff501feafc8bb1f2bb33e765219ca90289eb22f3d01b40f283cc628717eee5b  3247  PP VC/calibracion/outputs/json/moc.json
+cb0f42bf06c692a889890bcc345e50679643b5b9fd41192d7b3f5a8a8889460c  4663  PP VC/calibracion/outputs/json/oscilacion.json
+d001f4bad16a3894d78f4afa413cf51fb597c6a1325f0f5aac065ea2dd7a2a0e  13354  PP VC/calibracion/outputs/json/per_celda_facil.json
+dbc43aa5586a608a5545fcaf478272a048a4e6d09105195626082ba3daec5168  4458  PP VC/calibracion/outputs/json/per_producto.json
+fd9144680ec06c07221c6611cd4e4e9769ca728690e5291f36863e90f23526cc  2587  PP VC/calibracion/outputs/json/pit_transformation.json
+c881d2d025d29a21aac927476dba1a688e140d46b3867c1d55968a44d8ad9aa0  1872  PP VC/calibracion/outputs/json/proyeccion_v1.json
+40a13755c66afbc4c1a5ea4797b0293f8371e820679fab1aec8db0708c9a2c15  7222  PP VC/calibracion/outputs/json/scopes.json
+82d45a3e7b5268dcbb6525b9c3894aea4ae5532750fc3583b5cdb293e713729b  14721  PP VC/calibracion/outputs/json/scopes_prod.json
+a834b2edace16459846d896e7070aa33f6028ea976badf98676aa1f4aa4e180f  334  PP VC/calibracion/outputs/json/sensibilidad.json
+46a01cfb380c9116a6957f855d74f45aeaa21aecb529c3212c8c2baaa2f04cfa  6681  PP VC/calibracion/outputs/leadlag_mora_ibk.html
+ecb742ce3fe43d776b25b7f57c8d2b280172ac71ccf5aa89460ff6b4627f29ed  12567  PP VC/calibracion/outputs/macro_ft.html
+5ce6769bc1e3cf483ef413a74bee9d0966c0d5de8d1a7de4a96bff06e383dd06  10341  PP VC/calibracion/outputs/macrotest.html
+4efd239c02640377f5ee5251f9c14d255e6af19f4711dcfd42f3afbfcfeeac77  11241  PP VC/calibracion/outputs/oscilacion.html
+e8160461e97c2699d632f76d1019281f5f0d1a685255819a245494718c8dead0  6441  PP VC/calibracion/outputs/pd_reciente.html
+3167c503b55c9948c0dd82976f73dde079eb07c5180e9030c1bffe7299fbb584  11245  PP VC/calibracion/outputs/pd_reciente.py
+c266a3511a7cbfbc7a0a6dfd4e3bccd6cc79efb0f1358b84ee69bf83577e7dc8  7304  PP VC/calibracion/outputs/pdrd_facil.html
+8c676b48975b0b85caf79212f675cf3403a6dcffbbe2cb9945d185b9cd6fa034  16152  PP VC/calibracion/outputs/per_celda_facil.html
+ea95eb68c6aff3b5c0217aa32545b0d8f49436d808c9c52a2bbe7625488e4aa8  11654  PP VC/calibracion/outputs/per_celda_facil.py
+3f8327ef7284dd4b07cdd027183e34b4593160a352ee404a083e5e2cb2aad117  13677  PP VC/calibracion/outputs/per_producto.html
+67485e44701bbd6200a7c25f34cb387043b6d0a7de1bf6e72c77dd6ef804fd0b  7148  PP VC/calibracion/outputs/per_producto.py
+00d1cdfe94cb5e0546be0212478ef5ab87e35fe83e7f49c6822d4f697f1440c3  14229  PP VC/calibracion/outputs/pit_final.html
+a884859920674aa6e41a68621fce0861c39e787cdb1064e343dfb8f3495423fe  28664  PP VC/calibracion/outputs/reporte_calibracion.html
+284bde34454533251b8cca49ba108f8667a96ab137b60d083d6b8e16125dda28  12117  PP VC/calibracion/outputs/scopes.html
+0d88f5c53b2e499dba3b12c951341701fc9d3bda8bf231de3dc17412b2f0a146  7992  PP VC/calibracion/outputs/scopes.py
+d061ae9c70fdf7fc3c1671f9200c7697f0999a245b5e644e7cf51bcb546586ed  15250  PP VC/calibracion/outputs/scopes_prod.html
+3277c89ef58d1f71a2a517bc5c59f084a169eb910e8724329b620cc10cc082ac  14186  PP VC/calibracion/outputs/scopes_prod.py
+f8f2bccef404306da0107a753e68858e45d988e6fbaed676e686985ea8f16af6  3378  PP VC/calibracion/outputs/scoring_athena.sql.DEPRECATED
+e3134b1c6cb2c3f14d14bb28b61b340d9572f3773fa183bfac7327f61a8e8daa  5930  PP VC/calibracion/outputs/series_alineadas_10m.html
+281a84617bae92779e4223a1cef55caadcb98843304bdc0c0a706fd0ee030921  10158  PP VC/calibracion/outputs/slide_driver_final.html
+5a157d76421611e92b9b74fb26834c38cf6d7a1cd0cb1315ac7c93619736d327  20456  PP VC/calibracion/outputs/visual_macro.html
+f613d668f66233c193db090f2a074521529418dfdc6f3ee9629cd472334be89a  15329  PP VC/calibracion/outputs/volumen.html
+0ba43fbe8513180da8b84b5ebe2b72b8f5915cd13b7cbb39426d8557f2dae2d6  3487  PP VC/calibracion/pipeline/00_madurez.py
+6e11204460eacce150a0f74ae647f6c117ec7932a994c07cac3a9e0a0ed9c2b9  13452  PP VC/calibracion/pipeline/03_pit.py
+91cb4026b07f4fea51aeeab2affe05b6afd09735cef3e06381c19f570e8d55db  3698  PP VC/calibracion/pipeline/04_dirty.py
+60f1592f451f4dd5178956075f603564ad7fc8dd39935f9c1bb9ca8febaa1993  8161  PP VC/calibracion/pipeline/05_sensibilidad.py
+cbed1dd73e1f2a5ea3feb6ee3a83856f4c8136f437fe562bdf2fc03b3aa15507  6620  PP VC/calibracion/pipeline/06_moc.py
+070d2c2e932e4a68656821a3b6c89369c30de3a80764253484d6efa73b242318  4967  PP VC/calibracion/pipeline/07_proy_v1.py
+d736a83ebaa7c20f4bc08fd0f0eba9b4830ed55a833b4ba8b1214bb6bd0993f8  6099  PP VC/calibracion/pipeline/benchmark_calib.py
+a6774d005677af3058d30e7c630ca89571e974bfafe57c5cfc0816127e4712b4  6768  PP VC/calibracion/pipeline/benchmark_nodocal.py
+8ddbab0f51a00dc17fe7a72882acca135f242b79928becd3c784228cc87d0026  9482  PP VC/calibracion/pipeline/gen_altas_cal.py
+ddf473c889e81f8db7ab2f7b75ed01930bff5a67b123514ceef932aac650d7a0  3443  PP VC/calibracion/pipeline/gen_d1_income.py
+4b666c2787b0c945418b824be691387cd71ea1478372f7699263ba65dccd4a58  9033  PP VC/calibracion/pipeline/gen_d2_clean.py
+8bfd3d683900ee049a0e41ebc03dba560c11ef495e193b9e4d43a61e9028a59e  5628  PP VC/calibracion/pipeline/gen_scoring_sql.py
+d4ff670f8a37dd40e034374928a77075e74e51ff3a1cc2221aab584bf5f03776  6912  PP VC/calibracion/pipeline/gen_scr_cal_chunked.py
+9a83de459b89422b7c5fceeef266ddd36e6b2c9725e51a5f94fa25774a0b7c46  8055  PP VC/calibracion/pipeline/gen_scr_cal_ctas.py
+f3108e721ffb0507c12e2f22fb9489e0a9e4e84dfeebe47f6636c68829a22d3c  6205  PP VC/calibracion/pipeline/grupo_calce.py
+62a4bbef98e7870a7703049595ddde7f67941ca01afe697aecfd178ad2dadbc1  5343  PP VC/calibracion/pipeline/grupo_calce_ppcd.py
+74c7c0e64fd552da19053ac86c89ce55941bedb197a63cb904ea316b580afffc  5347  PP VC/calibracion/pipeline/lra_rho.py
+3cf0a9e95db3166885a0bb53f0ceafd1426be467c885f27979bdf56eae001be5  6421  PP VC/calibracion/pipeline/refit_caplargo.py
+a7c3facf6dd99bbd7b27b84b177da85eacfec4e803753c22fd5c408d4e2aae23  5813  PP VC/calibracion/pipeline/sweep_lambda.py
+b85f63f29902ad3c00481b8e9a7a8e1417bcecd5a6e09d8358336c745ec4f5eb  11180  PP VC/calibracion/pipeline/valida_final.py
+f2cd4901fd4338773375c56413d3bed5769166893ce34ee05af40158cd7ecca1  5103  PP VC/calibracion/src/calibradores.py
+b14efea02812f35088449eeb89a03dd4a9a7ab35c35a144c786cef5b459701ab  1592  PP VC/calibracion/src/reg.py
+79e4c1be45ef325def9c129c226dac98ec33bc52b7bcb19780cf34f67378dd81  962270  PP VC/calibracion/sustento_macro_ppfacil.html
+b55ee6acf2853610577665fb3c9bf9b797cbe6b8ace22833b9b815835117c880  73848  PP VC/calibracion_engranaje.html
+
+## Excluidos (11, 13.2 MB)
+
+bytes  motivo  ruta
+2170355  zip anidado con 5 salidas de Athena en parquet (fila a fila)  PP VC/Recibidos/cal.zip
+2997346  data (.parquet)  PP VC/calibracion/data/new_data/master_ppvc.parquet
+3473891  data (.parquet)  PP VC/calibracion/outputs/parquets/pd_final_cuentas.parquet
+2017307  data (.parquet)  PP VC/calibracion/outputs/parquets/pd_pit_cuentas.parquet
+12485  bytecode  PP VC/calibracion/src/__pycache__/calibradores.cpython-312.pyc
+3408  bytecode  PP VC/calibracion/src/__pycache__/reg.cpython-312.pyc
+481927  salida de Athena (fila a fila)  PP VC/data/cal/20260831_191850_00070_7qh7h_03381fc2-1ebd-49c7-8cce-13364146b3f8
+466904  salida de Athena (fila a fila)  PP VC/data/cal/20260831_191850_00070_7qh7h_14648157-b183-45dd-a1aa-4f5b6adca4fc
+560667  salida de Athena (fila a fila)  PP VC/data/cal/20260831_191850_00070_7qh7h_4ee469e9-c906-455b-9f06-e0e8b6739aee
+434177  salida de Athena (fila a fila)  PP VC/data/cal/20260831_191850_00070_7qh7h_7979351a-d9d4-42c1-b9a0-139cabe05ddb
+629946  salida de Athena (fila a fila)  PP VC/data/cal/20260831_191850_00070_7qh7h_c0663f9b-b110-40b8-8bce-1a5445740d7d

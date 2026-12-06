@@ -1,0 +1,105 @@
+{
+  "product": "TC No Bancarizado",
+  "especificacion": "ft = beta*(inflacion - mu); probit(RD_ibk) = a + d1*transit + d2*post + b*probit(PD) + carga*ft",
+  "identificacion_ciclo": "panel 5 entidades, efectos fijos de entidad y de tiempo",
+  "panel": {
+    "entidades": [
+      "00001",
+      "00002",
+      "00004",
+      "00006",
+      "00142"
+    ],
+    "n_meses": 71,
+    "n_celdas": 355,
+    "ciclo_sd": 0.15812531211538702,
+    "ciclo_rango": [
+      -0.3821071839762875,
+      0.25073430934492436
+    ]
+  },
+  "champion_variables": [
+    "infl"
+  ],
+  "champion_spec": "ciclo comun del panel + factor PD + dos escalones",
+  "macro_col": "infl",
+  "macro_lag": 0,
+  "macro_beta": 0.0601,
+  "macro_mu": 4.524063132880557,
+  "macro_vs_ciclo": {
+    "beta": 0.06009537514950669,
+    "pval": 3.462716461293703e-11,
+    "dr2": 0.33346087791598056,
+    "mitades": [
+      0.06662738616971259,
+      0.03442700245425491
+    ],
+    "razon_mitades": 0.5167094858946261
+  },
+  "break_transit": [
+    "202307",
+    "202310"
+  ],
+  "break_codmes": "202411",
+  "betas_estimated": [
+    0.7284235280698305
+  ],
+  "betas_todos": {
+    "const": 0.4169406936842477,
+    "tra": -0.11479091264930374,
+    "post": -0.08638417272833915,
+    "zp": 1.3264922827628989,
+    "ftm": 0.7284235280698305
+  },
+  "pvalues": {
+    "const": 0.15439515854482744,
+    "tra": 0.015550728916709713,
+    "post": 0.10566581467044309,
+    "zp": 1.4259029203330406e-05,
+    "ftm": 8.770672751673366e-10
+  },
+  "r2": 0.9649567042582928,
+  "r2_adj": 0.9588622180423437,
+  "r2_sin_macro": 0.8148004914154414,
+  "dw": 1.9240088514053493,
+  "adf_resid_pval": 2.1335359962596895e-05,
+  "mae_rd": 0.005298946889457419,
+  "n_meses_fit": 28,
+  "ft_n_meses": 39,
+  "ft_range": [
+    -0.10033144292544935,
+    0.23130779295482884
+  ],
+  "ft_centro": -0.049974247441166464,
+  "ft_source": "ciclo_comun_panel_5_entidades_mas_factor_pd",
+  "regime_filter": {
+    "windows": {
+      "full": [
+        "201902",
+        "202506"
+      ],
+      "subida": [
+        "202101",
+        "202212"
+      ],
+      "bajada": [
+        "202301",
+        "202412"
+      ],
+      "reciente": [
+        "202401",
+        "202506"
+      ]
+    },
+    "r2_by_regime": {
+      "full": 0.9649567042582928,
+      "subida": null,
+      "bajada": 0.9526491507775507,
+      "reciente": 0.9507670499561718
+    }
+  },
+  "z2_sin_macro": [],
+  "inference": {
+    "note": "DW=1.92. p-valores inflados por el solape de 11 de 12 meses entre cohortes: la magnitud confiable es dR2, no el p."
+  }
+}

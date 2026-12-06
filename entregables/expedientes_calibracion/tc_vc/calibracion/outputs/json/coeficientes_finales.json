@@ -1,0 +1,83 @@
+{
+ "globales": {
+  "rho": 0.0332,
+  "rho_raw": 0.029751,
+  "lambda_desplegado": 2.0,
+  "beta_panel": 0.036977,
+  "beta_ibk": 0.04914,
+  "mu": 3.349525,
+  "cap_lo": -0.063628,
+  "cap_hi": 0.128595,
+  "sqrt_1_rho": 0.98326
+ },
+ "calibrador": {
+  "tipo": "isotonica",
+  "n_segmentos": 173
+ },
+ "deltas": [
+  {
+   "tipo_ingreso": "DEP",
+   "nodo": "NODO 1",
+   "delta": -0.05664126
+  },
+  {
+   "tipo_ingreso": "DEP",
+   "nodo": "NODO 2",
+   "delta": 0.00607839
+  },
+  {
+   "tipo_ingreso": "DEP",
+   "nodo": "NODO 3",
+   "delta": 0.15659807
+  },
+  {
+   "tipo_ingreso": "NO_DEP",
+   "nodo": "NODO 1",
+   "delta": 0.01946884
+  },
+  {
+   "tipo_ingreso": "NO_DEP",
+   "nodo": "NODO 2",
+   "delta": 0.05918631
+  },
+  {
+   "tipo_ingreso": "NO_DEP",
+   "nodo": "NODO 3",
+   "delta": 0.1576915
+  }
+ ],
+ "delta_global": 0.0945542,
+ "lra": {
+  "DEP|NODO 1": 0.03291,
+  "DEP|NODO 2": 0.07013,
+  "DEP|NODO 3": 0.12855,
+  "NO_DEP|NODO 1": 0.041,
+  "NO_DEP|NODO 2": 0.07345,
+  "NO_DEP|NODO 3": 0.12188
+ },
+ "dirty": {
+  "delta": 0.18406898482223488,
+  "lra_dirty": 0.143913,
+  "n": 37606,
+  "lambda": 1.0
+ },
+ "moc": {
+  "moc_total": 0.006025,
+  "moc_c": 0.002503,
+  "moc_b": 0.002014,
+  "moc_a": 0.001508,
+  "pd_pre": 0.083751,
+  "pd_post": 0.089776
+ },
+ "dirty_overlay_regimen": {
+  "nodo": "NODO 3",
+  "desde_codmes": "202505",
+  "uplift": 0.23850354848484817,
+  "anclado_a": "ultimo observado 202507",
+  "sustento": "changepoint data-driven z=8.4, salto +7pp, persistente 202504-07; dimensionado conservador para cubrir el forward (subestimacion = direccion prohibida en riesgo)",
+  "solo_dirty": true,
+  "lambda_dirty": 1.0,
+  "nota_lambda": "delta base y uplift re-anclados a lambda_dirty=1 (macro-drag reducido: dirty idiosincratico, menos sensible al ciclo)"
+ },
+ "lambda_dirty": 1.0
+}

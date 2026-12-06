@@ -1,0 +1,71 @@
+======================================================================
+  11 — CHARTS DOC METODOLOGICO TC No Bancarizado
+======================================================================
+Datos cargados: 143,298 obs
+
+  Generando charts...
+  Chart: 01_rd_mensual_ibk
+  Chart: 02_rd_por_driver_dep
+  Chart: 03_rd_por_driver_cs
+  Chart: 04_pit_vs_rd_ibk
+  Chart: 05_cadena_pd_calibracion
+  Chart: 06_backtesting_global
+  Chart: 07_ec_pit_diagnostic
+  Chart: 08_ft_calendario
+  Chart: 09_reliability_ibk
+  Chart: 10_funnel_f1_f8
+  Chart: 11_macro_fitted_vs_observed
+  Chart: 12_monitoring_heatmap
+  Chart: 13_lra_sensitivity
+  Chart: 14_sensibilidad_lambda
+  Chart: 15_profile_ll_lambda
+  Chart: 16_sensibilidad_rho
+  Chart: 17_stress_scenarios
+  Chart: 18_distribucion_pd_raw_vs_pit
+  Chart: 19_stress_macro_curves
+  Chart: 20_sensitivity_backtest
+  Chart: 21_rd_vs_macro
+  Chart: 22_driver_pit_dep
+  Chart: 23_driver_pit_cs
+  Chart: 24_cadena_calibracion_por_driver
+  Chart: 25_rho_desagregado
+
+======================================================================
+  11 COMPLETADO — 36 charts generados
+======================================================================
+  01_rd_mensual_ibk.png (122,996 bytes)
+  02_rd_por_driver_dep.png (233,087 bytes)
+  03_rd_por_driver_cs.png (313,933 bytes)
+  04_pit_vs_rd_ibk.png (233,247 bytes)
+  05_cadena_pd_calibracion.png (325,489 bytes)
+  06_backtesting_global.png (327,921 bytes)
+  07_ec_pit_diagnostic.png (275,667 bytes)
+  08_ft_calendario.png (155,695 bytes)
+  09_reliability_ibk.png (127,713 bytes)
+  10_funnel_f1_f8.png (104,427 bytes)
+  11_macro_fitted_vs_observed.png (262,141 bytes)
+  12_monitoring_heatmap.png (174,252 bytes)
+  13_lra_sensitivity.png (156,257 bytes)
+  14_sensibilidad_lambda.png (103,312 bytes)
+  15_profile_ll_lambda.png (127,770 bytes)
+  16_sensibilidad_rho.png (93,155 bytes)
+  17_stress_scenarios.png (160,303 bytes)
+  18_distribucion_pd_raw_vs_pit.png (173,663 bytes)
+  19_stress_macro_curves.png (209,204 bytes)
+  20_sensitivity_backtest.png (196,606 bytes)
+  21_rd_vs_macro.png (201,735 bytes)
+  22_driver_pit_dep.png (826,267 bytes)
+  23_driver_pit_cs.png (1,612,357 bytes)
+  24_cadena_calibracion_por_driver.png (156,768 bytes)
+  25_rho_desagregado.png (157,163 bytes)
+  curvas_maduracion_h3_h12.png (981,239 bytes)
+  gini_mensual.png (323,915 bytes)
+  pd_completo_mora3m_proyecciones.png (545,774 bytes)
+  pd_con_proyecciones_v1v2v3.png (446,623 bytes)
+  pd_general_y_por_nodo.png (375,295 bytes)
+  pd_por_nodo_mensual.png (443,978 bytes)
+  rd_vs_pdraw_vs_pdcal.png (289,257 bytes)
+  ssff_descomposicion_00001.png (394,393 bytes)
+  ssff_general_mensual.png (197,632 bytes)
+  ssff_general_y_por_entidad.png (425,820 bytes)
+  volumen_share_por_entidad.png (505,987 bytes)

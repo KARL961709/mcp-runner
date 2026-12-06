@@ -1,0 +1,34 @@
+{
+  "product": "TC No Bancarizado",
+  "method": "method_of_moments",
+  "rho_raw": 0.024393684063147018,
+  "rho_final": 0.0332,
+  "rho_floor": 0.0332,
+  "floor_applied": true,
+  "var_phi_inv_rd": 0.025003614331588566,
+  "n_meses": 71,
+  "covid_excluded": true,
+  "rho_by_segment": {
+    "N1": {
+      "rho_raw": 0.05454190807552885,
+      "rho_final": 0.05454190807552885,
+      "var_y": 0.057688340225117006,
+      "n_meses": 29,
+      "floor_applied": false
+    },
+    "N2": {
+      "rho_raw": 0.037289302793442856,
+      "rho_final": 0.037289302793442856,
+      "var_y": 0.03873365373589709,
+      "n_meses": 53,
+      "floor_applied": false
+    },
+    "N3": {
+      "rho_raw": 0.040064369882758286,
+      "rho_final": 0.040064369882758286,
+      "var_y": 0.0417365171432016,
+      "n_meses": 65,
+      "floor_applied": false
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "moc_c_temporal": 0.03156085761846947,
+  "moc_a1_sistemico": 0.017985902573038448,
+  "moc_a2_ppcd": 0.03,
+  "z_moc_b": 1.0,
+  "por_ancla": {
+    "('nodo', 'PP_CD', 'NODO 1')": {
+      "moc_b": 0.18776016765477166,
+      "moc_total": 0.2673069278462796,
+      "lra": 0.01289134438305709,
+      "pd_final": 0.016337290045900447,
+      "floored": false,
+      "n": 2172
+    },
+    "('ti_nodo', 'PP_CD', 'DEP', 'NODO 2')": {
+      "moc_b": 0.17648848858409863,
+      "moc_total": 0.25603524877560657,
+      "lra": 0.03440621531631521,
+      "pd_final": 0.04321541921425555,
+      "floored": false,
+      "n": 901
+    },
+    "('ti_nodo', 'PP_CD', 'NO_DEP', 'NODO 2')": {
+      "moc_b": 0.07008157003967702,
+      "moc_total": 0.14962833023118494,
+      "lra": 0.04227184045089963,
+      "pd_final": 0.048596905353366575,
+      "floored": false,
+      "n": 4613
+    },
+    "('ti_nodo', 'PP_FACIL', 'DEP', 'NODO 1')": {
+      "moc_b": 0.055745959914548386,
+      "moc_total": 0.10529272010605631,
+      "lra": 0.03974787754051968,
+      "pd_final": 0.0439330396852034,
+      "floored": false,
+      "n": 7774
+    },
+    "('ti_nodo', 'PP_FACIL', 'DEP', 'NODO 2')": {
+      "moc_b": 0.04478632828091498,
+      "moc_total": 0.09433308847242289,
+      "lra": 0.0713075619898352,
+      "pd_final": 0.07803422454377511,
+      "floored": false,
+      "n": 6493
+    },
+    "('ti_nodo', 'PP_FACIL', 'DEP', 'NODO 3')": {
+      "moc_b": 0.048489780629418076,
+      "moc_total": 0.098036540820926,
+      "lra": 0.0900628345357226,
+      "pd_final": 0.09889228329005824,
+      "floored": false,
+      "n": 4297
+    },
+    "('ti_nodo', 'PP_FACIL', 'NO_DEP', 'NODO 1')": {
+      "moc_b": 0.03475855197929605,
+      "moc_total": 0.08430531217080398,
+      "lra": 0.058845747091705695,
+      "pd_final": 0.06380675617019611,
+      "floored": false,
+      "n": 13238
+    },
+    "('ti_nodo', 'PP_FACIL', 'NO_DEP', 'NODO 2')": {
+      "moc_b": 0.026937033151834804,
+      "moc_total": 0.07648379334334272,
+      "lra": 0.07993443863077603,
+      "pd_final": 0.08604812771602777,
+      "floored": false,
+      "n": 15863
+    },
+    "('ti_nodo', 'PP_FACIL', 'NO_DEP', 'NODO 3')": {
+      "moc_b": 0.01953107397170148,
+      "moc_total": 0.0690778341632094,
+      "lra": 0.11004716981132076,
+      "pd_final": 0.11764898995768118,
+      "floored": false,
+      "n": 21200
+    }
+  },
+  "shift_probit": {
+    "('nodo', 'PP_CD', 'NODO 1')": 0.09839252306227003,
+    "('ti_nodo', 'PP_CD', 'DEP', 'NODO 2')": 0.10919885359217327,
+    "('ti_nodo', 'PP_CD', 'NO_DEP', 'NODO 2')": 0.06886316036127908,
+    "('ti_nodo', 'PP_FACIL', 'DEP', 'NODO 1')": 0.05028024407140342,
+    "('ti_nodo', 'PP_FACIL', 'DEP', 'NODO 2')": 0.051019380013886735,
+    "('ti_nodo', 'PP_FACIL', 'DEP', 'NODO 3')": 0.05517262094514191,
+    "('ti_nodo', 'PP_FACIL', 'NO_DEP', 'NODO 1')": 0.043606038268641706,
+    "('ti_nodo', 'PP_FACIL', 'NO_DEP', 'NODO 2')": 0.04237411970656245,
+    "('ti_nodo', 'PP_FACIL', 'NO_DEP', 'NODO 3')": 0.04114567359868351
+  },
+  "pd_media_pit": 0.07567504016929609,
+  "pd_media_final": 0.08197887549611305,
+  "recargo_efectivo": 0.08330138064960857,
+  "celdas_anticons_tras_moc": 0
+}

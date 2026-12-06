@@ -1,0 +1,7 @@
+e_perm_aws.scr_vcnbank_rsk  --> tabla pd cruda
+
+Probar este driver adicional 
+e_perm_aws.t_inca_sa  (usar rezago -2 si o si) (encontrar clusters etc para ver si es valido añadirlo como driver)
+
+
+

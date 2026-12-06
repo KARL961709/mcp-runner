@@ -1,0 +1,229 @@
+{
+  "product": "TC No Bancarizado",
+  "gini_pit": 0.5382403388171628,
+  "gini_ree": 0.5216058728800659,
+  "brier_pit": 0.08653732931793634,
+  "ece_pit": 0.010036890830948612,
+  "ec_global": 0.10268687161572226,
+  "ec_global_status": "verde",
+  "ec_bands_mult": 2.0,
+  "ec_bands_mult_status": "PROVISIONAL: definicion formal (x1 vs x2) y validacion Monte Carlo pendientes en Lineamientos de Desarrollo y Monitoreo de Calibracion (deadline Jun-2026)",
+  "ec_bands_pct": {
+    "verde": [
+      -30,
+      20
+    ],
+    "amarillo_neg": [
+      -60,
+      -30
+    ],
+    "amarillo_pos": [
+      20,
+      40
+    ]
+  },
+  "jeffreys_rule": "p>5% bilateral (PD dentro IC95% de Beta(d+0.5, n-d+0.5)) baja un nivel",
+  "ec_by_driver": [
+    {
+      "driver": "nodo_final",
+      "celda": "N1",
+      "n": 18802,
+      "defaults": 999,
+      "rd": 0.05313264546324859,
+      "pd": 0.05347518644932824,
+      "ec": -0.006405606203995831,
+      "jeffreys": "PASS",
+      "status": "verde"
+    },
+    {
+      "driver": "nodo_final",
+      "celda": "N2",
+      "n": 30014,
+      "defaults": 2517,
+      "rd": 0.08386086492969948,
+      "pd": 0.07554856002918449,
+      "ec": 0.11002598722336913,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "driver": "nodo_final",
+      "celda": "N3",
+      "n": 54840,
+      "defaults": 7656,
+      "rd": 0.13960612691466084,
+      "pd": 0.12506675980472243,
+      "ec": 0.11625284873966504,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "driver": "seg_arq_salud",
+      "celda": "A",
+      "n": 10549,
+      "defaults": 544,
+      "rd": 0.05156886908711726,
+      "pd": 0.056323195922380595,
+      "ec": -0.08441152454870114,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "driver": "seg_arq_salud",
+      "celda": "B",
+      "n": 11563,
+      "defaults": 768,
+      "rd": 0.06641874945948284,
+      "pd": 0.07083478066687465,
+      "ec": -0.06234269614188184,
+      "jeffreys": "PASS",
+      "status": "verde"
+    },
+    {
+      "driver": "seg_arq_salud",
+      "celda": "C",
+      "n": 19661,
+      "defaults": 1590,
+      "rd": 0.08087075937134429,
+      "pd": 0.08083460899818017,
+      "ec": 0.00044721405363558,
+      "jeffreys": "PASS",
+      "status": "verde"
+    },
+    {
+      "driver": "seg_arq_salud",
+      "celda": "D",
+      "n": 7057,
+      "defaults": 655,
+      "rd": 0.09281564404137736,
+      "pd": 0.096546354643691,
+      "ec": -0.038641651630266206,
+      "jeffreys": "PASS",
+      "status": "verde"
+    },
+    {
+      "driver": "seg_arq_salud",
+      "celda": "E",
+      "n": 12227,
+      "defaults": 1508,
+      "rd": 0.12333360595403615,
+      "pd": 0.11373616040188103,
+      "ec": 0.08438341437097076,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "driver": "seg_arq_salud",
+      "celda": "F",
+      "n": 17250,
+      "defaults": 2234,
+      "rd": 0.1295072463768116,
+      "pd": 0.11551847357359672,
+      "ec": 0.12109554749528996,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    }
+  ],
+  "backtesting_trimestral": [
+    {
+      "trim": "2023Q1",
+      "n": 6747,
+      "defaults": 1109.0,
+      "pd_pit_mean": 0.13138192849604854,
+      "rd": 0.1643693493404476,
+      "ec": 0.2510803519328094,
+      "jeffreys": "FAIL",
+      "status": "amarillo"
+    },
+    {
+      "trim": "2023Q2",
+      "n": 18595,
+      "defaults": 2764.0,
+      "pd_pit_mean": 0.11707209482222139,
+      "rd": 0.14864210809357353,
+      "ec": 0.2696630082454103,
+      "jeffreys": "FAIL",
+      "status": "amarillo"
+    },
+    {
+      "trim": "2023Q3",
+      "n": 10515,
+      "defaults": 861.0,
+      "pd_pit_mean": 0.0894281610800562,
+      "rd": 0.0818830242510699,
+      "ec": -0.08437092676245336,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "trim": "2023Q4",
+      "n": 8716,
+      "defaults": 1088.0,
+      "pd_pit_mean": 0.11502123855442731,
+      "rd": 0.12482790270766407,
+      "ec": 0.08525959445825575,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "trim": "2024Q1",
+      "n": 11757,
+      "defaults": 1459.0,
+      "pd_pit_mean": 0.10919722241391752,
+      "rd": 0.12409628306540785,
+      "ec": 0.1364417548554,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "trim": "2024Q2",
+      "n": 11010,
+      "defaults": 1186.0,
+      "pd_pit_mean": 0.10046927188347797,
+      "rd": 0.10772025431425976,
+      "ec": 0.07217114541440409,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "trim": "2024Q3",
+      "n": 11696,
+      "defaults": 1134.0,
+      "pd_pit_mean": 0.09510445771370296,
+      "rd": 0.09695622435020519,
+      "ec": 0.01947087109288487,
+      "jeffreys": "PASS",
+      "status": "verde"
+    },
+    {
+      "trim": "2024Q4",
+      "n": 9559,
+      "defaults": 751.0,
+      "pd_pit_mean": 0.07202584796647295,
+      "rd": 0.07856470342085992,
+      "ec": 0.09078484514935134,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "trim": "2025Q1",
+      "n": 8336,
+      "defaults": 458.0,
+      "pd_pit_mean": 0.06016618109390083,
+      "rd": 0.054942418426103645,
+      "ec": -0.08682224088054558,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    },
+    {
+      "trim": "2025Q2",
+      "n": 6725,
+      "defaults": 362.0,
+      "pd_pit_mean": 0.06438420954062475,
+      "rd": 0.05382899628252788,
+      "ec": -0.16394102425745877,
+      "jeffreys": "FAIL",
+      "status": "verde"
+    }
+  ]
+}

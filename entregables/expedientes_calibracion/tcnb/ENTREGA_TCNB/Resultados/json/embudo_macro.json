@@ -1,0 +1,71 @@
+{
+  "objetivo": "ciclo comun panel 5 entidades",
+  "n_meses": 72,
+  "funnel": [
+    {
+      "paso": "F0  pool completo",
+      "quedan": 37527,
+      "detalle": "series BCRP x transformacion x rezago 0..6"
+    },
+    {
+      "paso": "F2  disponibilidad",
+      "quedan": 35935,
+      "detalle": ">=90% de meses con dato y varianza no nula"
+    },
+    {
+      "paso": "F3  correlacion |r| >= 0.45",
+      "quedan": 2901,
+      "detalle": "contra el ciclo, Pearson"
+    },
+    {
+      "paso": "F3b Spearman |rs| >= 0.40",
+      "quedan": 2694,
+      "detalle": "la relacion no depende de la forma"
+    },
+    {
+      "paso": "F7  mismo signo en las 2 mitades",
+      "quedan": 2664,
+      "detalle": "una relacion de un solo tramo no proyecta"
+    },
+    {
+      "paso": "F7b razon entre mitades en [0.33, 3]",
+      "quedan": 2494,
+      "detalle": "solo el signo deja pasar 20x de diferencia"
+    },
+    {
+      "paso": "F8  R2 >= 0.45 en subida Y bajada",
+      "quedan": 676,
+      "detalle": "el gate decisivo del framework"
+    }
+  ],
+  "sobreviven": 676,
+  "top": [
+    "PD12912AM_niv_lag0",
+    "PD12912AM_niv_lag1",
+    "PD12912AM_niv_lag2",
+    "PD12912AM_niv_lag3",
+    "PD12912AM_niv_lag4",
+    "PD12912AM_niv_lag5",
+    "PD12912AM_niv_lag6",
+    "PD12912AM_var12_lag3",
+    "PD12912AM_var12_lag4",
+    "PD12912AM_var12_lag5",
+    "PD12912AM_var12_lag6",
+    "PD12912AM_dev12_lag5",
+    "PD12912AM_dev12_lag6",
+    "PN01066MM_dev12_lag0",
+    "PN01070MM_niv_lag5",
+    "PN01070MM_niv_lag6",
+    "PN01109MM_var12_lag0",
+    "PN01109MM_var12_lag1",
+    "PN01168MM_niv_lag0",
+    "PN01168MM_niv_lag1"
+  ],
+  "permutacion": {
+    "n": 300,
+    "r_obs": 0.891518048141832,
+    "r_null_medio": 0.7565458048158672,
+    "percentil": 100.0,
+    "p": 0.0
+  }
+}

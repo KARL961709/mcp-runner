@@ -1,0 +1,148 @@
+# FICHA DE PARTIDA pp_cd (2026-12-05): solo insumos de P0 llenos. modelo, alcance, cadena y el resto los llena P1
+# con su cita; cod_mes_freeze lo responde el dueno en cada entrega. Una ficha por producto: el skill no soporta
+# varios productos por rama (F27, pregunta D10 a MLOps).
+# Ficha del modelo · calibracion_mlops (version_ficha 1)
+# El contrato que leen todos los scripts. Cada numero de la cadena lleva su cita (documento + cuadro/linea o archivo + llave).
+# Lo que no se sabe se deja en null y se pregunta: los scripts no completan nada por su cuenta.
+# Detalle de cada campo: references/ficha_modelo.md
+
+version_ficha: 1
+
+modelo:
+  rama: null                 # cod_modelo = nombre de la rama MLOps = sufijo de ds_/t_cal_/scr_ (ej. cppibkren)
+  cod_producto: null         # cod_producto en t_mst_parametros_cal (ej. pp)
+  nombre_score: null         # valor del campo 'modelo' en el score (ej. CompPP Reenganche)
+  cod_version_modelo: null   # V<mayor>.<menor> del objeto_calibracion.pkl (ej. V2.0)
+  tipo_cambio: null          # inicial | nivel (sube la menor) | recalibracion (sube la mayor)
+  version_anterior: null     # la que reemplaza (null si es la primera entrega)
+  llaves: []                 # llave del ds y de la t_cal, del expediente (ej. [cod_tip_doc, key_value, cod_cli])
+
+alcance:                     # P1: estructura del modelo, del expediente. Lo que el skill no soporta detiene P1 (F27)
+  particion: null            # mensual | diaria | quincenal
+  productos_por_rama: null   # cuantas PD calibradas escribe la rama por fila (1 = un juego de 10 campos padre)
+  rho: null                  # por_celda (rho fijo de cada celda, una o varias) | por_obligado (rho funcion de la PD)
+  forma: null                # vasicek | afin (Phi(a*Phi^-1(p) + c*f + delta))
+  macro: null                # una (un x para todas las celdas) | por_celda | varias (f_t de dos o mas x)
+  calibrador: null           # una_familia (platt, betacal o isotonica, comun o por celda) | mixta_por_celda
+  factor_pd: null            # no | si (factor multiplicativo sobre la PD despues de Phi)
+  smacro: null               # mismo_z (la PD sin el termino macro) | delta_propio (la TTC tiene otro delta)
+  cita: null                 # donde se ve cada respuesta en el expediente
+
+insumos:                     # P0: ficha de partida 2026-12-05; rutas a la copia sin datos de este repo
+  template:
+    ruta: C:/Users/CARLOS/Downloads/artefactos_x/_ex/calib_new_tablas/repo_template/ibkdataanalytics-san-ibk-da-mlops-regulated-artifacts-f4480da3af9c
+    commit: f4480da3af9c7eeb5c2fc3dd6b7a965f9a867a97
+  proyecto_calibracion:
+    ruta: C:/Users/CARLOS/mcp-runner/entregables/expedientes_calibracion/pp_vc
+    documento: 'sin documento metodologico formal. Numeros: calibracion/outputs/csv/coef_iso_ppcd.csv (isotonica PP_CD), calibracion/outputs/json/coeficientes_finales.json, calibracion/outputs/csv/celdas_coef.csv, coef_ft_mes.csv, calibracion/outputs/json/dirty_overlay.json. Cadena: calibracion/pipeline/refit_caplargo.py y despues gen_scr_cal_ctas.py (coef_iso_ppcd.csv), config_ppvc.py, src/calibradores.py'
+  definicion_variables: 'pp_vc/Recibidos/01_Reproceso_origen_pp_construccion.sql, 02_Logica_nodos.sql, 03_Reproceso_origen_pp_nodos.sql; dirty: regla de 8 filtros a m-2 de flujo_calibracion_referencia/LEEME_PARA_IA.md 5b y dirty/h01_create_flg_clean_pp.sql; dirty_overlay.json anclado al dirty viejo'
+  artefacto_pd_raw:
+    ruta: null    # sin confirmar. Candidato: rama vcbank (Modelo Admision Vision Cliente Bank V3.0), Downloads/artefactos_x/_ex/ibkdataanalytics-san-ibk-da-mlops-regulated-artifacts-bb23ae697b55, cboostVCBankV3.cbm
+    modelo_archivo: null
+  rama_vigente: null         # sin confirmar
+
+tiempo:
+  particion: null            # que mes es p_codmes = {codmes} (ej. mes de campana, mes de cierre del stock)
+  foto: null                 # meses respecto de la particion para las fuentes de cierre/foto (ej. -1, 0)
+  cita: null
+
+congelamiento:
+  cod_mes_freeze: null       # PREGUNTA OBLIGATORIA al analista en cada entrega (AAAAMM)
+  respondido_por: null
+  fecha_respuesta: null
+
+celdas:                      # celda de la cadena (delta y rho por celda). null en campo_tcal = una sola celda '*'
+  campo_tcal: null           # var_driver_NN
+  valores: []
+  regla: null                # como se asigna (texto exacto del expediente)
+  mes_relativo: null         # respecto de la particion
+  desempate: null
+  valor_por_defecto: null    # coalesce cuando la fuente no trae al cliente
+  cita: null
+
+macro:
+  campo_tcal: var_macro_01   # primer campo macro de la nomenclatura v0; otro var_macro_NN si el expediente usa varios
+  tabla: null                # {env}_perm_aws.<tabla>
+  campo_fuente: null
+  transformacion: null       # texto exacto (ej. MA3 de la inflacion interanual compuesta de 12 meses)
+  mes_relativo: null         # mes de la macro respecto de la particion
+  tipo: decimal(18,6)
+  cita: null
+
+drivers: {}                  # var_driver_NN: {regla, valores, mes_relativo, cita}  (los que entran a z con beta)
+
+limpieza: {}                 # flg_clean_NN: {valores: {'0': dirty, '1': clean}, regla, mes_relativo, cita}
+
+cadena:                      # los numeros, con todos sus decimales tal como estan en la fuente
+  calibrador:
+    tipo: null               # platt | betacal | isotonica
+    comun: null              # {a, b} | {m, a, b} | {x: [...], y: [...]}  (o por_celda: {celda: {...}})
+  clip_pd_raw: null          # [lo, hi]
+  clip_pd_cal: null          # [lo, hi]
+  delta_0: 0.0
+  celdas: {}                 # celda: {delta, rho[, raiz_rho, raiz_1mrho si el expediente los fija redondeados][, lambda]}
+                             #   lambda en la celda: si el expediente usa otro lambda en esa celda (ej. clean 2 / dirty 1)
+  celdas_sin_pd: []          # valores de la celda SIN parametros cuya PD es nula por diseno (ej. SIN_NODO); otros paran
+  drivers: {}                # campo: {betas: {valor: beta}, otros: 0.0[, vigencia: {campo_mes: cod_mes, desde: 'AAAAMM'}]}
+                             #   vigencia: el driver suma solo desde ese mes (overlay hacia adelante del expediente)
+  lambda: null
+  macro_en_z: null           # mas Phi((z + lam*f)/raiz_1mrho) | menos_raiz_rho Phi((z - raiz_rho*lam*f)/raiz_1mrho)
+                             #   | fuera Phi(z/raiz_1mrho + lam*f)
+  fct_macro:
+    forma: null              # lineal_centrada beta*(x-mu) | lineal beta0+beta1*x (- centro si se declara)
+    min: null                # piso de f_t (null = sin piso)
+    max: null                # techo de f_t (null = sin techo)
+    centro: null             # solo lineal: f = beta0 + beta1*x - centro (se copia el centro tal como lo resta la fuente)
+    si_x_nula: null          # null o nula: PD nula si falta la macro | cero: f_t = 0 (COALESCE(f_t, 0) del expediente)
+  smacro: null               # null o vasicek: Phi(z/raiz_1mrho) | sin_dividir: Phi(z) (TTC antes de dividir)
+  post_probit: null          # desplazamiento despues del Vasicek: Phi(Phi^-1(pd) + d) donde d != 0
+                             #   {terminos: {campo: {betas: {valor: d}, otros: 0.0}}, en_smacro: false}
+  clip_pd_final: null        # [piso, techo] o null (sin clip)
+  puntuacion: null           # redondeo (empate .5 al par, numpy) | redondeo_medio_arriba (round de Athena) | piso
+  citas: {}                  # una cita por parametro: calibrador, delta, rho, lambda, fct_macro, clips, puntuacion
+                             #   (y drivers, clip_pd_final, post_probit, celdas_sin_pd, smacro si se usan)
+
+ajuste_nivel:                # filas de t_mst_parametros_cal (delta en probit; se suman las que aplican; sin tope)
+  aperturas: {}              # campo t_cal: [valores]  -> ajuste_nivel__<campo>__<valor>
+  cruces: []                 # listas de campos que se abren juntos (opcional)
+  valores: {}                # nombre de fila: delta (las no listadas van en 0)
+
+referencia:                  # criterio (a): reproducir el expediente bit a bit
+  adaptador: null            # .py con poblacion() y, si existe, cadena_expediente(pob)
+  metricas: []               # {nombre, pd, filtro, agregacion: media|media_de_medias_mensuales, col_mes, escala, esperado, cita}
+
+dueno:                       # dynamo/info.json (terceros: el dueno los confirma)
+  name_model: null
+  type_model: null
+  team: null
+  tier: null
+  owner: null
+  steward: null
+  type_execution: null
+  creation_date: null        # DD/MM/AAAA
+  retrain: null              # si | no
+  execcontrol: null          # si | no
+  control_continuo: null     # si | no
+  execution_period: null
+  instance_type: null
+  upper_bounds: null         # cortes de puntuacion de info_model.json
+
+sandbox:                     # SageMaker del analista (pruebas; produccion la arma MLOps)
+  bucket: null
+  base_key: null
+  workgroup: null
+  db: disc_model_owner
+  env_fuentes: e
+  tabla_parametros: disc_model_owner.t_mst_parametros_cal
+  remap: {}                  # tabla {env}_perm_aws.X -> tabla del sandbox (ej. la copia de la macro)
+  name_ds: null              # responsable (tag I_RESPONSABLE_LT)
+  team: RIESGOS              # RIESGOS | RETAIL (tags de costo)
+  instance_type: ml.m5.2xlarge
+
+preguntas_mlops: []          # opcional: preguntas abiertas para MLOps (van a la seccion 5 del correo);
+                             # ver references/lineamientos_mlops.md §9-§10 (contradicciones y preguntas D01-D23)
+
+firma:                       # cm_ficha.py firmar (P1); cualquier cambio despues invalida la firma
+  analista: null
+  fecha: null
+  sha256: null

@@ -1,0 +1,11 @@
+{
+ "rho": 0.0332,
+ "rho_raw": 0.029751,
+ "lambda_desplegado": 2.0,
+ "beta_panel": 0.036977,
+ "beta_ibk": 0.04914,
+ "mu": 3.349525,
+ "cap_lo": -0.063628,
+ "cap_hi": 0.128595,
+ "sqrt_1_rho": 0.98326
+}

@@ -1,0 +1,30 @@
+{
+ "lam_mle_fit": 2.179,
+ "lam_panel_consistente": 1.329,
+ "lam_desplegado": 2.0,
+ "rango_defendible": [
+  1.33,
+  2.18
+ ],
+ "detrend_por_regimen": {
+  "fit": {
+   "n": 21,
+   "r2_ft": 0.697,
+   "r2_tend": 0.778,
+   "ft_aporta_sobre_tend": 0.006
+  },
+  "inflacion_2021_2023": {
+   "n": 36,
+   "r2_ft": 0.395,
+   "r2_tend": 0.0,
+   "ft_aporta_sobre_tend": 0.563
+  },
+  "full": {
+   "n": 78,
+   "r2_ft": 0.341,
+   "r2_tend": 0.157,
+   "ft_aporta_sobre_tend": 0.444
+  }
+ },
+ "conclusion": "Macro GENUINA sobre el historico (ft aporta 0.44 sobre la tendencia en full, 0.56 en 2021-2023). En la ventana fit corta la ft es co-lineal con la tendencia (aporta 0.01) -> lambda no finamente identificado ahi. Rango defendible [1.33, 2.18]; lambda=2.0 es el extremo optimo de calibracion (EC in-sample minimo)."
+}

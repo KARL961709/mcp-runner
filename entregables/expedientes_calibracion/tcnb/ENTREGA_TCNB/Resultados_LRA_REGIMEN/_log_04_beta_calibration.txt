@@ -1,0 +1,5 @@
+04 Beta Calibration TC No Bancarizado | Z1=103,656 | LRA global=5.6370%
+  N1      n=18,802  a=1.8257 b=0.0795 m=1.4695  pd_cal=5.3133%  LRA=2.4084%  gap=+290.5bps  delta=-0.4387  mono=si
+  N2      n=30,014  a=1.4644 b=0.0000 m=0.9026  pd_cal=8.3861%  LRA=4.7826%  gap=+360.4bps  delta=-0.3242  mono=si
+  N3      n=54,840  a=1.3277 b=0.0000 m=0.9492  pd_cal=13.9606%  LRA=7.1443%  gap=+681.6bps  delta=-0.4242  mono=si
+  export: calibracion_beta.json, z1_calibrated.parquet

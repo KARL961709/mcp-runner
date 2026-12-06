@@ -1,0 +1,63 @@
+{
+ "globales": {
+  "rho": 0.0332,
+  "rho_raw": 0.009495,
+  "rho_ex_covid": 0.0517,
+  "rho_ex_both": 0.034622,
+  "rho_detrend": 0.009495,
+  "lambda_desplegado": 2.75,
+  "beta_panel": 0.036977,
+  "mu": 3.349525,
+  "cap_lo": -0.063628,
+  "cap_hi": 0.128595,
+  "sqrt_1_rho": 0.98326,
+  "macro_reusada_de": "TC",
+  "lambda_criterio": "OOS rolling one-step (min forward|EC|); MLE=1.86"
+ },
+ "calibrador": {
+  "tipo": "platt",
+  "A": 0.835676881955431,
+  "B": -0.8322161782148192
+ },
+ "deltas": [
+  {
+   "tipo_ingreso": "DEP",
+   "nodo": "NODO 1",
+   "delta": -0.03331326
+  },
+  {
+   "tipo_ingreso": "DEP",
+   "nodo": "NODO 2",
+   "delta": 0.05870032
+  },
+  {
+   "tipo_ingreso": "DEP",
+   "nodo": "NODO 3",
+   "delta": 0.16075688
+  },
+  {
+   "tipo_ingreso": "NO_DEP",
+   "nodo": "NODO 1",
+   "delta": 0.07185376
+  },
+  {
+   "tipo_ingreso": "NO_DEP",
+   "nodo": "NODO 2",
+   "delta": 0.16867295
+  },
+  {
+   "tipo_ingreso": "NO_DEP",
+   "nodo": "NODO 3",
+   "delta": 0.16630845
+  }
+ ],
+ "delta_global": 0.12306704,
+ "lra": {
+  "DEP|NODO 1": 0.0475,
+  "DEP|NODO 2": 0.07762,
+  "DEP|NODO 3": 0.09911,
+  "NO_DEP|NODO 1": 0.05785,
+  "NO_DEP|NODO 2": 0.08972,
+  "NO_DEP|NODO 3": 0.09338
+ }
+}

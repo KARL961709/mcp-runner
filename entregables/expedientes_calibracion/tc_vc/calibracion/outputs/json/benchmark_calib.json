@@ -1,0 +1,62 @@
+{
+ "chosen": "beta",
+ "gini_pd_raw_oot": 0.4002,
+ "ranking": [
+  {
+   "calib": "beta",
+   "ece": 0.01123,
+   "calce": 0.1318,
+   "q_maxEC": 0.499,
+   "mono_viol": 0.0,
+   "gini": 0.4002
+  },
+  {
+   "calib": "platt",
+   "ece": 0.01165,
+   "calce": 0.1282,
+   "q_maxEC": 0.782,
+   "mono_viol": 0.0,
+   "gini": 0.4002
+  },
+  {
+   "calib": "temperature",
+   "ece": 0.01662,
+   "calce": 0.19,
+   "q_maxEC": 0.62,
+   "mono_viol": 0.0,
+   "gini": 0.4002
+  },
+  {
+   "calib": "isotonica",
+   "ece": 0.01129,
+   "calce": 0.1352,
+   "q_maxEC": 0.594,
+   "mono_viol": 0.0,
+   "gini": 0.3998
+  },
+  {
+   "calib": "isotonica_suave",
+   "ece": 0.01147,
+   "calce": 0.1445,
+   "q_maxEC": 0.778,
+   "mono_viol": 0.0,
+   "gini": 0.4002
+  },
+  {
+   "calib": "bbq",
+   "ece": 0.01186,
+   "calce": 0.1368,
+   "q_maxEC": 0.431,
+   "mono_viol": 0.005,
+   "gini": 0.3998
+  },
+  {
+   "calib": "binning",
+   "ece": 0.01143,
+   "calce": 0.1364,
+   "q_maxEC": 0.571,
+   "mono_viol": 0.0,
+   "gini": 0.3963
+  }
+ ]
+}

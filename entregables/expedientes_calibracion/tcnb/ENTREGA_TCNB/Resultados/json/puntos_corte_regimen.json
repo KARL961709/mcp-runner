@@ -1,0 +1,21 @@
+{
+  "ventana_ajuste": "REGIMEN 202411-202506",
+  "umbrales": [
+    969,
+    933,
+    909,
+    897,
+    873
+  ],
+  "apetitos": [
+    0.019,
+    0.046,
+    0.076,
+    0.094,
+    0.118
+  ],
+  "costo": 0.9521359249944463,
+  "n_combinaciones_validas": 121604,
+  "cruces_rd_mensuales": 20,
+  "meses": 28
+}

@@ -1,0 +1,132 @@
+================================================================================================
+ TCNOBANK - CLASIFICACION DE FILTROS
+ Caso de cada filtro y destino del registro cuando dispara
+================================================================================================
+ PO      : e_perm_aws.ds_flg_admtcnobk1_rsk   columna dsc_flg_malo_12m
+ Fecha   : 2026-08-12
+ Entradas: 21   (los 20 filtros, con EDAD partido en dos ramas)
+
+ LOS TRES CASOS
+   CASO 1   usa informacion posterior a T0            -> el filtro SE LIBERA
+   CASO 2   filtro honesto, fuente con o sin rezago   -> el registro va a DIRTY
+   CASO 3   no es timing, es scope                    -> el registro va a FUERA DE ALCANCE
+
+ LOS DESTINOS
+   FUERA DE ALCANCE   flg_clean = 99   otra poblacion. NUNCA vuelve, ni calibrando dirty
+   DIRTY              flg_clean = 0    excluido del clean, RECUPERABLE calibrando dirty
+   CLEAN              flg_clean = 1    no lo produce ningun filtro: es el residual,
+                                       el registro que pasa los 13 CASO2 y no activa ningun CASO3
+   LIBERADO           el filtro no se aplica. El registro sigue en la poblacion
+   DISPONIBILIDAD     no toca flg_clean. Va a flg_calib
+
+ ESTADO
+   [F] firme     [P] pendiente de medicion o decision
+
+
+================================================================================================
+ TABLA
+================================================================================================
+
+  #   FILTRO                          CASO   DESTINO             ANCLA / NOTA                  EST
+ ---  ------------------------------  ----   -----------------   ----------------------------  ---
+ 01a  f_edad_rango                      2    DIRTY               k=0, RENIEC sin rezago        [P]
+ 01b  f_edad_nomatch                    -    DISPONIBILIDAD      falla_reniec -> flg_calib     [P]
+ 02   BANCARIZADOS U12M                 3    FUERA DE ALCANCE    define el producto            [F]
+ 03   CASTIGADOS EN EL ORIGEN           2    DIRTY               reanclar  T0 -> m-2           [F]
+ 04   JUDICIAL EN EL ORIGEN             2    DIRTY               reanclar  T0 -> m-2           [F]
+ 05   REFINANCIADOS EN EL ORIGEN        2    DIRTY               reanclar  T0 -> m-2           [F]
+ 06   RESTRUCTURADOS EN EL ORIGEN       2    DIRTY               reanclar  T0 -> m-2           [F]
+ 07   MALOS EN EL ORIGEN                2    DIRTY               reanclar  T0 -> m-2           [F]
+ 08   CASTIGADOS U24M                   2    DIRTY               m-2 ya correcto               [F]
+ 09   JUDICIAL U24M                     2    DIRTY               m-2 ya correcto               [F]
+ 10   REFINANCIADOS U6M                 2    DIRTY               m-2 ya correcto               [F]
+ 11   MAYOR CPP PREVIO AL ALTA          2    DIRTY               m-2 ya correcto               [F]
+ 12   GARANTIA HIPOTECARIA Y CONVENIO   2    DIRTY               reanclar  T0 -> m-2           [F]
+ 13   FRAUDE                            2    DIRTY               reanclar  p_codmes <= T0-2    [P]
+ 14   ENTIDADES                         3    FUERA DE ALCANCE    scope: 5 emisores             [P]
+ 15   SWAPS U12M                        2    DIRTY               mira M-12..M-1, mide 0        [F]
+ 16   UNCASHED                          1    LIBERADO            -> target_12m = NULL          [F]
+ 17   INSUFICIENTE                      1    LIBERADO            -> target_12m = NULL          [F]
+ 18   INDETERMINADO                     1    LIBERADO            -> target_12m = NULL          [F]
+ 19   SWAPS P12M                        1    LIBERADO            mira M+1..M+12                [F]
+ 20   REPRO P12M                        1    LIBERADO            mira M+1..M+12                [F]
+
+
+================================================================================================
+ REPARTO
+================================================================================================
+
+   CASO 2   ->  DIRTY               13 filtros
+   CASO 1   ->  LIBERADO             5 filtros
+   CASO 3   ->  FUERA DE ALCANCE     2 filtros
+   sin caso ->  DISPONIBILIDAD       1 rama
+                                    ---
+                                     21
+
+ CLEAN no aparece en la tabla porque ningun filtro lo produce. Es lo que queda:
+ el registro que pasa los 13 CASO2 y no activa ninguno de los 2 CASO3.
+
+
+================================================================================================
+ ESQUEMA RESULTANTE
+================================================================================================
+
+   flg_clean  99   BANCARIZADOS U12M = 1   OR   ENTIDADES = 1
+              1    pasa los 13 CASO2
+              0    resto
+
+   flg_calib  1    flg_clean <> 99
+                   AND pd_raw IS NOT NULL
+                   AND falla_reniec = 0
+                   AND falla_madurez = 0
+
+   Reconciliacion:  #99 + #1 + #0 = universo(codmes),  sin solape.
+
+   WHERE canonico de Fase 2:   flg_calib = 1 AND flg_clean = 1
+   Para calibrar dirty:        flg_calib = 1
+
+
+================================================================================================
+ LOS CUATRO PENDIENTES
+================================================================================================
+
+ 01a  f_edad_rango       El rango cambia entre POs (21-75 en produccion, 21-50 en el KAT) y el
+                         score cubre a los 26.5M sin mirar edad. Si el banco origina fuera de
+                         21-75, no es scope sino hueco de calibracion.
+                         Mide: distribucion de edad en t_rsk_fct_altas_tc.
+
+ 01b  f_edad_nomatch     El bucket EDAD mezcla "fuera de rango" con "sin match en RENIEC",
+                         porque NULL BETWEEN 21 AND 75 cae al ELSE 0. En juego entre 3.9 % y
+                         21.6 % de la base de calibracion segun cual rama domine.
+                         Mide: corte A/B contra el score NUEVO.
+
+ 13   FRAUDE             El CASO es firme: la tabla es periodica (38 particiones, 202106-202606),
+                         el snapshot lo produce el USO. Falta saber si cada particion es foto
+                         completa o altas del mes, porque decide si el reanclaje va con
+                         p_codmes = T0-2 o con p_codmes <= T0-2.
+                         Mide: query 93.
+
+ 14   ENTIDADES          Queda en 99 sin haber pasado el mismo escrutinio que tumbo el 99 de
+                         edad. El argumento de scope es mas fuerte (una tarjeta retail es otro
+                         producto), pero no esta firmado.
+
+
+================================================================================================
+ ADVERTENCIA SOBRE LA MATERIALIDAD
+================================================================================================
+
+ Los n publicados en el resumen anterior salen de dsc_flg_malo_12m, que es la CASCADA.
+ Solo EDAD, que es la posicion 1, mide su propio filtro. Los otros 19 miden el residual
+ despues de que los anteriores no dispararon.
+
+ Ningun CASO se firma sin el bad-rate del grupo excluido: un filtro que saca poblacion con
+ bad-rate menor al promedio esta sacando buenos y SUBE la LRA.
+
+ De los 21, solo 11 se pueden medir aislados desde la tabla derivada. Los 10 restantes
+ exigen reconstruir desde el RCC, porque la derivada no persiste flg_edad, flg_banc_u12m,
+ flg_cast_u24m, flg_sld_jud_u24m, flg_sld_ref_u6m, flg_mayor_cpp_u1m, flg_fraude,
+ flg_swap_u12m ni flg_swap_12m.
+
+================================================================================================
+ FIN
+================================================================================================

@@ -1,0 +1,1467 @@
+INSERT INTO e_perm_aws.ds_flg_admtcnobk1_rsk (
+	codmes
+	,codmes_scr
+	,codmes_mrm
+	,tip_doc
+	,id_value
+	,score
+	,segmento
+	,nro_dm_m00
+	,nro_dm_m01
+	,nro_dm_m02
+	,nro_dm_m03
+	,nro_dm_m04
+	,nro_dm_m05
+	,nro_dm_m06
+	,nro_dm_m07
+	,nro_dm_m08
+	,nro_dm_m09
+	,nro_dm_m10
+	,nro_dm_m11
+	,nro_dm_m12
+	,max_dm_00m
+	,max_dm_03m
+	,max_dm_06m
+	,max_dm_09m
+	,max_dm_12m
+	,flg_malo_orig
+	,flg_rfnc_00m
+	,flg_rfnc_03m
+	,flg_rfnc_06m
+	,flg_rfnc_09m
+	,flg_rfnc_12m
+	,flg_rstr_00m
+	,flg_rstr_03m
+	,flg_rstr_06m
+	,flg_rstr_09m
+	,flg_rstr_12m
+	,flg_cstg_00m
+	,flg_cstg_03m
+	,flg_cstg_06m
+	,flg_cstg_09m
+	,flg_cstg_12m
+	,flg_jdcl_00m
+	,flg_jdcl_03m
+	,flg_jdcl_06m
+	,flg_jdcl_09m
+	,flg_jdcl_12m
+	,dsc_flg_malo_03m
+	,dsc_flg_malo_06m
+	,dsc_flg_malo_09m
+	,dsc_flg_malo_12m
+	,nombre_instit_financiera
+	,prelacion_00m
+	,prelacion_06m
+	,prelacion_09m
+	,prelacion_12m
+	,woe_prm_ddatelc12m
+	,woe_lvl_edu_poten
+	,woe_nro_tit_dist_ant_fec_ref
+	,woe_prm_sldtippas_12m
+	,woe_nro_otremprep_12m
+	,woe_prm_dif_in_out_total_sol_6m
+	,woe_ubigeo_cat
+	,woe_flg_pasibk
+	,woe_prm_trxrestaurant_12m
+	,woe_flg_dependiente
+	,woe_flg_conyuge
+	,woe_prm_sld_tot_txs
+	,woe_edad_reniec
+	,woe_prm_sld_tot_alcancia_3m
+	,woe_nro_incsldtippas_12m
+	,woe_flg_informal_new
+	,woe_cat_tipo_contribuyente
+	,woe_min_pasctasld_12m
+	,woe_beta_sldpc_u1a
+	,woe_flg_replegal
+	,woe_flg_veh
+	,woe_sum_cash_in_total_solarizado
+	,woe_prm_trxgasol12m
+	,woe_nro_hijoshog
+	,flg_per
+	,flg_est
+	,fech_creacion
+	,p_codmes
+    )
+with tmp_dim_meses as (
+  select codmes, calendar_date,
+    rnk, Row_Number() Over(ORDER BY codmes) as num_mes
+  from (
+    select date_format(date_parse(calendar_date,'%Y-%m-%d'),'%Y%m') codmes,
+      date_parse(calendar_date,'%Y-%m-%d') calendar_date,
+      Row_Number() Over(ORDER BY calendar_date DESC) rnk
+    from e_perm_aws.t_calendar_summary
+    where calendar_date <=  date_format(date_parse('{{{INPUT_DATE_PROCESS}}}','%Y%m'),'%Y-%m-%d')
+    and substr(calendar_date,9,2) = '01'
+  ) Y
+  where rnk <= 13
+)
+,tmp_dim_tiempo as (
+  select codmes,
+    year(calendar_date) anioactual,
+    date_format(date_add('month', 0, calendar_date),'%Y%m') as lcodmesm00,
+    date_format(date_add('month', -1, calendar_date),'%Y%m') as lcodmesm01,
+    date_format(date_add('month', -2, calendar_date),'%Y%m') as lcodmesm02,
+    date_format(date_add('month', -3, calendar_date),'%Y%m') as lcodmesm03,
+    date_format(date_add('month', -6, calendar_date),'%Y%m') as lcodmesm06,
+    date_format(date_add('month', -7, calendar_date),'%Y%m') as lcodmesm07,
+    date_format(date_add('month', -13, calendar_date),'%Y%m') as lcodmesm13,
+    date_format(date_add('month', -27, calendar_date),'%Y%m') as lcodmesm27,
+    date_format(date_add('month', 1, calendar_date),'%Y%m') as ncodmes01,
+    date_format(date_add('month', 2, calendar_date),'%Y%m') as ncodmes02,
+    date_format(date_add('month', 3, calendar_date),'%Y%m') as ncodmes03,
+    date_format(date_add('month', 4, calendar_date),'%Y%m') as ncodmes04,
+    date_format(date_add('month', 5, calendar_date),'%Y%m') as ncodmes05,
+    date_format(date_add('month', 6, calendar_date),'%Y%m') as ncodmes06,
+    date_format(date_add('month', 7, calendar_date),'%Y%m') as ncodmes07,
+    date_format(date_add('month', 8, calendar_date),'%Y%m') as ncodmes08,
+    date_format(date_add('month', 9, calendar_date),'%Y%m') as ncodmes09,
+    date_format(date_add('month', 10, calendar_date),'%Y%m') as ncodmes10,
+    date_format(date_add('month', 11, calendar_date),'%Y%m') as ncodmes11,
+    date_format(date_add('month', 12, calendar_date),'%Y%m') as ncodmes12
+  from tmp_dim_meses Y
+  where rnk = 1
+)
+, tmp_altastc_ssff as (
+select a.codmes ,tipdoc as tip_doc , key_value,'0000000000' AS codunicocli ,codsbs ,ltrim(rtrim(a.codempresa)) as codempresa ,linea_alta
+from e_perm_aws.tng_altas_ssff_rsk a
+inner join tmp_dim_tiempo b on 1=1
+where a.p_codmes = b.lcodmesm02 and ltrim(rtrim(a.codempresa)) <> '00002'
+)
+, tmp_altastc_ibk as (
+select
+a.codmes
+, ca_tip_doc as tip_doc, codunicocli, key_value, codsbs, '00002' AS codempresa, cast(nullif(desembolso,'') as double) as linea_alta
+from e_perm_aws.tng_altas_ibk_rsk a
+inner join tmp_dim_tiempo b on 1=1
+where a.p_codmes = b.lcodmesm02
+)
+, tmp_altastc as (
+select distinct a.codmes, a.tip_doc, a.key_value, a.codsbs, a.codempresa, a.linea_alta
+from  tmp_altastc_ssff a
+union 
+select distinct b.codmes, b.tip_doc, b.key_value, b.codsbs, b.codempresa, b.linea_alta
+from  tmp_altastc_ibk b
+)
+, tmp_max_mst_ctarcc_rsk as (
+select key_value,tip_doc, max(fch_creacion) as max_fch_creacion
+from e_perm_aws.t_mst_ctarcc_rsk
+group by key_value,tip_doc
+)
+, tmp_t_mst_ctarcc_rsk as (
+select a.tip_doc, a.key_value, a.sbs_value
+from e_perm_aws.t_mst_ctarcc_rsk a
+inner join tmp_max_mst_ctarcc_rsk b on a.tip_doc=b.tip_doc and a.key_value=b.key_value and a.fch_creacion=b.max_fch_creacion
+)
+, tmp_altastc_rcc as (
+select distinct a.codmes ,a.tip_doc ,a.key_value ,a.codempresa as cod_instit_financiera ,b.sbs_value , sum(a.linea_alta) as linea_alta
+from tmp_altastc a
+left join tmp_t_mst_ctarcc_rsk b on a.tip_doc=b.tip_doc and a.key_value=b.key_value
+group by a.codmes ,a.tip_doc ,a.key_value ,a.codempresa,b.sbs_value 
+)
+, tmp_altastc_rcc_distinct as (
+select distinct a.codmes ,a.tip_doc ,a.key_value ,a.codempresa as cod_instit_financiera , sum(a.linea_alta) as linea_alta
+from tmp_altastc a
+left join tmp_t_mst_ctarcc_rsk b on a.tip_doc=b.tip_doc and a.key_value=b.key_value
+group by a.codmes ,a.tip_doc ,a.key_value ,a.codempresa
+)
+, tmp_rcc_dm as (
+select a.codmes ,a.key_value ,a.tip_doc ,a.cod_instit_financiera
+,max(case when ( ( substr(cod_cuenta_rcc,4,7) = '1030201' or substr(cod_cuenta_rcc,4,7) = '5030201' or substr(cod_cuenta_rcc,4,7) = '6030201' or
+    substr(cod_cuenta_rcc,4,7) = '1030202' or substr(cod_cuenta_rcc,4,7) = '5030202' or substr(cod_cuenta_rcc,4,7) = '6030202' or substr(cod_cuenta_rcc,4,7) = '1030209' or
+    substr(cod_cuenta_rcc,4,7) = '5030209' or substr(cod_cuenta_rcc,4,7) = '6030209' or substr(cod_cuenta_rcc,4,5) = '10304' or substr(cod_cuenta_rcc,4,5) = '40304' or
+    substr(cod_cuenta_rcc,4,5) = '50304' or substr(cod_cuenta_rcc,4,5) = '60304' or substr(cod_cuenta_rcc,4,5) = '40302' or substr(cod_cuenta_rcc,4,7) = '5031902' or
+    substr(cod_cuenta_rcc,4,7) = '6030209' or substr(cod_cuenta_rcc,4,7) = '1030203' or substr(cod_cuenta_rcc,4,7) = '5030203' or substr(cod_cuenta_rcc,4,7) = '6030203' or
+    substr(cod_cuenta_rcc,4,7) = '1030613' or substr(cod_cuenta_rcc,4,7) = '4030613' or substr(cod_cuenta_rcc,4,7) = '5030613' or substr(cod_cuenta_rcc,4,7) = '6030613' or
+    substr(cod_cuenta_rcc,4,5) = '10308' or substr(cod_cuenta_rcc,4,5) = '40308' or substr(cod_cuenta_rcc,4,5) = '50308' or substr(cod_cuenta_rcc,4,5) = '60308' or
+    substr(cod_cuenta_rcc,4,7) = '5031908' or substr(cod_cuenta_rcc,4,7) = '6031908' or substr(cod_cuenta_rcc,4,7) = '5031998' or substr(cod_cuenta_rcc,4,7) = '6031998' )
+    and a.tipo_credito in ('11','12')
+    and substr(cod_cuenta_rcc,1,2) = '14'
+    )
+    or ( substr(cod_cuenta_rcc,1,2) = '81' and substr(cod_cuenta_rcc,4,3)='923') then a.condicion 
+    else null end) as dm_tc
+, sum(case when ( ( substr(cod_cuenta_rcc,4,7) = '1030201' or substr(cod_cuenta_rcc,4,7) = '5030201' or substr(cod_cuenta_rcc,4,7) = '6030201' or
+    substr(cod_cuenta_rcc,4,7) = '1030202' or substr(cod_cuenta_rcc,4,7) = '5030202' or substr(cod_cuenta_rcc,4,7) = '6030202' or substr(cod_cuenta_rcc,4,7) = '1030209' or
+    substr(cod_cuenta_rcc,4,7) = '5030209' or substr(cod_cuenta_rcc,4,7) = '6030209' or substr(cod_cuenta_rcc,4,5) = '10304' or substr(cod_cuenta_rcc,4,5) = '40304' or
+    substr(cod_cuenta_rcc,4,5) = '50304' or substr(cod_cuenta_rcc,4,5) = '60304' or substr(cod_cuenta_rcc,4,5) = '40302' or substr(cod_cuenta_rcc,4,7) = '5031902' or
+    substr(cod_cuenta_rcc,4,7) = '6030209' or substr(cod_cuenta_rcc,4,7) = '1030203' or substr(cod_cuenta_rcc,4,7) = '5030203' or substr(cod_cuenta_rcc,4,7) = '6030203' or
+    substr(cod_cuenta_rcc,4,7) = '1030613' or substr(cod_cuenta_rcc,4,7) = '4030613' or substr(cod_cuenta_rcc,4,7) = '5030613' or substr(cod_cuenta_rcc,4,7) = '6030613' or
+    substr(cod_cuenta_rcc,4,5) = '10308' or substr(cod_cuenta_rcc,4,5) = '40308' or substr(cod_cuenta_rcc,4,5) = '50308' or substr(cod_cuenta_rcc,4,5) = '60308' or
+    substr(cod_cuenta_rcc,4,7) = '5031908' or substr(cod_cuenta_rcc,4,7) = '6031908' or substr(cod_cuenta_rcc,4,7) = '5031998' or substr(cod_cuenta_rcc,4,7) = '6031998' )
+    and a.tipo_credito in ('11','12')
+    and substr(cod_cuenta_rcc,1,2) = '14'
+    )
+    or ( substr(cod_cuenta_rcc,1,2) = '81' and substr(cod_cuenta_rcc,4,3)='923') then a.saldo 
+    else null 
+    end) as saldo_tc, 
+    a.codmes as p_codmes
+from e_perm_aws.t_fact_report_rcc_rsk a
+inner join tmp_dim_tiempo b on 1= 1
+inner join tmp_altastc_rcc_distinct c on a.tip_doc=c.tip_doc and a.key_value=c.key_value 
+where a.p_codmes between lcodmesm03 and ncodmes10
+group by a.codmes, a.key_value, a.tip_doc, a.cod_instit_financiera
+)
+, tmp_rcc_dm_hist as (
+select  a.codmes ,a.key_value ,a.tip_doc ,a.cod_instit_financiera,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_0m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_1m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+2' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_2m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+3' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_3m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+4' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_4m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+5' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_5m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+6' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_6m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+7' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_7m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+8' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_8m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+9' month,'%Y%m')) =  b.codmes then dm_tc else null end) as dm_tc_9m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+10' month,'%Y%m')) = b.codmes then dm_tc else null end) as dm_tc_10m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+11' month,'%Y%m')) = b.codmes then dm_tc else null end) as dm_tc_11m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+12' month,'%Y%m')) = b.codmes then dm_tc else null end) as dm_tc_12m,
+max(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+3' month,'%Y%m'))
+    then dm_tc else null end)as max_dm_tc_3m,
+max(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+6' month,'%Y%m'))
+    then dm_tc else null end) as max_dm_tc_6m,
+max(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+9' month,'%Y%m'))
+    then dm_tc else null end) as max_dm_tc_9m,
+max(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+12' month,'%Y%m'))
+    then dm_tc else null end) as max_dm_tc_12m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_0m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_1m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+2' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_2m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+3' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_3m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+4' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_4m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+5' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_5m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+6' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_6m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+7' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_7m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+8' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_8m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+9' month,'%Y%m')) = b.codmes  then saldo_tc else null end) as saldo_tc_9m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+10' month,'%Y%m')) = b.codmes then saldo_tc else null end) as saldo_tc_10m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+11' month,'%Y%m')) = b.codmes then saldo_tc else null end) as saldo_tc_11m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+12' month,'%Y%m')) = b.codmes then saldo_tc else null end) as saldo_tc_12m
+
+from tmp_altastc_rcc_distinct a
+left join tmp_rcc_dm b on a.key_value=b.key_value and a.tip_doc=b.tip_doc and cast(rtrim(ltrim(a.cod_instit_financiera)) as int) = cast(rtrim(ltrim(b.cod_instit_financiera)) as int)
+group by a.codmes, a.key_value, a.tip_doc, a.cod_instit_financiera
+)
+, tmp_pretarget_entidad as (
+select
+a.codmes ,a.key_value ,a.tip_doc ,a.cod_instit_financiera,a.dm_tc_0m,a.dm_tc_1m,a.dm_tc_2m,a.dm_tc_3m,a.dm_tc_4m,a.dm_tc_5m,a.dm_tc_6m,a.dm_tc_7m,a.dm_tc_8m,a.dm_tc_9m,a.dm_tc_10m,a.dm_tc_11m,a.dm_tc_12m,
+a.max_dm_tc_3m, a.max_dm_tc_6m, a.max_dm_tc_9m, a.max_dm_tc_12m,a.saldo_tc_0m,a.saldo_tc_1m,a.saldo_tc_2m,a.saldo_tc_3m,a.saldo_tc_4m,a.saldo_tc_5m,a.saldo_tc_6m,a.saldo_tc_7m,a.saldo_tc_8m,a.saldo_tc_9m,a.saldo_tc_10m,a.saldo_tc_11m,a.saldo_tc_12m
+,coalesce(((case when saldo_tc_1m is null then 1 else 0 end) +
+            (case when saldo_tc_2m is null then 1 else 0 end) +
+            (case when saldo_tc_3m is null then 1 else 0 end) +
+            (case when saldo_tc_4m is null then 1 else 0 end) +
+            (case when saldo_tc_5m is null then 1 else 0 end) +
+            (case when saldo_tc_6m is null then 1 else 0 end) +
+            (case when saldo_tc_7m is null then 1 else 0 end) +
+            (case when saldo_tc_8m is null then 1 else 0 end) +
+            (case when saldo_tc_9m is null then 1 else 0 end) +
+            (case when saldo_tc_10m is null then 1 else 0 end) +
+            (case when saldo_tc_11m is null then 1 else 0 end) +
+            (case when saldo_tc_12m is null then 1 else 0 end)),0) as missing_12
+,coalesce(((case when saldo_tc_1m is null then 1 else 0 end) +
+            (case when saldo_tc_2m is null then 1 else 0 end) +
+            (case when saldo_tc_3m is null then 1 else 0 end) +
+            (case when saldo_tc_4m is null then 1 else 0 end) +
+            (case when saldo_tc_5m is null then 1 else 0 end) +
+            (case when saldo_tc_6m is null then 1 else 0 end) +
+            (case when saldo_tc_7m is null then 1 else 0 end) +
+            (case when saldo_tc_8m is null then 1 else 0 end) +
+            (case when saldo_tc_9m is null then 1 else 0 end)),0) as missing_9
+, coalesce(((case when saldo_tc_1m is null then 1 else 0 end) +
+            (case when saldo_tc_2m is null then 1 else 0 end) +
+            (case when saldo_tc_3m is null then 1 else 0 end) +
+            (case when saldo_tc_4m is null then 1 else 0 end) +
+            (case when saldo_tc_5m is null then 1 else 0 end) +
+            (case when saldo_tc_6m is null then 1 else 0 end)),0) as missing_6
+,case when max_dm_tc_12m > 60 then 1 else 0 end as tm60_12
+,case when max_dm_tc_12m between 9 and 60 then 1 else 0 end as cc_indeterminado_60_12
+,case when max_dm_tc_9m > 60 then 1 else 0 end as tm60_9
+,case when max_dm_tc_9m between 9 and 60 then 1 else 0 end as cc_indeterminado_60_9
+,case when max_dm_tc_6m > 60 then 1 else 0 end as tm60_6
+,case when max_dm_tc_6m between 9 and 60 then 1 else 0 end as cc_indeterminado_60_6
+
+from tmp_rcc_dm_hist a
+)
+, tmp_target_entidad as (
+select
+a.codmes ,a.key_value ,a.tip_doc ,a.cod_instit_financiera,a.dm_tc_0m,a.dm_tc_1m,a.dm_tc_2m,a.dm_tc_3m,a.dm_tc_4m,a.dm_tc_5m,a.dm_tc_6m,a.dm_tc_7m,a.dm_tc_8m,a.dm_tc_9m,a.dm_tc_10m,a.dm_tc_11m,a.dm_tc_12m,
+a.max_dm_tc_3m, a.max_dm_tc_6m, a.max_dm_tc_9m, a.max_dm_tc_12m,a.saldo_tc_0m,a.saldo_tc_1m,a.saldo_tc_2m,a.saldo_tc_3m,a.saldo_tc_4m,a.saldo_tc_5m,a.saldo_tc_6m,a.saldo_tc_7m,a.saldo_tc_8m,a.saldo_tc_9m,a.saldo_tc_10m,a.saldo_tc_11m,a.saldo_tc_12m,
+a.missing_12, a.missing_9, a.missing_6, a.tm60_12, a.cc_indeterminado_60_12, a.tm60_9, a.cc_indeterminado_60_9, a.tm60_6, a.cc_indeterminado_60_6,
+case when missing_12 = 12 then '1.UNCASHED'
+     when tm60_12 = 1 then '2.MALO'
+     when missing_12 > 6 then '3.INSUFICIENTE' 
+     when cc_indeterminado_60_12 = 1 then '4.INDETERMINADO' 
+     else '5.BUENO' 
+     end as cc_default_desc_60_12
+,case when missing_12 = 12 then -1
+      when tm60_12 = 1 then 1
+      when missing_12 > 6 then -1 
+      when cc_indeterminado_60_12 = 1 then -1
+      else 0 
+     end as flg_cc_default_desc_60_12
+,case when missing_9 = 9 then '1.UNCASHED'
+      when tm60_9 = 1 then '2.MALO'
+      when missing_9 > 6 then '3.INSUFICIENTE' 
+      when cc_indeterminado_60_9 = 1 then '4.INDETERMINADO' 
+      else '5.BUENO' 
+      end as cc_default_desc_60_9
+,case when missing_9 = 9 then -1
+      when tm60_9 = 1 then 1
+      when missing_9 > 5 then -1 
+      when cc_indeterminado_60_9 = 1 then -1
+      else 0 
+     end as flg_cc_default_desc_60_9
+,case when missing_6 = 6 then '1.UNCASHED'
+    when tm60_6 = 1 then '2.MALO'
+    when missing_6 > 3 then '3.INSUFICIENTE' 
+    when cc_indeterminado_60_6 = 1 then '4.INDETERMINADO' 
+    else '5.BUENO' 
+    end as cc_default_desc_60_6
+,case when missing_6 = 6 then -1
+      when tm60_6 = 1 then 1
+      when missing_6 > 3 then -1 
+      when cc_indeterminado_60_6 = 1 then -1
+      else 0 
+     end as flg_cc_default_desc_60_6          
+from tmp_pretarget_entidad a
+)
+, tmp_rcc_flg as (
+select a.codmes, a.tip_doc, a.key_value,
+max(case when a.cod_clasificacion_deudor in ('2','3','4') then 1 else 0 end) as flg_mayor_cpp,
+sum(case when substr(a.cod_cuenta_rcc, 1, 2) = '81' and substr(a.cod_cuenta_rcc, 4, 3) in ('302', '925') then  a.saldo else null end) as monto_cast,
+sum(case when ((substr(a.cod_cuenta_rcc,1,2) in ('14') and substr(a.cod_cuenta_rcc,4,1) in ('4')) or 
+            (substr(a.cod_cuenta_rcc, 1, 2) || '0' || substr(a.cod_cuenta_rcc, 4, 1) in ('1405', '1406') and substr(a.cod_cuenta_rcc, 7, 2) in ('19')) 
+            )
+        and a.cod_clasificacion_deudor <> '8'
+        then  a.saldo else null end ) as sld_ref,
+sum(case when ( (substr(a.cod_cuenta_rcc,1,2) in ('14') and substr(a.cod_cuenta_rcc,4,1) in ('3')) 
+                or (substr(a.cod_cuenta_rcc, 1, 2) || '0' || substr(a.cod_cuenta_rcc, 4, 1) in ('1405', '1406') 
+                and substr(a.cod_cuenta_rcc, 7, 2) in ('22'))
+            )
+            and a.cod_clasificacion_deudor <> '8'
+        then  a.saldo else null end) as sld_ree,
+sum(case when substr(a.cod_cuenta_rcc,1,2) in ('14') and substr(a.cod_cuenta_rcc,4,1) in ('6')
+            and a.cod_clasificacion_deudor <> '8'
+        then  a.saldo else null end) as sld_jud,
+sum(case when ( (   (substr(a.cod_cuenta_rcc, 1, 2) = '81' and substr(a.cod_cuenta_rcc, 4, 3) in ('923')) or 
+                    (substr(a.cod_cuenta_rcc, 1, 2) || '0' || substr(a.cod_cuenta_rcc, 4, 3) like ('720506')) or
+                    (substr(a.cod_cuenta_rcc, 1, 2) = '14' and substr(a.cod_cuenta_rcc, 4, 1) in ('1', '3', '4', '5', '6')) or 
+                    (substr(a.cod_cuenta_rcc, 1, 2) = '81' and substr(a.cod_cuenta_rcc, 4, 3) in ('302', '925'))
+                ) 
+                and a.tipo_credito in ('11','12','13')
+            ) 
+            or
+            ( (     (substr(a.cod_cuenta_rcc, 1, 2) = '81' and substr(a.cod_cuenta_rcc, 4, 3) in ('302', '925'))
+                ) 
+                and a.tipo_credito in ('99')
+            )
+        then a.saldo else null end) as sld_bank,
+max(case when substr(a.cod_cuenta_rcc,1,2) in ('14') 
+            and substr(a.cod_cuenta_rcc,4,1) in ('1','3','4','5','6') 
+            and a.cod_clasificacion_deudor <> '8'
+        then  a.condicion 
+        else null end) as dm_sf,
+max(case when substr(a.cod_cuenta_rcc,1,2) in ('14') 
+            and substr(a.cod_cuenta_rcc,4,1) in ('1','3','4','5','6') 
+            and a.cod_clasificacion_deudor <> '8' and a.cod_instit_financiera='00002'
+        then a.condicion 
+        else null end) as dm_ibk,
+a.codmes as p_codmes
+from e_perm_aws.t_fact_report_rcc_rsk a
+inner join tmp_dim_tiempo b on 1= 1
+inner join tmp_altastc_rcc_distinct c on a.tip_doc=c.tip_doc and a.key_value=c.key_value
+where a.p_codmes between lcodmesm27 and ncodmes10
+group by a.codmes, a.tip_doc, a.key_value
+)
+, tmp_rcc_flg_hist as (
+select a.codmes, a.tip_doc, a.key_value, a.cod_instit_financiera,
+max( case when b.codmes= (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m'))  and b.flg_mayor_cpp = 1
+        then 1 
+        else 0 end) as flg_mayor_cpp_u1m,
+        
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-25' month,'%Y%m'))  and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m'))  
+        then monto_cast 
+        else null end) as cast_u24m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-13' month,'%Y%m'))  and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m')) 
+        then monto_cast 
+        else null end) as cast_u12m,
+
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-7' month,'%Y%m'))  and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m'))
+        then monto_cast 
+        else null end) as cast_u6m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m')) = b.codmes then monto_cast else null end) as cast_0m, 
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+6' month,'%Y%m')) 
+        then monto_cast 
+        else null end) as cast_6m,                      
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+9' month,'%Y%m')) 
+        then monto_cast 
+        else null end) as cast_9m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+12' month,'%Y%m'))
+        then monto_cast 
+        else null end) as cast_12m,
+        
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-7' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m')) then sld_ref else null end) as sld_ref_u6m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m')) = b.codmes then sld_ref else null end) as sld_ref_0m, 
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+6' month,'%Y%m')) 
+        then sld_ref 
+        else null end) as sld_ref_6m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+9' month,'%Y%m')) 
+        then sld_ref 
+        else null end) as sld_ref_9m,                      
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+12' month,'%Y%m'))
+        then sld_ref 
+        else null end) as sld_ref_12m,
+        
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-7' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m')) 
+        then sld_ree 
+        else null end) as sld_ree_u6m,                   
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m'))= b.codmes then sld_ree else null end) as sld_ree_0m, 
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+6' month,'%Y%m')) 
+        then sld_ree 
+        else null end) as sld_ree_6m,                      
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+9' month,'%Y%m')) 
+        then sld_ree 
+        else null end) as sld_ree_9m,                                    
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+12' month,'%Y%m')) 
+        then sld_ree 
+        else null end) as sld_ree_12m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-25' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m')) 
+        then sld_jud 
+        else null end) as sld_jud_u24m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-13' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m')) 
+        then sld_jud 
+        else null end) as sld_jud_u12m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-7' month,'%Y%m'))and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m')) 
+        then sld_jud 
+        else null end) as sld_jud_u6m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m'))= b.codmes then sld_jud else null end) as sld_jud_0m, 
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+6' month,'%Y%m'))
+        then sld_jud 
+        else null end) as sld_jud_6m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+9' month,'%Y%m'))
+        then sld_jud 
+        else null end) as sld_jud_9m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+12' month,'%Y%m')) 
+        then sld_jud 
+        else null end) as sld_jud_12m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-13' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m'))
+        then sld_bank 
+        else null end) as sld_bank_u12m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-10' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m')) 
+        then sld_bank 
+        else null end) as sld_bank_u9m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-7' month,'%Y%m'))  and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m'))
+        then sld_bank 
+        else null end) as sld_bank_u6m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-4' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-2' month,'%Y%m'))
+        then sld_bank 
+        else null end) as sld_bank_u3m,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-13' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-11' month,'%Y%m')) 
+        then 1 
+        else 0 end) as complement_11_13,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-13' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-8' month,'%Y%m'))
+        then 1 
+        else 0 end) as complement_8_13,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-13' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-5' month,'%Y%m'))
+        then 1 
+        else 0 end) as complement_5_13,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m')) = b.codmes then dm_sf else null end) as dm_sf_0m, 
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m')) = b.codmes then dm_ibk else null end) as dm_ibk_0m, 
+a.codmes as p_codmes
+
+from tmp_altastc_rcc_distinct a
+left join tmp_rcc_flg b on a.tip_doc=b.tip_doc and a.key_value = b.key_value
+group by a.codmes, a.key_value, a.tip_doc, a.cod_instit_financiera
+)
+, tmp_garantia as (
+select a.codmes, a.tip_doc, a.key_value,
+max(case when b.cons_salgarhip > 0 then 1 else 0 end) as flg_garant_hip, 
+max(case when b.cons_salprestnorevconv>0 or b.cons_salprestrevconv>0 or b.cons_salpresconvob>0 then 1 else 0 end) as flg_convenio
+from tmp_altastc_rcc a
+inner join e_perm_aws.t_consolidado_rsk b on a.sbs_value=b.sbs_value and a.codmes = b.p_codmes
+where a.sbs_value is not null
+group by a.codmes, a.tip_doc, a.key_value
+)
+, tmp_fraude as (
+select 
+distinct a.tip_doc, a.key_value
+from ( select tip_doc, key_value,
+rank() over (partition by tip_doc, key_value  order by id_tabla desc) as my_rank
+from e_perm_aws.t_mst_fraude_rsk a
+) a
+inner join tmp_altastc_rcc_distinct b on a.tip_doc=b.tip_doc  and a.key_value=b.key_value
+where a.my_rank=1
+)
+, tmp_edad as (
+select distinct a.tip_doc, a.key_value, year(cast(a.fec_nacimiento as date))*100+month(cast(a.fec_nacimiento as date)) periodo_nac 
+from e_perm_aws.t_mst_reniec_rsk a
+inner join tmp_altastc_rcc_distinct b on a.tip_doc=b.tip_doc  and a.key_value=b.key_value
+)
+, tmp_swap_ibk as (
+select distinct cast(a.periodo as varchar) as codmes,
+b.tip_doc,
+b.key_value,
+'00002' as cod_instit_financiera,
+1 as flg_swap
+from e_perm_aws.t_cob_facilidades_ejecutadas a
+left join e_perm_aws.t_mst_ctaibk_rsk b on a.codunicocli=b.cod_cuc
+where a.estado_facilidad = 'EJECUTADO' and a.facilidad = 'SWAP'
+)
+,tmp_swap_inferido as (
+select distinct codmes,
+a.tip_doc ,
+a.key_value ,
+a.codempresa as cod_instit_financiera,
+1 as flg_swap
+from e_perm_aws.T_GDP_RCC_PPE a
+where subproducto = 'SWAP'
+)
+, tmp_swap_hist as (
+select codmes, tip_doc, key_value, flg_swap
+from tmp_swap_ibk
+where cast(codmes as int) >= 202301
+union
+select codmes, tip_doc, key_value, flg_swap
+from tmp_swap_inferido
+where cast(codmes as int) between 202201 and 202212
+union all
+select codmes, tip_doc, key_value, flg_swap
+from tmp_swap_inferido
+where cast(codmes as int) >= 202301
+and cod_instit_financiera <> '00002'
+)
+, tmp_flg_swap_hist as (
+select codmes, tip_doc, key_value, max(flg_swap) as flg_swap
+from tmp_swap_hist
+group by codmes, key_value, tip_doc
+)
+, tmp_swap as (
+select a.codmes, a.key_value, a.tip_doc
+, max( case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+12' month,'%Y%m')) then flg_swap else 0 end) as flg_swap_12m
+, max( case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+9' month,'%Y%m')) then flg_swap else 0 end) as flg_swap_9m
+, max( case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+6' month,'%Y%m')) then flg_swap else 0 end) as flg_swap_6m
+, max( case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-12' month,'%Y%m')) and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-1' month,'%Y%m')) then flg_swap else 0 end) as flg_swap_u12m
+from tmp_altastc_rcc_distinct a
+inner join tmp_flg_swap_hist b on a.tip_doc=b.tip_doc and a.key_value = b.key_value
+group by a.codmes, a.key_value, a.tip_doc
+)
+, tmp_altastc_po1 as (
+select a.codmes, a.tip_doc, a.key_value, a.cod_instit_financiera, a.linea_alta,
+case when c.periodo_nac is not null then cast((cast(a.codmes as int)/100*12+cast(a.codmes as int)%100 - (cast(c.periodo_nac/100 as int)*12+c.periodo_nac%100))*1.0/12 as int) 
+     else null end as edad, 
+b.dm_tc_0m, b.dm_tc_1m, b.dm_tc_2m, b.dm_tc_3m, b.dm_tc_4m, b.dm_tc_5m, b.dm_tc_6m, b.dm_tc_7m, b.dm_tc_8m, b.dm_tc_9m, b.dm_tc_10m, b.dm_tc_11m, b.dm_tc_12m,
+b.max_dm_tc_3m, b.max_dm_tc_6m, b.max_dm_tc_9m, b.max_dm_tc_12m,
+b.cc_default_desc_60_12, b.flg_cc_default_desc_60_12,
+b.cc_default_desc_60_9, b.flg_cc_default_desc_60_9,
+b.cc_default_desc_60_6, b.flg_cc_default_desc_60_6
+
+from tmp_altastc_rcc_distinct a
+left join tmp_target_entidad b on a.key_value=b.key_value and a.tip_doc=b.tip_doc and a.cod_instit_financiera = b.cod_instit_financiera and a.codmes = b.codmes
+left join tmp_edad c on a.tip_doc = c.tip_doc and a.key_value = c.key_value
+)
+, tmp_altastc_po2_pre as (
+select a.codmes, a.tip_doc, a.key_value, a.cod_instit_financiera, a.linea_alta ,a.edad,
+case when a.edad between 21 and 75 then 1 else 0 end as flg_edad,
+a.dm_tc_0m, 
+case when a.dm_tc_0m>0 then 1 else 0 end as flg_malos_origen,
+a.dm_tc_1m, a.dm_tc_2m, a.dm_tc_3m, a.dm_tc_4m, a.dm_tc_5m, a.dm_tc_6m, a.dm_tc_7m, a.dm_tc_8m, a.dm_tc_9m, a.dm_tc_10m, a.dm_tc_11m, a.dm_tc_12m,
+a.max_dm_tc_3m, a.max_dm_tc_6m, a.max_dm_tc_9m, a.max_dm_tc_12m,
+a.cc_default_desc_60_12, a.flg_cc_default_desc_60_12, 
+a.cc_default_desc_60_9, a.flg_cc_default_desc_60_9, 
+a.cc_default_desc_60_6, a.flg_cc_default_desc_60_6, 
+case when b.cast_u12m>0 then 1 else 0 end flg_cast_u12m,
+case when b.cast_u24m>0 then 1 else 0 end flg_cast_u24m,
+case when b.cast_0m>0 then 1 else 0 end flg_cast_0m,
+case when b.cast_6m>0 then 1 else 0 end flg_cast_6m,
+case when b.cast_9m>0 then 1 else 0 end flg_cast_9m,
+case when b.cast_12m>0 then 1 else 0 end flg_cast_12m,
+case when b.sld_ref_u6m>0 then 1 else 0 end flg_sld_ref_u6m,
+case when b.sld_ref_0m>0 then 1 else 0 end flg_sld_ref_0m,
+case when b.sld_ref_6m>0 then 1 else 0 end flg_sld_ref_6m,
+case when b.sld_ref_9m>0 then 1 else 0 end flg_sld_ref_9m,
+case when b.sld_ref_12m>0 then 1 else 0 end flg_sld_ref_12m,
+case when b.sld_ree_u6m>0 then 1 else 0 end flg_sld_ree_u6m, 
+case when b.sld_ree_0m>0 then 1 else 0 end flg_sld_ree_0m,
+case when b.sld_ree_6m>0 then 1 else 0 end flg_sld_ree_6m,
+case when b.sld_ree_9m>0 then 1 else 0 end flg_sld_ree_9m,
+case when b.sld_ree_12m>0 then 1 else 0 end flg_sld_ree_12m,
+case when b.sld_jud_u12m>0 then 1 else 0 end flg_sld_jud_u12m,
+case when b.sld_jud_u24m>0 then 1 else 0 end flg_sld_jud_u24m, 
+case when b.sld_jud_0m>0 then 1 else 0 end flg_sld_jud_0m,
+case when b.sld_jud_6m>0 then 1 else 0 end flg_sld_jud_6m, 
+case when b.sld_jud_9m>0 then 1 else 0 end flg_sld_jud_9m, 
+case when b.sld_jud_12m>0 then 1 else 0 end flg_sld_jud_12m, 
+case when b.sld_bank_u3m>0 and b.complement_5_13=0 then 1 else 0 end flg_banc_u3m, 
+case when b.sld_bank_u6m>0 and b.complement_8_13=0 then 1 else 0 end flg_banc_u6m, 
+case when b.sld_bank_u9m>0 and b.complement_11_13=0 then 1 else 0 end flg_banc_u9m, 
+case when b.sld_bank_u12m>0 then 1 else 0 end flg_banc_u12m, 
+dm_sf_0m, 
+dm_ibk_0m, 
+c.flg_garant_hip, c.flg_convenio, 
+case when d.key_value is not null then 1 else 0 end as flg_fraude,
+e.nombre_instit_financiera,
+b.flg_mayor_cpp_u1m,
+case when nombre_instit_financiera in ('B B V A BANCO CONTINENTAL','BANCO INTERNACIONAL DEL PERÚ','BANCO FALABELLA PERÚ S A','BANCO DE CREDITO DEL PERÚ','SCOTIABANK PERU S A A')
+    then 1 
+    else 0 end as flg_entidades,
+case 
+    when a.linea_alta < 700 then '[-INF,700>'
+    when a.linea_alta >= 700 and a.linea_alta < 100000 then '[700- 100k>'
+    when a.linea_alta >= 100000 then '[100k,+INF>' 
+    else 'sin linea'     
+end as rango_linea_alta,
+case 
+    when b.cast_12m>0 or b.sld_ref_12m>0 or b.sld_ree_12m>0 or b.sld_jud_12m>0 then 1 
+    when a.cc_default_desc_60_12='2.MALO' then 1
+    when a.cc_default_desc_60_12 in ('1.UNCASHED', '3.INSUFICIENTE', '4.INDETERMINADO') then -1
+    when a.cc_default_desc_60_12='5.BUENO' then 0
+end as target_60_12,
+case 
+    when b.cast_9m>0 or b.sld_ref_9m>0 or b.sld_ree_9m>0 or b.sld_jud_9m>0 then 1 
+    when a.cc_default_desc_60_9='2.MALO' then 1
+    when a.cc_default_desc_60_9 in ('1.UNCASHED', '3.INSUFICIENTE', '4.INDETERMINADO') then -1
+    when a.cc_default_desc_60_9='5.BUENO' then 0
+end as target_60_9,
+case 
+    when b.cast_6m>0 or b.sld_ref_6m>0 or b.sld_ree_6m>0 or b.sld_jud_6m>0 then 1 
+    when a.cc_default_desc_60_6='2.MALO' then 1
+    when a.cc_default_desc_60_6 in ('1.UNCASHED', '3.INSUFICIENTE', '4.INDETERMINADO') then -1
+    when a.cc_default_desc_60_6='5.BUENO' then 0
+end as target_60_6,
+coalesce(f.flg_swap_u12m,0) as flg_swap_u12m,
+coalesce(f.flg_swap_6m,0) as flg_swap_6m,
+coalesce(f.flg_swap_9m,0) as flg_swap_9m,
+coalesce(f.flg_swap_12m,0) as flg_swap_12m,
+
+a.codmes as p_codmes
+from tmp_altastc_po1 a
+left join tmp_rcc_flg_hist b on a.tip_doc=b.tip_doc and a.key_value=b.key_value and a.codmes = b.codmes and a.cod_instit_financiera = b.cod_instit_financiera
+left join tmp_garantia c on a.tip_doc=c.tip_doc and a.key_value=c.key_value and a.codmes = c.codmes
+left join tmp_fraude d on a.tip_doc=d.tip_doc and a.key_value=d.key_value
+left join e_perm_aws.t_dim_inst_fin_rsk e on a.cod_instit_financiera = e.cod_instit_financiera
+left join tmp_swap f on a.tip_doc=f.tip_doc and a.key_value=f.key_value
+)
+, tmp_altastc_po2 as (
+select
+a.codmes, a.tip_doc, a.key_value, a.cod_instit_financiera, a.linea_alta ,a.edad,flg_edad,a.dm_tc_0m, flg_malos_origen,
+a.dm_tc_1m, a.dm_tc_2m, a.dm_tc_3m, a.dm_tc_4m, a.dm_tc_5m, a.dm_tc_6m, a.dm_tc_7m, a.dm_tc_8m, a.dm_tc_9m, a.dm_tc_10m, a.dm_tc_11m, a.dm_tc_12m,
+a.max_dm_tc_3m, a.max_dm_tc_6m, a.max_dm_tc_9m, a.max_dm_tc_12m,a.cc_default_desc_60_12, a.flg_cc_default_desc_60_12, a.cc_default_desc_60_9, a.flg_cc_default_desc_60_9, 
+a.cc_default_desc_60_6, a.flg_cc_default_desc_60_6, a.flg_cast_u12m,a.flg_cast_u24m,a.flg_cast_0m,a.flg_cast_6m,a.flg_cast_9m,a.flg_cast_12m,a.flg_sld_ref_u6m,a.flg_sld_ref_0m,
+a.flg_sld_ref_6m,a.flg_sld_ref_9m,a.flg_sld_ref_12m,a.flg_sld_ree_u6m, a.flg_sld_ree_0m,a.flg_sld_ree_6m,a.flg_sld_ree_9m,a.flg_sld_ree_12m,a.flg_sld_jud_u12m,a.flg_sld_jud_u24m, 
+a.flg_sld_jud_0m,a.flg_sld_jud_6m, a.flg_sld_jud_9m, a.flg_sld_jud_12m, a.flg_banc_u3m, a.flg_banc_u6m, a.flg_banc_u9m, a.flg_banc_u12m,a.dm_sf_0m, a.dm_ibk_0m, a.flg_garant_hip, a.flg_convenio, 
+a.flg_fraude,a.nombre_instit_financiera,a.flg_mayor_cpp_u1m,a.flg_entidades,a.rango_linea_alta,a.target_60_12,a.target_60_9,a.target_60_6,a.flg_swap_u12m,a.flg_swap_6m,a.flg_swap_9m,a.flg_swap_12m,a.p_codmes
+, case when flg_entidades= 1 then row_number() over (partition by a.codmes, a.tip_doc, a.key_value order by a.cod_instit_financiera asc, a.linea_alta desc)
+        else -99 end as prelacion_00m
+, case when flg_entidades= 1 then row_number() over (partition by a.codmes, a.tip_doc, a.key_value order by a.flg_cc_default_desc_60_6 desc, a.cod_instit_financiera asc, a.linea_alta desc)
+        else -99 end as prelacion_06m
+, case when flg_entidades= 1 then row_number() over (partition by a.codmes, a.tip_doc, a.key_value order by a.flg_cc_default_desc_60_9 desc, a.cod_instit_financiera asc, a.linea_alta desc)
+        else -99 end as prelacion_09m
+, case when flg_entidades= 1 then row_number() over (partition by a.codmes, a.tip_doc, a.key_value order by a.flg_cc_default_desc_60_12 desc, a.cod_instit_financiera asc, a.linea_alta desc)
+        else -99 end as prelacion_12m
+from tmp_altastc_po2_pre a
+)
+, tmp_repro_ibk as (
+select distinct cast(a.periodo as varchar) as codmes,
+b.tip_doc,
+b.key_value,
+'00002' as cod_instit_financiera,
+1 as flg_repro
+from e_perm_aws.t_cob_facilidades_ejecutadas a
+left join e_perm_aws.t_mst_ctaibk_rsk b on a.codunicocli=b.cod_cuc
+where a.estado_facilidad = 'EJECUTADO' and a.facilidad = 'REPROGRAMACION' and a.tipo_facilidad in ('LLUVIAS', 'UNILATERAL_LLUVIAS', 'SOCIAL')
+)
+, tmp_rcc_dm_u1m as (
+select  a.codmes ,a.key_value ,a.tip_doc ,a.cod_instit_financiera, 
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-1' month,'%Y%m')) =  b.codmes then b.dm_tc else null end) as dm_tc_u1m,
+max(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m')) =  b.codmes then b.dm_tc else null end) as dm_tc_0m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-1' month,'%Y%m')) = b.codmes  then b.saldo_tc else null end) as saldo_tc_u1m,
+sum(case when (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+0' month,'%Y%m')) = b.codmes  then b.saldo_tc else null end) as saldo_tc_0m
+
+from tmp_rcc_dm a
+left join tmp_rcc_dm b on a.key_value=b.key_value and a.tip_doc=b.tip_doc and cast(rtrim(ltrim(a.cod_instit_financiera)) as int) = cast(rtrim(ltrim(b.cod_instit_financiera)) as int)
+group by a.codmes, a.key_value, a.tip_doc, a.cod_instit_financiera 
+)
+, tmp_var_saldo as (
+select a.codmes, a.key_value, a.tip_doc, a.cod_instit_financiera, dm_tc_0m as dm, dm_tc_u1m as dm_mesant, a.saldo_tc_0m as saldo, saldo_tc_u1m as saldo_mesant,
+case when saldo_tc_u1m > 0 then (saldo_tc_0m / saldo_tc_u1m) else 0 end var_saldo,
+case when dm_tc_u1m > 0 and dm_tc_0m = 0 then 1 else 0 end flg_dm_vig
+from tmp_rcc_dm_u1m a
+)
+, tmp_ubigeo1 as (
+select a.codmes,tipdoc as tip_doc, coddoc as key_value, departamento,
+ max(provincia) as provincia,
+ max(distrito) as distrito,
+ max(ubigeofinal) as ubigeofinal
+from e_perm_aws.t_ubigeo_hist a
+inner join tmp_altastc_rcc_distinct b on a.coddoc=b.key_value and a.tipdoc=b.tip_doc
+inner join tmp_dim_tiempo c on 1=1
+where a.p_codmes between lcodmesm01 and ncodmes10
+and
+((departamento='AMAZONAS' and provincia='BAGUA' and distrito='ARAMANGO') or
+(departamento='AMAZONAS' and provincia='BAGUA' and distrito='BAGUA') or
+(departamento='AMAZONAS' and provincia='BAGUA' and distrito='LA PECA') or
+(departamento='AMAZONAS' and provincia='CONDORCANQUI' and distrito='NIEVA') or
+(departamento='AMAZONAS' and provincia='CONDORCANQUI' and distrito='RIO SANTIAGO') or
+(departamento='AMAZONAS' and provincia='UTCUBAMBA' and distrito='BAGUA GRANDE') or
+(departamento='ANCASH' and provincia='ANTONIO RAYMONDI' and distrito='CHINGAS') or
+(departamento='ANCASH' and provincia='BOLOGNESI' and distrito='HUALLANCA') or
+(departamento='ANCASH' and provincia='BOLOGNESI' and distrito='HUAYLLACAYAN') or
+(departamento='ANCASH' and provincia='CARHUAZ' and distrito='YUNGAR') or
+(departamento='ANCASH' and provincia='CASMA' and distrito='CASMA') or
+(departamento='ANCASH' and provincia='HUARAZ' and distrito='HUARAZ') or
+(departamento='ANCASH' and provincia='HUARAZ' and distrito='INDEPENDENCIA') or
+(departamento='ANCASH' and provincia='HUARAZ' and distrito='PARIACOTO') or
+(departamento='ANCASH' and provincia='HUARAZ' and distrito='TARICA') or
+(departamento='ANCASH' and provincia='HUARI' and distrito='CHAVIN DE HUANTAR') or
+(departamento='ANCASH' and provincia='HUARI' and distrito='HUARI') or
+(departamento='ANCASH' and provincia='HUARI' and distrito='PONTO') or
+(departamento='ANCASH' and provincia='HUARI' and distrito='RAPAYAN') or
+(departamento='ANCASH' and provincia='HUARI' and distrito='SAN MARCOS') or
+(departamento='ANCASH' and provincia='HUARMEY' and distrito='HUARMEY') or
+(departamento='ANCASH' and provincia='MARISCAL LUZURIAGA' and distrito='MUSGA') or
+(departamento='ANCASH' and provincia='SANTA' and distrito='CHIMBOTE') or
+(departamento='ANCASH' and provincia='SANTA' and distrito='COISHCO') or
+(departamento='ANCASH' and provincia='SANTA' and distrito='SANTA') or
+(departamento='APURIMAC' and provincia='ABANCAY' and distrito='ABANCAY') or
+(departamento='APURIMAC' and provincia='ABANCAY' and distrito='CURAHUASI') or
+(departamento='APURIMAC' and provincia='ABANCAY' and distrito='TAMBURCO') or
+(departamento='APURIMAC' and provincia='ANDAHUAYLAS' and distrito='ANDAHUAYLAS') or
+(departamento='APURIMAC' and provincia='ANDAHUAYLAS' and distrito='SAN JERONIMO') or
+(departamento='APURIMAC' and provincia='AYMARAES' and distrito='CHALHUANCA') or
+(departamento='APURIMAC' and provincia='CHINCHEROS' and distrito='ANCO HUALLO') or
+(departamento='APURIMAC' and provincia='COTABAMBAS' and distrito='CHALLHUAHUACHO') or
+(departamento='APURIMAC' and provincia='COTABAMBAS' and distrito='COTABAMBAS') or
+(departamento='APURIMAC' and provincia='COTABAMBAS' and distrito='COYLLURQUI') or
+(departamento='APURIMAC' and provincia='COTABAMBAS' and distrito='HAQUIRA') or
+(departamento='APURIMAC' and provincia='COTABAMBAS' and distrito='MARA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='ALTO SELVA ALEGRE') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='AREQUIPA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='CAYMA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='CERRO COLorADO') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='CHARACATO') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='JACOBO HUNTER') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='JOSE LUIS BUSTAMANTE') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='LA JOYA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='MARIANO MELGAR') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='MIRAFLORES') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='MOLLEBAYA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='PAUCARPATA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='SABANDIA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='SACHACA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='SOCABAYA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='TIABAYA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='UCHUMAYO') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='YANAHUARA') or
+(departamento='AREQUIPA' and provincia='AREQUIPA' and distrito='YURA') or
+(departamento='AREQUIPA' and provincia='CAMANA' and distrito='CAMANA') or
+(departamento='AREQUIPA' and provincia='CAMANA' and distrito='NICOLAS DE PIEROLA') or
+(departamento='AREQUIPA' and provincia='CAMANA' and distrito='SAMUEL PASTOR') or
+(departamento='AREQUIPA' and provincia='CARAVELI' and distrito='ACARI') or
+(departamento='AREQUIPA' and provincia='CARAVELI' and distrito='CARAVELI') or
+(departamento='AREQUIPA' and provincia='CARAVELI' and distrito='LOMAS') or
+(departamento='AREQUIPA' and provincia='CASTILLA' and distrito='APLAO') or
+(departamento='AREQUIPA' and provincia='CAYLLOMA' and distrito='CABANACONDE') or
+(departamento='AREQUIPA' and provincia='CAYLLOMA' and distrito='MAJES') or
+(departamento='AREQUIPA' and provincia='CONDESUYOS' and distrito='RIO GRANDE') or
+(departamento='AREQUIPA' and provincia='ISLAY' and distrito='COCACHACRA') or
+(departamento='AREQUIPA' and provincia='ISLAY' and distrito='ISLAY') or
+(departamento='AREQUIPA' and provincia='ISLAY' and distrito='MOLLENDO') or
+(departamento='CAJAMARCA' and provincia='CAJABAMBA' and distrito='CACHACHI') or
+(departamento='CAJAMARCA' and provincia='CAJABAMBA' and distrito='CAJABAMBA') or
+(departamento='CAJAMARCA' and provincia='CAJAMARCA' and distrito='CAJAMARCA') or
+(departamento='CAJAMARCA' and provincia='CAJAMARCA' and distrito='JESUS') or
+(departamento='CAJAMARCA' and provincia='CAJAMARCA' and distrito='MAGDALENA') or
+(departamento='CAJAMARCA' and provincia='CAJAMARCA' and distrito='NAMORA') or
+(departamento='CAJAMARCA' and provincia='CELENDIN' and distrito='HUASMIN') or
+(departamento='CAJAMARCA' and provincia='CELENDIN' and distrito='SUCRE') or
+(departamento='CAJAMARCA' and provincia='CHOTA' and distrito='CHADIN') or
+(departamento='CAJAMARCA' and provincia='CHOTA' and distrito='CHOTA') or
+(departamento='CAJAMARCA' and provincia='CONTUMAZA' and distrito='YONAN') or
+(departamento='CAJAMARCA' and provincia='CUTERVO' and distrito='CUTERVO') or
+(departamento='CAJAMARCA' and provincia='HUALGAYOC' and distrito='BAMBAMARCA') or
+(departamento='CAJAMARCA' and provincia='HUALGAYOC' and distrito='HUALGAYOC') or
+(departamento='CAJAMARCA' and provincia='JAEN' and distrito='BELLAVISTA') or
+(departamento='CAJAMARCA' and provincia='JAEN' and distrito='HUABAL') or
+(departamento='CAJAMARCA' and provincia='JAEN' and distrito='JAEN') or
+(departamento='CAJAMARCA' and provincia='JAEN' and distrito='LAS PIRIAS') or
+(departamento='CAJAMARCA' and provincia='SAN IGNACIO' and distrito='CHIRINOS') or
+(departamento='CAJAMARCA' and provincia='SAN IGNACIO' and distrito='HUARANGO') or
+(departamento='CAJAMARCA' and provincia='SAN IGNACIO' and distrito='SAN IGNACIO') or
+(departamento='CAJAMARCA' and provincia='SAN MARCOS' and distrito='PEDRO GALVEZ') or
+(departamento='CAJAMARCA' and provincia='SANTA CRUZ' and distrito='SANTA CRUZ') or
+(departamento='CUSCO' and provincia='ANTA' and distrito='ZURITE') or
+(departamento='CUSCO' and provincia='CALCA' and distrito='CALCA') or
+(departamento='CUSCO' and provincia='CALCA' and distrito='COYA') or
+(departamento='CUSCO' and provincia='CALCA' and distrito='TARAY') or
+(departamento='CUSCO' and provincia='CANAS' and distrito='LANGUI') or
+(departamento='CUSCO' and provincia='CANCHIS' and distrito='SAN PEDRO') or
+(departamento='CUSCO' and provincia='CANCHIS' and distrito='SICUANI') or
+(departamento='CUSCO' and provincia='CHUMBIVILCAS' and distrito='SANTO TOMAS') or
+(departamento='CUSCO' and provincia='CUSCO' and distrito='CUSCO') or
+(departamento='CUSCO' and provincia='CUSCO' and distrito='POROY') or
+(departamento='CUSCO' and provincia='CUSCO' and distrito='SAN JERONIMO') or
+(departamento='CUSCO' and provincia='CUSCO' and distrito='SAN SEBASTIAN') or
+(departamento='CUSCO' and provincia='CUSCO' and distrito='SANTIAGO') or
+(departamento='CUSCO' and provincia='CUSCO' and distrito='SAYLLA') or
+(departamento='CUSCO' and provincia='CUSCO' and distrito='WANCHAQ') or
+(departamento='CUSCO' and provincia='ESPINAR' and distrito='ESPINAR') or
+(departamento='CUSCO' and provincia='ESPINAR' and distrito='PALLPATA') or
+(departamento='CUSCO' and provincia='LA CONVENCION' and distrito='ECHARATE') or
+(departamento='CUSCO' and provincia='LA CONVENCION' and distrito='PICHARI') or
+(departamento='CUSCO' and provincia='LA CONVENCION' and distrito='SANTA ANA') or
+(departamento='CUSCO' and provincia='QUISPICANCHI' and distrito='CUSIPATA') or
+(departamento='CUSCO' and provincia='QUISPICANCHI' and distrito='LUCRE') or
+(departamento='CUSCO' and provincia='URUBAMBA' and distrito='HUAYLLABAMBA') or
+(departamento='CUSCO' and provincia='URUBAMBA' and distrito='MACHUPICCHU') or
+(departamento='CUSCO' and provincia='URUBAMBA' and distrito='MARAS') or
+(departamento='CUSCO' and provincia='URUBAMBA' and distrito='URUBAMBA') or
+(departamento='HUANCAVELICA' and provincia='ANGARAES' and distrito='LIRCAY') or
+(departamento='HUANCAVELICA' and provincia='HUANCAVELICA' and distrito='ACOBAMBILLA') or
+(departamento='HUANCAVELICA' and provincia='HUANCAVELICA' and distrito='ACORIA') or
+(departamento='HUANCAVELICA' and provincia='TAYACAJA' and distrito='COLCABAMBA') or
+(departamento='HUANCAVELICA' and provincia='TAYACAJA' and distrito='SAN MARCOS DE ROCCHA') or
+(departamento='ICA' and provincia='CHINCHA' and distrito='ALTO LARAN') or
+(departamento='ICA' and provincia='CHINCHA' and distrito='CHINCHA ALTA') or
+(departamento='ICA' and provincia='CHINCHA' and distrito='CHINCHA BAJA') or
+(departamento='ICA' and provincia='CHINCHA' and distrito='EL CARMEN') or
+(departamento='ICA' and provincia='CHINCHA' and distrito='PUEBLO NUEVO') or
+(departamento='ICA' and provincia='ICA' and distrito='ICA') or
+(departamento='ICA' and provincia='ICA' and distrito='LOS AQUIJES') or
+(departamento='ICA' and provincia='ICA' and distrito='OCUCAJE') or
+(departamento='ICA' and provincia='ICA' and distrito='PACHACUTEC') or
+(departamento='ICA' and provincia='ICA' and distrito='PARCONA') or
+(departamento='ICA' and provincia='ICA' and distrito='PUEBLO NUEVO') or
+(departamento='ICA' and provincia='ICA' and distrito='SALAS') or
+(departamento='ICA' and provincia='ICA' and distrito='SAN JOSE DE LOS MOLI') or
+(departamento='ICA' and provincia='ICA' and distrito='SAN JUAN BAUTISTA') or
+(departamento='ICA' and provincia='ICA' and distrito='SANTIAGO') or
+(departamento='ICA' and provincia='ICA' and distrito='SUBTANJALLA') or
+(departamento='ICA' and provincia='ICA' and distrito='TATE') or
+(departamento='ICA' and provincia='NAZCA' and distrito='NAZCA') or
+(departamento='ICA' and provincia='PALPA' and distrito='PALPA') or
+(departamento='ICA' and provincia='PISCO' and distrito='HUMAY') or
+(departamento='ICA' and provincia='PISCO' and distrito='INDEPENDENCIA') or
+(departamento='ICA' and provincia='PISCO' and distrito='SAN ANDRES') or
+(departamento='JUNIN' and provincia='YAULI' and distrito='MOROCOCHA') or
+(departamento='LA LIBERTAD' and provincia='ASCOPE' and distrito='ASCOPE') or
+(departamento='LA LIBERTAD' and provincia='ASCOPE' and distrito='CASA GRANDE') or
+(departamento='LA LIBERTAD' and provincia='ASCOPE' and distrito='CHICAMA') or
+(departamento='LA LIBERTAD' and provincia='ASCOPE' and distrito='CHOCOPE') or
+(departamento='LA LIBERTAD' and provincia='ASCOPE' and distrito='MAGDALENA DE CAO') or
+(departamento='LA LIBERTAD' and provincia='ASCOPE' and distrito='PAIJAN') or
+(departamento='LA LIBERTAD' and provincia='ASCOPE' and distrito='SANTIAGO DE CAO') or
+(departamento='LA LIBERTAD' and provincia='CHEPEN' and distrito='CHEPEN') or
+(departamento='LA LIBERTAD' and provincia='CHEPEN' and distrito='PUEBLO NUEVO') or
+(departamento='LA LIBERTAD' and provincia='JULCAN' and distrito='CARABAMBA') or
+(departamento='LA LIBERTAD' and provincia='JULCAN' and distrito='JULCAN') or
+(departamento='LA LIBERTAD' and provincia='OTUZCO' and distrito='USQUIL') or
+(departamento='LA LIBERTAD' and provincia='PACASMAYO' and distrito='GUADALUPE') or
+(departamento='LA LIBERTAD' and provincia='PACASMAYO' and distrito='PACASMAYO') or
+(departamento='LA LIBERTAD' and provincia='PACASMAYO' and distrito='SAN JOSE') or
+(departamento='LA LIBERTAD' and provincia='PACASMAYO' and distrito='SAN PEDRO DE LLOC') or
+(departamento='LA LIBERTAD' and provincia='PATAZ' and distrito='PARCOY') or
+(departamento='LA LIBERTAD' and provincia='PATAZ' and distrito='TAYABAMBA') or
+(departamento='LA LIBERTAD' and provincia='SANCHEZ CARRION' and distrito='CHUGAY') or
+(departamento='LA LIBERTAD' and provincia='SANCHEZ CARRION' and distrito='HUAMACHUCO') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='EL PORVENIR') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='FLORENCIA DE MorA') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='HUANCHACO') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='LA ESPERANZA') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='LAREDO') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='MOCHE') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='POROTO') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='SALAVERRY') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='SIMBAL') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='TRUJILLO') or
+(departamento='LA LIBERTAD' and provincia='TRUJILLO' and distrito='VICTOR LARCO HERRERA') or
+(departamento='LA LIBERTAD' and provincia='VIRU' and distrito='CHAO') or
+(departamento='LA LIBERTAD' and provincia='VIRU' and distrito='GUADALUPITO') or
+(departamento='LA LIBERTAD' and provincia='VIRU' and distrito='VIRU') 
+)
+group by a.codmes,tipdoc, coddoc, departamento
+)
+, tmp_ubigeo2 as (
+select
+a.codmes,tipdoc as tip_doc,coddoc as key_value,departamento,
+max(provincia) as provincia,
+max(distrito) as distrito,
+max(ubigeofinal) as ubigeofinal
+from e_perm_aws.t_ubigeo_hist a
+inner join tmp_altastc_rcc_distinct b on a.coddoc=b.key_value and a.tipdoc=b.tip_doc
+inner join tmp_dim_tiempo c on 1=1
+where a.p_codmes between lcodmesm01 and ncodmes10
+and
+((departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='CAYALTI') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='CHICLAYO') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='CHONGOYAPE') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='ETEN') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='ETEN PUERTO') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='JOSE LEONARDO orTIZ') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='LA VICTORIA') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='MONSEFU') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='PATAPO') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='PICSI') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='PIMENTEL') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='POMALCA') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='PUCALA') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='REQUE') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='SANTA ROSA') or
+(departamento='LAMBAYEQUE' and provincia='CHICLAYO' and distrito='TUMAN') or
+(departamento='LAMBAYEQUE' and provincia='FERREQAFE' and distrito='PUEBLO NUEVO') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='JAYANCA') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='LAMBAYEQUE') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='MOCHUMI') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='MORROPE') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='MOTUPE') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='OLMOS') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='PACORA') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='SALAS') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='SAN JOSE') or
+(departamento='LAMBAYEQUE' and provincia='LAMBAYEQUE' and distrito='TUCUME') or
+(departamento='LIMA' and provincia='BARRANCA' and distrito='BARRANCA') or
+(departamento='LIMA' and provincia='BARRANCA' and distrito='PARAMONGA') or
+(departamento='LIMA' and provincia='BARRANCA' and distrito='PATIVILCA') or
+(departamento='LIMA' and provincia='BARRANCA' and distrito='SUPE') or
+(departamento='LIMA' and provincia='BARRANCA' and distrito='SUPE PUERTO') or
+(departamento='LIMA' and provincia='HUARAL' and distrito='ATAVILLOS BAJO') or
+(departamento='LIMA' and provincia='HUARAL' and distrito='AUCALLAMA') or
+(departamento='LIMA' and provincia='HUARAL' and distrito='CHANCAY') or
+(departamento='LIMA' and provincia='HUARAL' and distrito='HUARAL') or
+(departamento='LIMA' and provincia='HUARAL' and distrito='SAN MIGUEL DE ACOS') or
+(departamento='LIMA' and provincia='HUAROCHIRI' and distrito='ANTIOQUIA') or
+(departamento='LIMA' and provincia='HUAROCHIRI' and distrito='CALLAHUANCA') or
+(departamento='LIMA' and provincia='HUAROCHIRI' and distrito='CHICLA') or
+(departamento='LIMA' and provincia='HUAROCHIRI' and distrito='HUAROCHIRI') or
+(departamento='LIMA' and provincia='HUAROCHIRI' and distrito='RICARDO PALMA') or
+(departamento='LIMA' and provincia='HUAROCHIRI' and distrito='SAN ANTONIO') or
+(departamento='LIMA' and provincia='HUAROCHIRI' and distrito='SAN MATEO') or
+(departamento='LIMA' and provincia='HUAROCHIRI' and distrito='SANTA EULALIA') or
+(departamento='LIMA' and provincia='HUAROCHIRI' and distrito='SURCO') or
+(departamento='LIMA' and provincia='HUAURA' and distrito='CALETA DE CARQUIN') or
+(departamento='LIMA' and provincia='HUAURA' and distrito='CHECRAS') or
+(departamento='LIMA' and provincia='HUAURA' and distrito='HUACHO') or
+(departamento='LIMA' and provincia='HUAURA' and distrito='HUALMAY') or
+(departamento='LIMA' and provincia='HUAURA' and distrito='SANTA MARIA') or
+(departamento='LIMA' and provincia='HUAURA' and distrito='SAYAN') or
+(departamento='LIMA' and provincia='LIMA' and distrito='ANCON') or
+(departamento='LIMA' and provincia='LIMA' and distrito='ATE') or
+(departamento='LIMA' and provincia='LIMA' and distrito='CARABAYLLO') or
+(departamento='LIMA' and provincia='LIMA' and distrito='CHACLACAYO') or
+(departamento='LIMA' and provincia='LIMA' and distrito='CHORRILLOS') or
+(departamento='LIMA' and provincia='LIMA' and distrito='CIENEGUILLA') or
+(departamento='LIMA' and provincia='LIMA' and distrito='COMAS') or
+(departamento='LIMA' and provincia='LIMA' and distrito='EL AGUSTINO') or
+(departamento='LIMA' and provincia='LIMA' and distrito='INDEPENDENCIA') or
+(departamento='LIMA' and provincia='LIMA' and distrito='LA MOLINA') or
+(departamento='LIMA' and provincia='LIMA' and distrito='LA VICTorIA') or
+(departamento='LIMA' and provincia='LIMA' and distrito='LOS OLIVOS') or
+(departamento='LIMA' and provincia='LIMA' and distrito='LURIGANCHO') or
+(departamento='LIMA' and provincia='LIMA' and distrito='LURIN') or
+(departamento='LIMA' and provincia='LIMA' and distrito='PACHACAMAC') or
+(departamento='LIMA' and provincia='LIMA' and distrito='PUCUSANA') or
+(departamento='LIMA' and provincia='LIMA' and distrito='PUENTE PIEDRA') or
+(departamento='LIMA' and provincia='LIMA' and distrito='PUNTA HERMOSA') or
+(departamento='LIMA' and provincia='LIMA' and distrito='PUNTA NEGRA') or
+(departamento='LIMA' and provincia='LIMA' and distrito='RIMAC') or
+(departamento='LIMA' and provincia='LIMA' and distrito='SAN BARTOLO') or
+(departamento='LIMA' and provincia='LIMA' and distrito='SAN JUAN DE LURIGANC') or
+(departamento='LIMA' and provincia='LIMA' and distrito='SAN JUAN DE MIRAFLOR') or
+(departamento='LIMA' and provincia='LIMA' and distrito='SAN MARTIN DE PORRES') or
+(departamento='LIMA' and provincia='LIMA' and distrito='SANTA ANITA') or
+(departamento='LIMA' and provincia='LIMA' and distrito='VILLA EL SALVADOR') or
+(departamento='LIMA' and provincia='LIMA' and distrito='VILLA MARIA DEL TRIU') or
+(departamento='LIMA' and provincia='YAUYOS' and distrito='HUANCAYA') or
+(departamento='LIMA' and provincia='YAUYOS' and distrito='MIRAFLORES') or
+(departamento='LIMA' and provincia='YAUYOS' and distrito='SAN JOAQUIN') or
+(departamento='LIMA' and provincia='YAUYOS' and distrito='TOMAS') or
+(departamento='MADRE DE DIOS' and provincia='MANU' and distrito='MADRE DE DIOS') or
+(departamento='MADRE DE DIOS' and provincia='TAMBOPATA' and distrito='INAMBARI') or
+(departamento='MADRE DE DIOS' and provincia='TAMBOPATA' and distrito='LAS PIEDRAS') or
+(departamento='MADRE DE DIOS' and provincia='TAMBOPATA' and distrito='TAMBOPATA') or
+(departamento='MOQUEGUA' and provincia='ILO' and distrito='ILO') or
+(departamento='MOQUEGUA' and provincia='ILO' and distrito='PACOCHA') or
+(departamento='MOQUEGUA' and provincia='MARISCAL NIETO' and distrito='CARUMAS') or
+(departamento='MOQUEGUA' and provincia='MARISCAL NIETO' and distrito='MOQUEGUA') or
+(departamento='MOQUEGUA' and provincia='MARISCAL NIETO' and distrito='SAMEGUA') or
+(departamento='PIURA' and provincia='AYABACA' and distrito='AYABACA') or
+(departamento='PIURA' and provincia='AYABACA' and distrito='PACAIPAMPA') or
+(departamento='PIURA' and provincia='AYABACA' and distrito='SAPILLICA') or
+(departamento='PIURA' and provincia='HUANCABAMBA' and distrito='HUANCABAMBA') or
+(departamento='PIURA' and provincia='MORROPON' and distrito='CHALACO') or
+(departamento='PIURA' and provincia='MORROPON' and distrito='CHULUCANAS') or
+(departamento='PIURA' and provincia='MORROPON' and distrito='MORROPON') or
+(departamento='PIURA' and provincia='MORROPON' and distrito='SALITRAL') or
+(departamento='PIURA' and provincia='MORROPON' and distrito='SANTA CATALINA DE MO') or
+(departamento='PIURA' and provincia='PAITA' and distrito='COLAN') or
+(departamento='PIURA' and provincia='PAITA' and distrito='LA HUACA') or
+(departamento='PIURA' and provincia='PAITA' and distrito='PAITA') or
+(departamento='PIURA' and provincia='PIURA' and distrito='26 DE OCTUBRE') or
+(departamento='PIURA' and provincia='PIURA' and distrito='CASTILLA') or
+(departamento='PIURA' and provincia='PIURA' and distrito='CATACAOS') or
+(departamento='PIURA' and provincia='PIURA' and distrito='CURA MORI') or
+(departamento='PIURA' and provincia='PIURA' and distrito='EL TALLAN') or
+(departamento='PIURA' and provincia='PIURA' and distrito='LA ARENA') or
+(departamento='PIURA' and provincia='PIURA' and distrito='LA UNION') or
+(departamento='PIURA' and provincia='PIURA' and distrito='PIURA') or
+(departamento='PIURA' and provincia='PIURA' and distrito='TAMBO GRandE') or
+(departamento='PIURA' and provincia='PIURA' and distrito='VEINTISEIS DE OCTUBR') or
+(departamento='PIURA' and provincia='SECHURA' and distrito='BELLAVISTA DE LA UNI') or
+(departamento='PIURA' and provincia='SECHURA' and distrito='SECHURA') or
+(departamento='PIURA' and provincia='SECHURA' and distrito='VICE') or
+(departamento='PIURA' and provincia='SULLANA' and distrito='BELLAVISTA') or
+(departamento='PIURA' and provincia='SULLANA' and distrito='IGNACIO ESCUDERO') or
+(departamento='PIURA' and provincia='SULLANA' and distrito='LANCONES') or
+(departamento='PIURA' and provincia='SULLANA' and distrito='MARCAVELICA') or
+(departamento='PIURA' and provincia='SULLANA' and distrito='MIGUEL CHECA') or
+(departamento='PIURA' and provincia='SULLANA' and distrito='QUERECOTILLO') or
+(departamento='PIURA' and provincia='SULLANA' and distrito='SALITRAL') or
+(departamento='PIURA' and provincia='SULLANA' and distrito='SULLANA') or
+(departamento='PIURA' and provincia='TALARA' and distrito='EL ALTO') or
+(departamento='PIURA' and provincia='TALARA' and distrito='LA BREA') or
+(departamento='PIURA' and provincia='TALARA' and distrito='LOBITOS') or
+(departamento='PIURA' and provincia='TALARA' and distrito='LOS ORGANOS') or
+(departamento='PIURA' and provincia='TALARA' and distrito='MANCORA') or
+(departamento='PUNO' and provincia='AZANGARO' and distrito='ACHAYA') or
+(departamento='PUNO' and provincia='AZANGARO' and distrito='ARAPA') or
+(departamento='PUNO' and provincia='AZANGARO' and distrito='AZANGARO') or
+(departamento='PUNO' and provincia='AZANGARO' and distrito='CHUPA') or
+(departamento='PUNO' and provincia='AZANGARO' and distrito='JOSE DOMINGO CHOQUEH') or
+(departamento='PUNO' and provincia='AZANGARO' and distrito='SANTIAGO DE PUPUJA') or
+(departamento='PUNO' and provincia='CHUCUITO' and distrito='JULI') or
+(departamento='PUNO' and provincia='EL COLLAO' and distrito='ILAVE') or
+(departamento='PUNO' and provincia='HUANCANE' and distrito='COJATA') or
+(departamento='PUNO' and provincia='HUANCANE' and distrito='VILQUE CHICO') or
+(departamento='PUNO' and provincia='LAMPA' and distrito='PARATIA') or
+(departamento='PUNO' and provincia='LAMPA' and distrito='PUCARA') or
+(departamento='PUNO' and provincia='MELGAR' and distrito='AYAVIRI') or
+(departamento='PUNO' and provincia='MELGAR' and distrito='CUPI') or
+(departamento='PUNO' and provincia='PUNO' and distrito='ACORA') or
+(departamento='PUNO' and provincia='PUNO' and distrito='CHUCUITO') or
+(departamento='PUNO' and provincia='PUNO' and distrito='PUNO') or
+(departamento='PUNO' and provincia='PUNO' and distrito='VILQUE') or
+(departamento='PUNO' and provincia='SAN ROMAN' and distrito='CABANA') or
+(departamento='PUNO' and provincia='SAN ROMAN' and distrito='JULIACA') or
+(departamento='PUNO' and provincia='SAN ROMAN' and distrito='SAN MIGUEL') or
+(departamento='TACNA' and provincia='JORGE BASADRE' and distrito='ITE') or
+(departamento='TACNA' and provincia='JORGE BASADRE' and distrito='LOCUMBA') or
+(departamento='TACNA' and provincia='TACNA' and distrito='ALTO DE LA ALIANZA') or
+(departamento='TACNA' and provincia='TACNA' and distrito='CALANA') or
+(departamento='TACNA' and provincia='TACNA' and distrito='CIUDAD NUEVA') or
+(departamento='TACNA' and provincia='TACNA' and distrito='CORONEL GREGORIO ALB') or
+(departamento='TACNA' and provincia='TACNA' and distrito='LA YARADA LOS PALOS') or
+(departamento='TACNA' and provincia='TACNA' and distrito='POCOLLAY') or
+(departamento='TACNA' and provincia='TACNA' and distrito='SAMA') or
+(departamento='TACNA' and provincia='TACNA' and distrito='TACNA') or
+(departamento='TACNA' and provincia='TARATA' and distrito='TARATA') or
+(departamento='TUMBES' and provincia='CONTRALMIRANTE VILLA' and distrito='ZorRITOS') or
+(departamento='TUMBES' and provincia='TUMBES' and distrito='CORRALES') or
+(departamento='TUMBES' and provincia='TUMBES' and distrito='LA CRUZ') or
+(departamento='TUMBES' and provincia='TUMBES' and distrito='PAMPAS DE HOSPITAL') or
+(departamento='TUMBES' and provincia='ZARUMILLA' and distrito='AGUAS VERDES') or
+(departamento='TUMBES' and provincia='ZARUMILLA' and distrito='ZARUMILLA')
+)
+group by a.codmes,tipdoc, coddoc, departamento
+)
+, tmp_ubigeo as (
+select codmes, tip_doc, key_value, ubigeofinal
+from tmp_ubigeo1
+union
+select codmes, tip_doc, key_value, ubigeofinal
+from tmp_ubigeo2
+)
+, tmp_pre_flg_nov as (
+select codmes, tip_doc, key_value,
+max(case when b.cod_clasificacion_deudor in ('0','1') then 1 else 0 end) as flg_norm_cpp,
+sum(case when ((substr(b.cod_cuenta_rcc,1,2) in ('14') and substr(b.cod_cuenta_rcc,4,1) in ('4')) or 
+                (substr(b.cod_cuenta_rcc, 1, 2) || '0' || substr(b.cod_cuenta_rcc, 4, 1) in ('1405', '1406') and 
+                 substr(b.cod_cuenta_rcc, 7, 2) in ('19')) 
+                )
+                and b.cod_clasificacion_deudor <> '8'
+                then b.saldo 
+                else null 
+                end) as sld_ref,
+codmes as p_codmes
+from e_perm_aws.t_fact_report_rcc_rsk b 
+where (b.p_codmes between '202204' and '202211')
+    and tipo_credito in ('11','12','13')
+group by codmes, tip_doc, key_value
+)
+, tmp_flg_nov as (
+select a.codmes ,a.key_value ,a.tip_doc ,a.cod_instit_financiera ,
+max(a.dm) as dm,
+max(a.dm_mesant) as dm_mesant,
+max(a.saldo) as saldo,
+max(a.saldo_mesant) as saldo_mesant,
+max(a.var_saldo) as var_saldo,
+max(case when b.codmes = '202211' and b.flg_norm_cpp = 1 then 1 else 0 end) as flg_nov22,
+sum(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-6' month,'%Y%m'))  and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '-1' month,'%Y%m'))  
+    then sld_ref else null 
+    end) as sld_ref_u6m,
+max(case when c.ubigeofinal is not null then 1 else 0 end) as flg_ubigeo,
+a.codmes as p_codmes
+from tmp_var_saldo a
+left join tmp_pre_flg_nov b on  a.tip_doc=b.tip_doc and a.key_value=b.key_value           
+left join tmp_ubigeo c on a.tip_doc=c.tip_doc and a.key_value=c.key_value and a.codmes=c.codmes      
+group by a.codmes ,a.key_value ,a.tip_doc ,a.cod_instit_financiera 
+)
+,tmp_repro_inferido_ssff as (
+select codmes, key_value, tip_doc, cod_instit_financiera, dm, dm_mesant, saldo, saldo_mesant, var_saldo, flg_nov22, flg_ubigeo, sld_ref_u6m
+from tmp_flg_nov
+where flg_nov22=1 and flg_ubigeo=1 and var_saldo>=0.9 and var_saldo<=1.1 and (sld_ref_u6m is null) and dm_mesant>0 and dm=0
+)
+, tmp_repro_inferido as (
+select distinct codmes, tip_doc, key_value as key_value, cod_instit_financiera, 1 as flg_repro
+from tmp_repro_inferido_ssff a
+)
+,tmp_reprogramaciones as (
+select distinct codmes, tip_doc, key_value, flg_repro
+from tmp_repro_ibk
+where codmes >= '202301'
+union
+select codmes, tip_doc, key_value, flg_repro
+from tmp_repro_inferido
+where codmes between '202101' and '202212'
+union
+select codmes, tip_doc, key_value, flg_repro
+from tmp_repro_inferido
+where codmes >= '202301' and cod_instit_financiera <> '00002'
+)
+,tmp_flg_repro as (
+select codmes, tip_doc, key_value, max(flg_repro) as flg_repro
+from tmp_reprogramaciones
+group by codmes, key_value, tip_doc 
+)
+, tmp_altastc_pre_po3 as (
+select a.codmes,a.tip_doc, a.key_value
+, max(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m'))  and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+6' month,'%Y%m'))  
+        then coalesce(b.flg_repro,0)
+        else null end) as flg_repro_6m
+, max(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m'))  and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+9' month,'%Y%m'))  
+        then coalesce(b.flg_repro,0)
+        else null end) as flg_repro_9m
+, max(case when b.codmes between (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+1' month,'%Y%m'))  and (date_format(cast(date_parse(a.codmes,'%Y%m') as date) + interval '+12' month,'%Y%m'))  
+        then coalesce(b.flg_repro,0)
+        else null end) as flg_repro_12m
+from tmp_altastc_po2 a
+left join tmp_flg_repro b on a.tip_doc=b.tip_doc and a.key_value=b.key_value
+group by a.codmes, a.key_value, a.tip_doc
+)
+, tmp_score as (
+select
+a.fecinformacion as codmes, key_value, tip_doc
+,woe_prm_ddatelc12m
+,woe_lvl_edu_poten
+,woe_nro_tit_dist_ant_fec_ref
+,woe_prm_sldtippas_12m
+,woe_nro_otremprep_12m
+,woe_prm_dif_in_out_total_sol_6m
+,woe_ubigeo_cat
+,woe_flg_pasibk
+,woe_prm_trxrestaurant_12m
+,woe_flg_dependiente
+,woe_flg_conyuge
+,woe_prm_sld_tot_txs
+,woe_edad_reniec
+,woe_prm_sld_tot_alcancia_3m
+,woe_nro_incsldtippas_12m
+,woe_flg_informal_new
+,woe_cat_tipo_contribuyente
+,woe_min_pasctasld_12m
+,woe_beta_sldpc_u1a
+,woe_flg_replegal
+,woe_flg_veh
+,woe_sum_cash_in_total_solarizado
+,woe_prm_trxgasol12m
+,woe_nro_hijoshog
+, cast(puntuacion as int) as puntuacion
+from e_perm_aws.scr_admtcnobk1_rsk a
+inner join tmp_dim_tiempo b on 1=1
+where a.fecinformacion = b.lcodmesm02
+)
+, tmp_altastc_po3 as (
+select 
+a.codmes, a.tip_doc, a.key_value, a.cod_instit_financiera, a.linea_alta ,a.edad,flg_edad,a.dm_tc_0m, flg_malos_origen,
+a.dm_tc_1m, a.dm_tc_2m, a.dm_tc_3m, a.dm_tc_4m, a.dm_tc_5m, a.dm_tc_6m, a.dm_tc_7m, a.dm_tc_8m, a.dm_tc_9m, a.dm_tc_10m, a.dm_tc_11m, a.dm_tc_12m,
+a.max_dm_tc_3m, a.max_dm_tc_6m, a.max_dm_tc_9m, a.max_dm_tc_12m,a.cc_default_desc_60_12, a.flg_cc_default_desc_60_12, a.cc_default_desc_60_9, a.flg_cc_default_desc_60_9, 
+a.cc_default_desc_60_6, a.flg_cc_default_desc_60_6, a.flg_cast_u12m,a.flg_cast_u24m,a.flg_cast_0m,a.flg_cast_6m,a.flg_cast_9m,a.flg_cast_12m,a.flg_sld_ref_u6m,a.flg_sld_ref_0m,
+a.flg_sld_ref_6m,a.flg_sld_ref_9m,a.flg_sld_ref_12m,a.flg_sld_ree_u6m, a.flg_sld_ree_0m,a.flg_sld_ree_6m,a.flg_sld_ree_9m,a.flg_sld_ree_12m,a.flg_sld_jud_u12m,a.flg_sld_jud_u24m, 
+a.flg_sld_jud_0m,a.flg_sld_jud_6m, a.flg_sld_jud_9m, a.flg_sld_jud_12m, a.flg_banc_u3m, a.flg_banc_u6m, a.flg_banc_u9m, a.flg_banc_u12m,a.dm_sf_0m, a.dm_ibk_0m, a.flg_garant_hip, a.flg_convenio, 
+a.flg_fraude,a.nombre_instit_financiera,a.flg_mayor_cpp_u1m,a.flg_entidades,a.rango_linea_alta,a.target_60_12,a.target_60_9,a.target_60_6,a.flg_swap_u12m,a.flg_swap_6m,a.flg_swap_9m,a.flg_swap_12m,a.p_codmes
+,a.prelacion_00m,a.prelacion_06m,a.prelacion_09m,a.prelacion_12m,b.flg_repro_6m ,b.flg_repro_9m , b.flg_repro_12m
+,woe_prm_ddatelc12m
+,woe_lvl_edu_poten
+,woe_nro_tit_dist_ant_fec_ref
+,woe_prm_sldtippas_12m
+,woe_nro_otremprep_12m
+,woe_prm_dif_in_out_total_sol_6m
+,woe_ubigeo_cat
+,woe_flg_pasibk
+,woe_prm_trxrestaurant_12m
+,woe_flg_dependiente
+,woe_flg_conyuge
+,woe_prm_sld_tot_txs
+,woe_edad_reniec
+,woe_prm_sld_tot_alcancia_3m
+,woe_nro_incsldtippas_12m
+,woe_flg_informal_new
+,woe_cat_tipo_contribuyente
+,woe_min_pasctasld_12m
+,woe_beta_sldpc_u1a
+,woe_flg_replegal
+,coalesce(woe_flg_veh,0) as woe_flg_veh
+,woe_sum_cash_in_total_solarizado
+,woe_prm_trxgasol12m
+,woe_nro_hijoshog
+, cast(puntuacion as int) as puntuacion
+
+,case when flg_edad = 0 THEN 'EDAD' -- ## filtro edad #origen
+	  when flg_banc_u12m = 1 THEN 'BANCARIZADOS U12M' -- ## filtro bancarizado ultimos 12 meses #pasado    
+	  when flg_cast_0m = 1 THEN 'CASTIGADOS EN EL ORIGEN' -- ## filtro castigados en el origen #origen
+	  when flg_sld_jud_0m = 1 THEN 'JUDICIAL EN EL ORIGEN' -- ## filtro judicial en el origen #origen
+	  when flg_sld_ref_0m = 1 THEN 'REFINANCIADOS EN EL ORIGEN' -- ## filtro refinanciados en el origen #origen
+	  when flg_sld_ree_0m = 1 THEN 'RESTRUCTURADOS EN EL ORIGEN' -- ## filtro restructurados en el origen #origen
+	  when flg_malos_origen = 1 THEN 'MALOS EN EL ORIGEN' -- ## filtro malos en el origen #origen
+	  when flg_cast_u24m = 1 THEN 'CASTIGADOS U24M' -- ## filtro castigos ultimos 24 meses (gesti n) #pasado
+	  when flg_sld_jud_u24m = 1 THEN 'JUDICIAL U24M' -- ## filtro saldo judicial ultimos 24 meses (gesti n)  #pasado 
+	  when flg_sld_ref_u6m = 1 THEN 'REFINANCIADOS U6M' -- ## filtro refinanciado ultimos 6 meses (gesti n)  #pasado 
+	  when flg_mayor_cpp_u1m = 1 THEN 'MAYOR CPP PREVIO AL ALTA' -- ## filtro mayor a cpp (gesti n) #pasado 
+	  when flg_convenio = 1 OR flg_garant_hip = 1 THEN 'GARANTIA HIPOTECARIA Y CONVENIO' -- ## filtro convenio y garant a hipotecaria #origen      
+	  when flg_fraude = 1 THEN 'FRAUDE' -- ## filtro fraude #origen         
+	  when flg_entidades = 0 THEN 'ENTIDADES' -- ## filtro de entidades #origen 
+	  when flg_swap_u12m = 1 THEN 'SWAPS U12M' -- # filtro de swaps ultimos 12 meses  #pasado 
+	  when cc_default_desc_60_6 = '1.UNCASHED' THEN 'UNCASHED' --#futuro
+	  when cc_default_desc_60_6 = '3.INSUFICIENTE' THEN 'INSUFICIENTE' --#futuro
+	  when cc_default_desc_60_6 = '4.INDETERMINADO' THEN 'INDETERMINADO' --#futuro
+	  when flg_swap_6m = 1 THEN 'SWAPS P12M' -- # filtro de swaps proximos 12 meses #futuro
+	  when flg_repro_6m = 1 THEN 'REPRO P12M' -- # filtro de repros proximos 12 meses #futuro
+	  when target_60_6= 0 then 'BUENO'
+	  when target_60_6= 1 then 'MALO'
+	  end as flg_malo_6m
+      
+,case when flg_edad = 0 THEN 'EDAD' -- ## filtro edad #origen
+	  when flg_banc_u12m = 1 THEN 'BANCARIZADOS U12M' -- ## filtro bancarizado ultimos 12 meses #pasado    
+	  when flg_cast_0m = 1 THEN 'CASTIGADOS EN EL ORIGEN' -- ## filtro castigados en el origen #origen
+	  when flg_sld_jud_0m = 1 THEN 'JUDICIAL EN EL ORIGEN' -- ## filtro judicial en el origen #origen
+	  when flg_sld_ref_0m = 1 THEN 'REFINANCIADOS EN EL ORIGEN' -- ## filtro refinanciados en el origen #origen
+	  when flg_sld_ree_0m = 1 THEN 'RESTRUCTURADOS EN EL ORIGEN' -- ## filtro restructurados en el origen #origen
+	  when flg_malos_origen = 1 THEN 'MALOS EN EL ORIGEN' -- ## filtro malos en el origen #origen
+	  when flg_cast_u24m = 1 THEN 'CASTIGADOS U24M' -- ## filtro castigos ultimos 24 meses (gesti n) #pasado
+	  when flg_sld_jud_u24m = 1 THEN 'JUDICIAL U24M' -- ## filtro saldo judicial ultimos 24 meses (gesti n)  #pasado 
+	  when flg_sld_ref_u6m = 1 THEN 'REFINANCIADOS U6M' -- ## filtro refinanciado ultimos 6 meses (gesti n)  #pasado 
+	  when flg_mayor_cpp_u1m = 1 THEN 'MAYOR CPP PREVIO AL ALTA' -- ## filtro mayor a cpp (gesti n) #pasado 
+	  when flg_convenio = 1 OR flg_garant_hip = 1 THEN 'GARANTIA HIPOTECARIA Y CONVENIO' -- ## filtro convenio y garant a hipotecaria #origen      
+	  when flg_fraude = 1 THEN 'FRAUDE' -- ## filtro fraude #origen      
+	  when flg_entidades = 0 THEN 'ENTIDADES' -- ## filtro de entidades #origen 
+	  when flg_swap_u12m = 1 THEN 'SWAPS U12M' -- # filtro de swaps ultimos 12 meses  #pasado 
+	  when cc_default_desc_60_9 = '1.UNCASHED' THEN 'UNCASHED' --#futuro
+	  when cc_default_desc_60_9 = '3.INSUFICIENTE' THEN 'INSUFICIENTE' --#futuro
+	  when cc_default_desc_60_9 = '4.INDETERMINADO' THEN 'INDETERMINADO' --#futuro
+	  when flg_swap_9m = 1 THEN 'SWAPS P12M' -- # filtro de swaps proximos 12 meses #futuro
+	  when flg_repro_9m = 1 THEN 'REPRO P12M' -- # filtro de repros proximos 12 meses #futuro
+	  when target_60_9= 0 then 'BUENO'
+	  when target_60_9= 1 then 'MALO'
+	  end as flg_malo_9m
+
+,case when flg_edad = 0 THEN 'EDAD' -- ## filtro edad #origen
+	  when flg_banc_u12m = 1 THEN 'BANCARIZADOS U12M' -- ## filtro bancarizado ultimos 12 meses #pasado    
+	  when flg_cast_0m = 1 THEN 'CASTIGADOS EN EL ORIGEN' -- ## filtro castigados en el origen #origen
+	  when flg_sld_jud_0m = 1 THEN 'JUDICIAL EN EL ORIGEN' -- ## filtro judicial en el origen #origen
+	  when flg_sld_ref_0m = 1 THEN 'REFINANCIADOS EN EL ORIGEN' -- ## filtro refinanciados en el origen #origen
+	  when flg_sld_ree_0m = 1 THEN 'RESTRUCTURADOS EN EL ORIGEN' -- ## filtro restructurados en el origen #origen
+	  when flg_malos_origen = 1 THEN 'MALOS EN EL ORIGEN' -- ## filtro malos en el origen #origen
+	  when flg_cast_u24m = 1 THEN 'CASTIGADOS U24M' -- ## filtro castigos ultimos 24 meses (gesti n) #pasado
+	  when flg_sld_jud_u24m = 1 THEN 'JUDICIAL U24M' -- ## filtro saldo judicial ultimos 24 meses (gesti n)  #pasado 
+	  when flg_sld_ref_u6m = 1 THEN 'REFINANCIADOS U6M' -- ## filtro refinanciado ultimos 6 meses (gesti n)  #pasado 
+	  when flg_mayor_cpp_u1m = 1 THEN 'MAYOR CPP PREVIO AL ALTA' -- ## filtro mayor a cpp (gesti n) #pasado 
+	  when flg_convenio = 1 OR flg_garant_hip = 1 THEN 'GARANTIA HIPOTECARIA Y CONVENIO' -- ## filtro convenio y garant a hipotecaria #origen      
+	  when flg_fraude = 1 THEN 'FRAUDE' -- ## filtro fraude #origen   
+	  when flg_entidades = 0 THEN 'ENTIDADES' -- ## filtro de entidades #origen 
+	  when flg_swap_u12m = 1 THEN 'SWAPS U12M' -- # filtro de swaps ultimos 12 meses  #pasado 
+	  when cc_default_desc_60_12 = '1.UNCASHED' THEN 'UNCASHED' --#futuro
+	  when cc_default_desc_60_12 = '3.INSUFICIENTE' THEN 'INSUFICIENTE' --#futuro
+	  when cc_default_desc_60_12 = '4.INDETERMINADO' THEN 'INDETERMINADO' --#futuro
+	  when flg_swap_12m = 1 THEN 'SWAPS P12M' -- # filtro de swaps proximos 12 meses #futuro
+	  when flg_repro_12m = 1 THEN 'REPRO P12M' -- # filtro de repros proximos 12 meses #futuro
+	  when target_60_12= 0 then 'BUENO'
+	  when target_60_12= 1 then 'MALO'
+	  end as flg_malo_12m
+
+from tmp_altastc_po2 a
+left join tmp_altastc_pre_po3 b on a.tip_doc=b.tip_doc and a.key_value=b.key_value and a.codmes=b.codmes
+left join tmp_score c on a.key_value=c.key_value and a.tip_doc=c.tip_doc 
+)
+,tmp_tabla_flag as (
+select 
+date_format(date_parse(a.codmes,'%Y%m') + interval '+2' month,'%Y%m') as codmes
+,date_format(date_parse(a.codmes,'%Y%m') + interval '+0' month,'%Y%m')as codmes_scr
+,a.codmes as codmes_mrm
+,a.tip_doc
+,a.key_value as id_value
+,cast(a.puntuacion as integer) as score
+,'global' as segmento
+,cast(dm_tc_0m as integer) as nro_dm_m00
+,cast(dm_tc_1m as integer) as nro_dm_m01
+,cast(dm_tc_2m as integer) as nro_dm_m02
+,cast(dm_tc_3m as integer) as nro_dm_m03
+,cast(dm_tc_4m as integer) as nro_dm_m04
+,cast(dm_tc_5m as integer) as nro_dm_m05
+,cast(dm_tc_6m as integer) as nro_dm_m06
+,cast(dm_tc_7m as integer) as nro_dm_m07
+,cast(dm_tc_8m as integer) as nro_dm_m08
+,cast(dm_tc_9m as integer) as nro_dm_m09
+,cast(dm_tc_10m as integer) as nro_dm_m10
+,cast(dm_tc_11m as integer) as nro_dm_m11
+,cast(dm_tc_12m as integer) as nro_dm_m12
+,cast(dm_tc_0m as integer) as max_dm_00m
+,cast(max_dm_tc_3m as integer) as max_dm_03m
+,cast(max_dm_tc_6m as integer) as max_dm_06m
+,cast(max_dm_tc_9m as integer) as max_dm_09m
+,cast(max_dm_tc_12m as integer) as max_dm_12m
+,case when flg_cast_0m = 1 or flg_sld_jud_0m = 1 or flg_sld_ref_0m = 1 or flg_sld_ree_0m = 1 or flg_malos_origen = 1 then 1 else 0 end as flg_malo_orig
+,flg_sld_ref_0m as flg_rfnc_00m
+,null as flg_rfnc_03m
+,flg_sld_ref_6m as flg_rfnc_06m
+,flg_sld_ref_9m as flg_rfnc_09m
+,flg_sld_ref_12m as flg_rfnc_12m
+
+,flg_sld_ree_0m as flg_rstr_00m
+,null as flg_rstr_03m
+,flg_sld_ree_6m as flg_rstr_06m
+,flg_sld_ree_9m as flg_rstr_09m
+,flg_sld_ree_12m as flg_rstr_12m
+
+,flg_cast_0m as flg_cstg_00m
+,null as flg_cstg_03m
+,flg_cast_6m as flg_cstg_06m
+,flg_cast_9m as flg_cstg_09m
+,flg_cast_12m as flg_cstg_12m
+
+,flg_sld_jud_0m as flg_jdcl_00m
+,null as flg_jdcl_03m
+,flg_sld_jud_6m as flg_jdcl_06m
+,flg_sld_jud_9m as flg_jdcl_09m
+,flg_sld_jud_12m as flg_jdcl_12m
+,null as dsc_flg_malo_03m
+,flg_malo_6m as dsc_flg_malo_06m
+,flg_malo_9m as dsc_flg_malo_09m
+,flg_malo_12m as dsc_flg_malo_12m
+,nombre_instit_financiera
+,prelacion_00m
+,prelacion_06m
+,prelacion_09m
+,prelacion_12m
+,woe_prm_ddatelc12m
+,woe_lvl_edu_poten
+,woe_nro_tit_dist_ant_fec_ref
+,woe_prm_sldtippas_12m
+,woe_nro_otremprep_12m
+,woe_prm_dif_in_out_total_sol_6m
+,woe_ubigeo_cat
+,woe_flg_pasibk
+,woe_prm_trxrestaurant_12m
+,woe_flg_dependiente
+,woe_flg_conyuge
+,woe_prm_sld_tot_txs
+,woe_edad_reniec
+,woe_prm_sld_tot_alcancia_3m
+,woe_nro_incsldtippas_12m
+,woe_flg_informal_new
+,woe_cat_tipo_contribuyente
+,woe_min_pasctasld_12m
+,woe_beta_sldpc_u1a
+,woe_flg_replegal
+,woe_flg_veh
+,woe_sum_cash_in_total_solarizado
+,woe_prm_trxgasol12m
+,woe_nro_hijoshog
+,case when ( (flg_malo_12m in ('BUENO','MALO') and prelacion_12m = 1) or (flg_malo_9m in ('BUENO','MALO') and prelacion_09m = 1) or (flg_malo_6m in ('BUENO','MALO') and prelacion_06m = 1) ) and puntuacion is not null then 1 else 0 end as flg_per
+,case when flg_malo_12m in ('BUENO','MALO','UNCASHED','INSUFICIENTE','INDETERMINADO','REPRO P12M','SWAPS P12M') and prelacion_00m= 1 and puntuacion is not null then 1 else 0 end as flg_est
+,(localtimestamp - interval '5' hour) as fch_creacion
+,date_format(date_parse(a.codmes,'%Y%m') + interval '+2' month,'%Y%m')as p_codmes
+from tmp_altastc_po3 a
+)
+select
+a.codmes
+,a.codmes_scr
+,a.codmes_mrm
+,a.tip_doc
+,a.id_value
+,a.score
+,a.segmento
+,a.nro_dm_m00
+,a.nro_dm_m01
+,a.nro_dm_m02
+,a.nro_dm_m03
+,a.nro_dm_m04
+,a.nro_dm_m05
+,a.nro_dm_m06
+,a.nro_dm_m07
+,a.nro_dm_m08
+,a.nro_dm_m09
+,a.nro_dm_m10
+,a.nro_dm_m11
+,a.nro_dm_m12
+,a.max_dm_00m
+,a.max_dm_03m
+,a.max_dm_06m
+,a.max_dm_09m
+,a.max_dm_12m
+,a.flg_malo_orig
+,a.flg_rfnc_00m
+,a.flg_rfnc_03m
+,a.flg_rfnc_06m
+,a.flg_rfnc_09m
+,a.flg_rfnc_12m
+,a.flg_rstr_00m
+,a.flg_rstr_03m
+,a.flg_rstr_06m
+,a.flg_rstr_09m
+,a.flg_rstr_12m
+,a.flg_cstg_00m
+,a.flg_cstg_03m
+,a.flg_cstg_06m
+,a.flg_cstg_09m
+,a.flg_cstg_12m
+,a.flg_jdcl_00m
+,a.flg_jdcl_03m
+,a.flg_jdcl_06m
+,a.flg_jdcl_09m
+,a.flg_jdcl_12m
+,a.dsc_flg_malo_03m
+,a.dsc_flg_malo_06m
+,a.dsc_flg_malo_09m
+,a.dsc_flg_malo_12m
+,a.nombre_instit_financiera
+,a.prelacion_00m
+,a.prelacion_06m
+,a.prelacion_09m
+,a.prelacion_12m
+,a.woe_prm_ddatelc12m
+,a.woe_lvl_edu_poten
+,a.woe_nro_tit_dist_ant_fec_ref
+,a.woe_prm_sldtippas_12m
+,a.woe_nro_otremprep_12m
+,a.woe_prm_dif_in_out_total_sol_6m
+,a.woe_ubigeo_cat
+,a.woe_flg_pasibk
+,a.woe_prm_trxrestaurant_12m
+,a.woe_flg_dependiente
+,a.woe_flg_conyuge
+,a.woe_prm_sld_tot_txs
+,a.woe_edad_reniec
+,a.woe_prm_sld_tot_alcancia_3m
+,a.woe_nro_incsldtippas_12m
+,a.woe_flg_informal_new
+,a.woe_cat_tipo_contribuyente
+,a.woe_min_pasctasld_12m
+,a.woe_beta_sldpc_u1a
+,a.woe_flg_replegal
+,a.woe_flg_veh
+,a.woe_sum_cash_in_total_solarizado
+,a.woe_prm_trxgasol12m
+,a.woe_nro_hijoshog
+,a.flg_per
+,a.flg_est
+,a.fch_creacion
+,a.p_codmes
+from tmp_tabla_flag a

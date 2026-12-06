@@ -1,0 +1,48 @@
+{
+  "framework": "F1-F8 + Holdout OOT",
+  "universo": "Reenganche IBK",
+  "n_meses": 65,
+  "rango": "201902-202506",
+  "holdout_cutoff": "202210",
+  "n_train": 33,
+  "n_test": 32,
+  "lra": 0.06983379606276915,
+  "rho": 0.0332,
+  "funnel": {
+    "total": 37528,
+    "F1_relevancia": 0,
+    "F2_disponibilidad": 0,
+    "F3_correlacion_signo": 0,
+    "F4_granger": 0,
+    "F5_cointegracion": 0,
+    "F6_buenos_malos": 0,
+    "F7_robustez": 0,
+    "F8_regimen": 0
+  },
+  "regimen": {
+    "r2_min": 0.45,
+    "windows": {
+      "full": [
+        "201902",
+        "202506"
+      ],
+      "subida": [
+        "202101",
+        "202212"
+      ],
+      "bajada": [
+        "202301",
+        "202412"
+      ],
+      "reciente": [
+        "202401",
+        "202506"
+      ]
+    },
+    "r2_by_var": {}
+  },
+  "univariate_ranking": [],
+  "bivariados_validos": 0,
+  "bivariados_ranking": [],
+  "bivariados_by_holdout": []
+}

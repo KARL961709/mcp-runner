@@ -1,0 +1,82 @@
+{
+ "calibrador_bv": "isotonica",
+ "benchmark": [
+  {
+   "calib": "beta",
+   "ece": 0.01123,
+   "calce": 1.13179,
+   "q_maxEC": 0.47597,
+   "shape": 0.30411,
+   "mono": 0.0,
+   "roll_mu": 0.01183,
+   "roll_sd": 0.00482,
+   "gini": 0.4002
+  },
+  {
+   "calib": "platt",
+   "ece": 0.01165,
+   "calce": 1.12825,
+   "q_maxEC": 0.70556,
+   "shape": 0.51169,
+   "mono": 0.0,
+   "roll_mu": 0.0125,
+   "roll_sd": 0.00469,
+   "gini": 0.4002
+  },
+  {
+   "calib": "temperature",
+   "ece": 0.01662,
+   "calce": 1.19,
+   "q_maxEC": 0.45822,
+   "shape": 0.2254,
+   "mono": 0.0,
+   "roll_mu": 0.01586,
+   "roll_sd": 0.00296,
+   "gini": 0.4002
+  },
+  {
+   "calib": "isotonica",
+   "ece": 0.01129,
+   "calce": 1.13515,
+   "q_maxEC": 0.35386,
+   "shape": 0.19267,
+   "mono": 0.0,
+   "roll_mu": 0.0116,
+   "roll_sd": 0.00462,
+   "gini": 0.39983
+  },
+  {
+   "calib": "isotonica_suave",
+   "ece": 0.01147,
+   "calce": 1.14446,
+   "q_maxEC": 0.60008,
+   "shape": 0.39811,
+   "mono": 0.0,
+   "roll_mu": 0.01201,
+   "roll_sd": 0.00477,
+   "gini": 0.4002
+  },
+  {
+   "calib": "bbq",
+   "ece": 0.01186,
+   "calce": 1.13683,
+   "q_maxEC": 0.38737,
+   "shape": 0.22039,
+   "mono": 0.00503,
+   "roll_mu": 0.01185,
+   "roll_sd": 0.00494,
+   "gini": 0.39976
+  },
+  {
+   "calib": "binning",
+   "ece": 0.01143,
+   "calce": 1.13641,
+   "q_maxEC": 0.40664,
+   "shape": 0.2378,
+   "mono": 0.0,
+   "roll_mu": 0.01144,
+   "roll_sd": 0.00505,
+   "gini": 0.3963
+  }
+ ]
+}

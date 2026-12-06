@@ -1,0 +1,43 @@
+======================================================================
+  MACRO SELECCION F1-F8 — Reenganche IBK
+======================================================================
+RD REE: 65 meses (excl COVID)
+  Rango: 201902 — 202506
+  RD media: 12.08%
+  LRA: 6.9834%, ρ: 0.033200
+  Macro variables: 37528
+  Meses overlap: 65
+  Train: 33m (≤202210), Test: 32m (>202210)
+
+F1 PASS: 0 / 37528
+F2 PASS: 0
+F4 PASS: 0
+F5 PASS: 0
+F6 PASS: 0
+F7 PASS: 0
+F8 robustez PASS: 0
+F8 regimen PASS: 0 (R2>=0.45 en las 4 ventanas)
+
+======================================================================
+  HOLDOUT OOT EVALUATION
+======================================================================
+
+Rank  Variable                                           R²_full  R²_OOT   MAE_OOT    Bias_OOT   DW     ADF_r    Granger  Sign% 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+======================================================================
+  EVALUACION BIVARIADA
+======================================================================
+Pares evaluados: 0
+Bivariados validos: 0
+
+======================================================================
+  COMPARISON: CURRENT CONFIG vs NEW
+======================================================================
+Current config (IPC_Lima_var_12m_lag5_ma6) FAILED at F1
+
+Persistido: C:\Users\CARLOS\Documents\2026\GDM\Calibración\New\TCNOBANK\ENTREGA_TCNB\Resultados\json\macro_selection_f1_f8.json
+
+======================================================================
+  DONE — MACRO SELECCION F1-F8 Reenganche IBK
+======================================================================

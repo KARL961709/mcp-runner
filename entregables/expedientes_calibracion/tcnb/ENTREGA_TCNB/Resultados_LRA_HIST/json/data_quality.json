@@ -1,0 +1,51 @@
+{
+  "product": "TC No Bancarizado",
+  "master_shape": [
+    1690263,
+    105
+  ],
+  "poblacion": {
+    "clean_mode": "clean",
+    "expr": "flg_clean == 1",
+    "master_n": 1690263,
+    "master_scope99": 1268032,
+    "master_dirty": 20281,
+    "poblacion_n": 401950
+  },
+  "filters_applied": {
+    "rd_hist": "poblacion & codmes [201902,202506] & target_12m.notna()",
+    "z1": "poblacion & codmes [202303,202506] & pd.notna() & target_12m.notna()",
+    "z2": "poblacion & codmes [202507,202605] & pd.notna()",
+    "note": "El maestro reconstruido NO viene pre-filtrado: trae el perimetro reenganche completo con la poblacion como columna (flg_clean). El recorte se aplica aqui via config.filtro_poblacion(). flg_calib ya no es \"es reenganche\" sino \"entra al fit\", y se verifica contra el recorte de Z1 en vez de asumirse."
+  },
+  "z1_n": 103656,
+  "z2_n": 39642,
+  "rd_hist_n": 359518,
+  "z1_rd": 0.10777957860615883,
+  "z1_gini": null,
+  "z1_score_mean": 0.11105401073743477,
+  "z1_codmes_range": [
+    "202303",
+    "202506"
+  ],
+  "z2_codmes_range": [
+    "202507",
+    "202605"
+  ],
+  "driver_stats": {
+    "nodo_final": {
+      "N1": {
+        "n": 18802,
+        "rd": 0.05313264546324859
+      },
+      "N2": {
+        "n": 30014,
+        "rd": 0.08386086492969948
+      },
+      "N3": {
+        "n": 54840,
+        "rd": 0.13960612691466084
+      }
+    }
+  }
+}

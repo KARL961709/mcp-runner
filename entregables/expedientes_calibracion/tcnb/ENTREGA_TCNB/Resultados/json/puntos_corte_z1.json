@@ -1,0 +1,21 @@
+{
+  "ventana_ajuste": "Z1 COMPLETO 202303-202506",
+  "umbrales": [
+    968,
+    940,
+    912,
+    898,
+    870
+  ],
+  "apetitos": [
+    0.019,
+    0.046,
+    0.076,
+    0.094,
+    0.118
+  ],
+  "costo": 0.5466119691630149,
+  "n_combinaciones_validas": 497145,
+  "cruces_rd_mensuales": 13,
+  "meses": 28
+}

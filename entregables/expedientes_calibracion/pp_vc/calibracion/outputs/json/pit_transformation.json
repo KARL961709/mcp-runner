@@ -1,0 +1,106 @@
+{
+  "rho": 0.0332,
+  "lambda": 1.0,
+  "lambda_src": "fijado 1 (overlay conservador; MLE=0.33<0.5 por IPC casi plano en Z1)",
+  "lambda_mle_z1": 0.3309391533091756,
+  "lambda_tabla": {
+    "0 (sin macro)": {
+      "lambda": 0.0,
+      "ec_abs_mean": 0.06581837268988151,
+      "V": 16,
+      "A": 3,
+      "R": 0,
+      "pd_media_z1": 0.07567504016930386,
+      "pd_fwd_z2": 0.08107268229945629
+    },
+    "MLE=0.33": {
+      "lambda": 0.3309391533091756,
+      "ec_abs_mean": 0.0574631982482948,
+      "V": 17,
+      "A": 2,
+      "R": 0,
+      "pd_media_z1": 0.07567504016930032,
+      "pd_fwd_z2": 0.08152894670896536
+    },
+    "1 (TCNB)": {
+      "lambda": 1.0,
+      "ec_abs_mean": 0.062499942775861704,
+      "V": 15,
+      "A": 4,
+      "R": 0,
+      "pd_media_z1": 0.07567504016929609,
+      "pd_fwd_z2": 0.0825308476646292
+    }
+  },
+  "beta_panel": 0.05276735811143045,
+  "beta_ibk": 0.05269466547979001,
+  "mu_ipc": 2.419998575989095,
+  "cap": [
+    -0.0337589445558987,
+    0.32372896766497145
+  ],
+  "calibrador_por_subproducto": {
+    "PP_CD": "isotonica",
+    "PP_FACIL": "beta"
+  },
+  "malos_min_nodo": 30,
+  "ec_pit_asentado": 0.062499942775861704,
+  "lra": {
+    "('ti_nodo', 'PP_FACIL', 'DEP', 'NODO 3')": {
+      "lra": 0.0900628345357226,
+      "malos": 387,
+      "n": 4297
+    },
+    "('ti_nodo', 'PP_FACIL', 'NO_DEP', 'NODO 3')": {
+      "lra": 0.11004716981132076,
+      "malos": 2333,
+      "n": 21200
+    },
+    "('ti_nodo', 'PP_FACIL', 'NO_DEP', 'NODO 1')": {
+      "lra": 0.058845747091705695,
+      "malos": 779,
+      "n": 13238
+    },
+    "('ti_nodo', 'PP_FACIL', 'DEP', 'NODO 1')": {
+      "lra": 0.03974787754051968,
+      "malos": 309,
+      "n": 7774
+    },
+    "('ti_nodo', 'PP_FACIL', 'DEP', 'NODO 2')": {
+      "lra": 0.0713075619898352,
+      "malos": 463,
+      "n": 6493
+    },
+    "('ti_nodo', 'PP_FACIL', 'NO_DEP', 'NODO 2')": {
+      "lra": 0.07993443863077603,
+      "malos": 1268,
+      "n": 15863
+    },
+    "('ti_nodo', 'PP_CD', 'NO_DEP', 'NODO 2')": {
+      "lra": 0.04227184045089963,
+      "malos": 195,
+      "n": 4613
+    },
+    "('nodo', 'PP_CD', 'NODO 1')": {
+      "lra": 0.01289134438305709,
+      "malos": 28,
+      "n": 2172
+    },
+    "('ti_nodo', 'PP_CD', 'DEP', 'NODO 2')": {
+      "lra": 0.03440621531631521,
+      "malos": 31,
+      "n": 901
+    }
+  },
+  "semaforo_pooled_asentado": {
+    "V": 15,
+    "A": 4,
+    "R": 0
+  },
+  "semaforo_celda_fina": {
+    "V": 9,
+    "A": 0,
+    "R": 1,
+    "anticons_<-10": 0
+  }
+}

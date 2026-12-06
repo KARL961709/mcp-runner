@@ -1,0 +1,6 @@
+02 Vasicek rho TC No Bancarizado | fuente=ciclo_comun_panel | Var=0.025004 | rho_raw=0.024394 | rho_final=0.033200 (PISO Basel) | meses=71
+  contraste: rho sobre la RD de IBK sola = 0.044315 (Var=0.046369, 65 meses) — incluye politica propia, no es sistemico
+  N1      rho_raw=0.054542 -> rho_final=0.054542 (29 meses)
+  N2      rho_raw=0.037289 -> rho_final=0.037289 (53 meses)
+  N3      rho_raw=0.040064 -> rho_final=0.040064 (65 meses)
+  export: vasicek_rho.json

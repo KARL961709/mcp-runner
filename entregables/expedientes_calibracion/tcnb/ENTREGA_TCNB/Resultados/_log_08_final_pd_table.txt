@@ -1,0 +1,2 @@
+08 Tabla final TC No Bancarizado | total=143,298 | Z1=103,656 | Z2=39,642 | PD_pit Z1=9.7743% Z2=8.0944%
+  export: pd_final.parquet, pd_summary_drivers.csv, pd_mensual_final.csv, pd_final.json

@@ -1,0 +1,7 @@
+03 Factor TC No Bancarizado | panel 5x71 meses (355 celdas) | ciclo sd=0.1581
+  macro vs ciclo comun: b=+0.06010 (p=3.46e-11) dR2=+0.333  mitades +0.0666 / +0.0344
+  IBK: meses_fit=28 | R2=0.9650 | DW=1.924 | ADF_resid p=0.0000 | MAE=53.0 bps
+  factor PD b=1.326 (p=1.43e-05)   carga sobre el ciclo=+0.7284 (p=8.77e-10)   escalones tra=-0.1148 post=-0.0864
+  aporte de la macro sobre el modelo sin ella: dR2 +0.1502  dAIC -44.6
+  ft centrado con UNA constante (-0.0500) | Z1 media +0.00000 | Z2 media -0.05576 | Z2 cohortes sin macro: 0
+  export: ft_calendario.csv, macro_model.json

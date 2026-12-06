@@ -1,0 +1,33 @@
+{
+  "product": "TC No Bancarizado",
+  "calibration_method": "beta_cal_additive_probit_driver",
+  "pit_method": "vasicek_individual",
+  "rho_global": 0.0332,
+  "rho_method": "constant",
+  "rho_basel_ref": 0.032209292121077024,
+  "rho_range": [
+    0.0332,
+    0.0332
+  ],
+  "lambda_pit": 1.0,
+  "z1_n": 103656,
+  "z2_n": 39642,
+  "pd_pit_mean_z1": 0.12002192460895501,
+  "pd_pit_mean_z2": 0.10387784986353478,
+  "ft_source": "estimated_univariate",
+  "f_cap_quantile": 0.95,
+  "f_cap_lo": -0.7255651580390372,
+  "f_cap_hi": 0.2705294769124825,
+  "f_cap_n_capped": 14,
+  "z1_driver_coefs": {
+    "delta_0": 0.10583769619027514,
+    "driver_betas": {
+      "seg_arq_salud=C": 0.019791219472672664
+    },
+    "selected_drivers": [
+      "seg_arq_salud"
+    ],
+    "selection_method": "sequential_greedy",
+    "selection_threshold_bps": 30.0
+  }
+}

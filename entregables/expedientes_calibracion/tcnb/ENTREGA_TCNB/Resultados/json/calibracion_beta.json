@@ -1,0 +1,51 @@
+{
+  "product": "TC No Bancarizado",
+  "method": "beta_calibration_kull_2017",
+  "segmentation": "nodo_final",
+  "segments": {
+    "N1": {
+      "a": 1.8256925084462583,
+      "b": 0.07945411604754334,
+      "m": 1.4695148039110646,
+      "probit_delta": -0.16035508062384224,
+      "level_gap_bps": 128.46725983711318,
+      "lra": 0.040285919479537254,
+      "pd_cal_mean": 0.05313264546324857,
+      "pd_ttc_mean": 0.04028591947953716,
+      "n": 18802,
+      "rd_obs": 0.05313264546324859,
+      "monotonic": true,
+      "restriccion_monotona_activa": false
+    },
+    "N2": {
+      "a": 1.4643579021216169,
+      "b": 0.0,
+      "m": 0.9026034410134566,
+      "probit_delta": -0.2666897825698342,
+      "level_gap_bps": 307.53897324908684,
+      "lra": 0.05310696757816051,
+      "pd_cal_mean": 0.0838608649030692,
+      "pd_ttc_mean": 0.053106967578160504,
+      "n": 30014,
+      "rd_obs": 0.08386086492969948,
+      "monotonic": true,
+      "restriccion_monotona_activa": true
+    },
+    "N3": {
+      "a": 1.3276667783992755,
+      "b": 0.0,
+      "m": 0.9491762239891829,
+      "probit_delta": -0.2740820643164526,
+      "level_gap_bps": 477.7331141151239,
+      "lra": 0.09183281542887808,
+      "pd_cal_mean": 0.13960612684039048,
+      "pd_ttc_mean": 0.09183281542887808,
+      "n": 54840,
+      "rd_obs": 0.13960612691466084,
+      "monotonic": true,
+      "restriccion_monotona_activa": true
+    }
+  },
+  "level_check_threshold_bps": 0.0,
+  "betacal_monotone": true
+}

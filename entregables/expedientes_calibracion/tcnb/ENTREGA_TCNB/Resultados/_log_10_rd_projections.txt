@@ -1,0 +1,12 @@
+   [GLOBAL] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+10 Chain-ladder TC No Bancarizado | cohortes=88 | factores=11 | proyecciones=6 | RD12_proj media=7.152%
+   [nodo_final=N1] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+   [nodo_final=N2] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+   [nodo_final=N3] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+   [seg_arq_salud=A] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+   [seg_arq_salud=B] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+   [seg_arq_salud=C] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+   [seg_arq_salud=D] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+   [seg_arq_salud=E] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+   [seg_arq_salud=F] cohortes sin proyeccion: 5 (fuera_horizonte=5)
+  export: rd_projections.json, rd_projections.csv (60 filas)

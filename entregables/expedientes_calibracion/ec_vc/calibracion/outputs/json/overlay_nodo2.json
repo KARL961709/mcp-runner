@@ -1,0 +1,13 @@
+{
+ "w": 0.5,
+ "cutoff_codmes": "202508",
+ "shift_full": {
+  "DEP|NODO 2": -0.1609299,
+  "NO_DEP|NODO 2": -0.12092479
+ },
+ "overlay": {
+  "DEP|NODO 2": -0.08046495,
+  "NO_DEP|NODO 2": -0.06046239
+ },
+ "sustento": "backtest OOS NODO 2 +24/33pct en 202508-10 vs obs-12m-equiv; forward-only; ancla intacta"
+}

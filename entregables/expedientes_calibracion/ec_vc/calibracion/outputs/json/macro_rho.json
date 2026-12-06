@@ -1,0 +1,15 @@
+{
+ "rho": 0.0332,
+ "rho_raw": 0.009495,
+ "rho_ex_covid": 0.0517,
+ "rho_ex_both": 0.034622,
+ "rho_detrend": 0.009495,
+ "lambda_desplegado": 2.75,
+ "beta_panel": 0.036977,
+ "mu": 3.349525,
+ "cap_lo": -0.063628,
+ "cap_hi": 0.128595,
+ "sqrt_1_rho": 0.98326,
+ "macro_reusada_de": "TC",
+ "lambda_criterio": "OOS rolling one-step (min forward|EC|); MLE=1.86"
+}
