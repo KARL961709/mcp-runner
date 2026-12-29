@@ -1,0 +1,143 @@
+/* =====================================================================
+   Formato documento metodológico Interbank — A4 para impresión (Chrome)
+   Paleta Interbank 2026: verde #05BE50 (identidad), #067A38 (texto verde AA),
+   tinta #0F191E, neutros #ECEDED #D9DADB #878C8F, azul #0039A6, celeste #64B4E6
+   ===================================================================== */
+/* Poppins (SIL Open Font License 1.1): carpeta fonts/ junto a este archivo */
+@font-face { font-family: "Poppins"; src: url("fonts/Poppins-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Poppins"; src: url("fonts/Poppins-Medium.ttf"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "Poppins"; src: url("fonts/Poppins-SemiBold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Poppins"; src: url("fonts/Poppins-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Poppins"; src: url("fonts/Poppins-Italic.ttf"); font-weight: 400; font-style: italic; }
+
+:root {
+  --verde: #05BE50; --verde-t: #067A38; --verde-claro: #E6F8EE; --verde-borde: #9FE3BC;
+  --tinta: #0F191E; --gris1: #ECEDED; --gris2: #D9DADB; --gris3: #878C8F; --gris-t: #4A5257;
+  --azul: #0039A6; --azul2: #3361B8; --azul-claro: #EAF0FA; --celeste: #64B4E6;
+  --ambar: #B7791F; --ambar-claro: #FBF3E4; --rojo: #B42318;
+}
+
+@page {
+  size: A4; margin: 22mm 18mm 20mm 18mm;
+  @top-left { content: "{{ENCABEZADO_IZQ}}"; font: 500 7.5pt "Poppins"; color: #878C8F; }
+  @top-right { content: "{{ENCABEZADO_DER}}"; font: 500 7.5pt "Poppins"; color: #067A38; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 500 7.5pt "Poppins"; color: #878C8F; }
+  @bottom-left { content: "{{PIE_IZQ}}"; font: 400 7pt "Poppins"; color: #878C8F; }
+}
+@page portada { margin: 0; @top-left { content: none; } @top-right { content: none; } @bottom-right { content: none; } @bottom-left { content: none; } }
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: "Poppins", sans-serif; font-size: 9.4pt; line-height: 1.58; color: var(--tinta); hyphens: auto; }
+p { margin: 0 0 7pt; text-align: justify; }
+strong { font-weight: 600; }
+em { font-style: italic; }
+code, .mono { font-family: "Consolas", "Cascadia Mono", monospace; font-size: 8.3pt; background: var(--gris1); padding: 0 3px; border-radius: 2px; overflow-wrap: anywhere; }
+a { color: var(--azul); text-decoration: none; }
+sup.ref { font-size: 6.5pt; color: var(--azul); }
+
+/* ---------- Portada ---------- */
+.portada { page: portada; height: 296.5mm; width: 100%; position: relative; overflow: hidden; break-after: page;
+  background: linear-gradient(160deg, #0F191E 0%, #13262c 55%, #0b3a24 100%); color: #fff; }
+.portada .franja { position: absolute; left: 0; top: 0; bottom: 0; width: 9mm; background: var(--verde); }
+.portada .marca { position: absolute; top: 22mm; left: 24mm; font: 700 15pt "Poppins"; letter-spacing: .5px; }
+.portada .marca span { color: var(--verde); }
+.portada .area { position: absolute; top: 31mm; left: 24mm; font: 500 8.5pt "Poppins"; color: #B9C2C6; letter-spacing: 2px; text-transform: uppercase; }
+.portada .bloque { position: absolute; left: 24mm; right: 22mm; top: 92mm; }
+.portada .tipo { font: 600 9pt "Poppins"; color: var(--verde); letter-spacing: 3px; text-transform: uppercase; margin-bottom: 6mm; }
+.portada h1 { font: 700 30pt/1.12 "Poppins"; margin: 0 0 5mm; color: #fff; }
+.portada .sub { font: 400 12.5pt/1.45 "Poppins"; color: #D5DCDF; max-width: 150mm; }
+.portada .ficha { position: absolute; left: 24mm; right: 22mm; bottom: 26mm; display: grid; grid-template-columns: 1fr 1fr; gap: 4mm 10mm;
+  border-top: 1px solid rgba(255,255,255,.18); padding-top: 7mm; }
+.portada .ficha div { font: 400 8.6pt/1.4 "Poppins"; color: #E6EBED; }
+.portada .ficha b { display: block; font: 600 7pt "Poppins"; letter-spacing: 1.6px; text-transform: uppercase; color: var(--verde); margin-bottom: 1mm; }
+.portada svg.olas { position: absolute; right: 0; top: 40mm; width: 130mm; opacity: .16; }
+
+/* ---------- Encabezados ---------- */
+h2 { font: 700 15pt/1.2 "Poppins"; color: var(--tinta); margin: 0 0 4mm; padding-top: 1mm; break-after: avoid; }
+h2 .num { color: var(--verde); margin-right: 3mm; }
+section.cap { break-before: page; }
+section.cap > h2 { border-bottom: 2.5px solid var(--verde); padding-bottom: 2.5mm; margin-bottom: 5mm; }
+h3 { font: 600 11pt/1.3 "Poppins"; color: var(--verde-t); margin: 6mm 0 2.5mm; break-after: avoid; }
+h4 { font: 600 9.6pt "Poppins"; color: var(--tinta); margin: 4mm 0 1.5mm; break-after: avoid; }
+.lead { font-size: 10.4pt; line-height: 1.55; color: var(--gris-t); }
+
+/* ---------- Índice ---------- */
+.indice ol { list-style: none; padding: 0; margin: 0; counter-reset: c; }
+.indice li { display: flex; align-items: baseline; padding: 2.2mm 0; border-bottom: 1px solid var(--gris1); font-size: 10pt; }
+.indice li .n { color: var(--verde-t); font-weight: 600; width: 10mm; }
+.indice li .t { flex: 1; }
+
+/* ---------- Cajas ---------- */
+.caja { border-radius: 6px; padding: 3.5mm 4.5mm; margin: 4mm 0; break-inside: avoid; }
+.caja > .tit { font: 600 7.6pt "Poppins"; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 1.5mm; }
+.caja p:last-child { margin-bottom: 0; }
+.def { background: var(--verde-claro); border-left: 4px solid var(--verde); }
+.def > .tit { color: var(--verde-t); }
+.ej { background: var(--azul-claro); border-left: 4px solid var(--azul); }
+section.cap .ej p { font-size: 8.6pt; line-height: 1.5; margin-bottom: 4pt; }
+.ej .katex-display { margin: 1.5mm 0; font-size: 0.98em; }
+.ej > .tit { color: var(--azul); }
+.nota { background: var(--ambar-claro); border-left: 4px solid var(--ambar); }
+.nota > .tit { color: var(--ambar); }
+.clave { background: var(--tinta); color: #fff; }
+.clave > .tit { color: var(--verde); }
+.clave p { color: #E6EBED; }
+
+/* ---------- KPIs ---------- */
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 4mm 0 5mm; break-inside: avoid; }
+.kpi { border: 1px solid var(--gris2); border-top: 3px solid var(--verde); border-radius: 5px; padding: 2.8mm 3mm; }
+.kpi .v { font: 700 16pt/1.1 "Poppins"; color: var(--tinta); }
+.kpi .l { font: 400 7.6pt/1.35 "Poppins"; color: var(--gris-t); margin-top: 1mm; }
+
+/* ---------- Cuadros ---------- */
+table { width: 100%; border-collapse: collapse; margin: 3mm 0 2mm; font-size: 8.3pt; line-height: 1.4; break-inside: avoid; }
+thead th { background: var(--tinta); color: #fff; font-weight: 600; text-align: left; padding: 2mm 2.2mm; font-size: 7.8pt; }
+thead th:first-child { border-top-left-radius: 4px; } thead th:last-child { border-top-right-radius: 4px; }
+tbody td { padding: 1.7mm 2.2mm; border-bottom: 1px solid var(--gris2); vertical-align: top; }
+tbody tr:nth-child(even) td { background: #F7F8F8; }
+tbody tr { break-inside: avoid; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.total td { font-weight: 600; border-top: 1.5px solid var(--tinta); background: #fff !important; }
+.cap-t { font: 600 7.8pt "Poppins"; color: var(--gris-t); margin: 4mm 0 0; }
+.cap-t b { color: var(--verde-t); }
+.fuente { font-size: 7.2pt; color: var(--gris3); margin: 1mm 0 4mm; }
+
+/* ---------- Figuras ---------- */
+figure { margin: 4mm 0; break-inside: avoid; }
+figure img { width: 100%; display: block; border-radius: 4px; }
+figure.media img { width: 78%; margin: 0 auto; }
+figure.chica img { width: 62%; margin: 0 auto; }
+figcaption { font-size: 7.8pt; color: var(--gris-t); margin-top: 2mm; line-height: 1.45; }
+figcaption b { color: var(--verde-t); }
+
+/* ---------- Fórmulas ---------- */
+.formula { background: #FAFBFB; border: 1px solid var(--gris2); border-radius: 5px; padding: 3mm 4mm; margin: 3mm 0; display: flex; align-items: center; break-inside: avoid; }
+.formula .eq { flex: 1; text-align: center; font-size: 10.5pt; }
+.formula .nro { color: var(--gris3); font-size: 8pt; width: 10mm; text-align: right; }
+
+/* ---------- Pasos / flujo ---------- */
+.pasos { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2mm; margin: 4mm 0; break-inside: avoid; }
+.paso { background: var(--gris1); border-radius: 5px; padding: 2.6mm; position: relative; }
+.paso .k { font: 700 13pt "Poppins"; color: var(--verde); }
+.paso .t { font: 600 8pt/1.3 "Poppins"; }
+.paso .d { font: 400 7.2pt/1.35 "Poppins"; color: var(--gris-t); margin-top: 1mm; }
+
+.dos { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 5mm; align-items: start; }
+.dos.mapa { grid-template-columns: minmax(0,1.15fr) minmax(0,0.85fr); }
+.chip { display: inline-block; font: 600 7pt "Poppins"; padding: .4mm 2mm; border-radius: 10px; background: var(--gris1); color: var(--tinta); }
+.chip.v { background: var(--verde-claro); color: var(--verde-t); }
+.chip.a { background: var(--azul-claro); color: var(--azul); }
+ul, ol { margin: 0 0 7pt; padding-left: 5mm; } li { margin-bottom: 1.2mm; }
+/* Paleta oficial R0..R5 del score directo (mapa_fen_v3 / presentacion_metodologia_FEN) */
+.r0{background:#e2e8ee}.r1{background:#ffe2a8}.r2{background:#ffbf6b}.r3{background:#fb8c3c}.r4{background:#ed5a25;color:#fff}.r5{background:#b81e16;color:#fff}
+.rbadge { display:inline-block; min-width: 8mm; text-align:center; font-weight:600; border-radius:3px; padding:0 1.5mm; }
+.salto { break-before: page; }
+.evitar { break-inside: avoid; }
+
+/* Sección compacta: para cerrar un capítulo en un número fijo de páginas (<section class="cap compacta">) */
+section.compacta p, section.compacta li { font-size: 8.8pt; line-height: 1.5; margin-bottom: 5pt; }
+section.compacta h4 { margin: 3mm 0 1mm; }
+section.compacta .caja { margin: 2.5mm 0; padding: 3mm 4mm; }
+section.compacta .pasos { margin: 3mm 0; }
+section.compacta .formula { margin: 2mm 0; padding: 2mm 4mm; }

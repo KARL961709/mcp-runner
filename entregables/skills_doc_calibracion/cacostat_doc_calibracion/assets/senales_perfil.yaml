@@ -1,0 +1,169 @@
+# Senales de perfil: que piezas metodologicas trae el expediente.
+#
+# Una pieza presente ENCIENDE las secciones que declara `seccion`. Una pieza ausente las apaga,
+# y el documento no las lleva: ese es el mecanismo que hace generico al documento.
+#
+# `patron` es una expresion regular que se busca, sin distinguir mayusculas, en los archivos de
+# texto del expediente, limitada a los roles de `ambito`. Un golpe basta para marcar presente,
+# pero un solo golpe se reporta como senal debil y hay que confirmarlo a mano.
+#
+# La deteccion NO decide: propone. Lo que no se ve se pregunta, y lo que se ve con un solo golpe
+# se confirma. Un falso negativo deja fuera un capitulo entero, asi que ante la duda se pregunta.
+
+- pieza: capa_dirty
+  pregunta: "El universo se parte en mas de una capa (elegible / no elegible para modelamiento)?"
+  seccion: "1.5, 8, 8.1-8.7, 12.2"
+  patron: "flg_clean|capa[ _]?dirty|(?<![a-z])dirty(?![a-z])"
+  ambito: pipeline,script_sql,metadata
+
+- pieza: celdas_multiples
+  pregunta: "El nivel se ancla en mas de una celda, o hay una sola?"
+  seccion: "1.4, 6.3"
+  patron: "por_celda|delta_celda|celdas?_coef|(?<![a-z])celda|segmento_ancla"
+  ambito: pipeline,metadata,fuente
+
+- pieza: panel_de_entidades
+  pregunta: "La sensibilidad al ciclo se estima con un panel de entidades?"
+  seccion: "5, 5.1-5.9"
+  patron: "(?<![a-z])panel(?![a-z])|cod_?ent(?![a-z])|entidad|beta_panel"
+  ambito: pipeline,metadata,fuente
+
+- pieza: macro_propia
+  pregunta: "La calibracion estima su propia relacion con la macro, o la hereda de otro producto?"
+  seccion: "4, 4.1-4.6, 5"
+  patron: "macro|inflaci|(?<![a-z])ipc(?![a-z])|(?<![a-z])pbi(?![a-z])|factor_ciclo|(?<![a-z])f_?t(?![a-z])"
+  ambito: pipeline,metadata,fuente
+
+- pieza: embudo_macro
+  pregunta: "Se eligio la variable macro con un barrido sobre un catalogo de series?"
+  seccion: "4.4"
+  patron: "embudo|cat.logo|barrido|candidatas|(?<![a-z])f[1-8](?![0-9a-z])|granger|cointegra"
+  ambito: pipeline,metadata
+
+- pieza: macro_proyectada
+  pregunta: "El factor de ciclo consume meses proyectados?"
+  seccion: "4.7"
+  patron: "proy[_ ]?base|proyectad|senda|escenario"
+  ambito: pipeline,metadata,fuente
+
+- pieza: proyector_de_madurez
+  pregunta: "Hay tramo con score publicado y objetivo aun inmaduro?"
+  seccion: "9, 9.1-9.4"
+  patron: "madurez|inmadur|chain.?ladder|factor(es)?_desarrollo|proyector|sin objetivo"
+  ambito: pipeline,script_sql
+
+- pieza: ajuste_por_regimen
+  pregunta: "Hay un ajuste de nivel que se activa a partir de cierta fecha o regimen?"
+  seccion: "8.3, 8.4"
+  patron: "regimen|uplift|desde_codmes|quiebre|break"
+  ambito: pipeline,metadata
+
+- pieza: ajuste_por_nodo
+  pregunta: "Hay un termino de nivel adicional para un segmento concreto?"
+  seccion: "8.3, 8.4, 8.7"
+  patron: "nodo|uplift|delta_extra|ajuste_segmento"
+  ambito: pipeline,metadata
+
+- pieza: margen_de_conservadurismo
+  pregunta: "Se calculo un margen de conservadurismo? Se aplico?"
+  seccion: "6.4, 11.7"
+  patron: "(?<![a-z])moc(?![a-z])|margen de conservadurismo|conservadurismo"
+  ambito: pipeline,metadata,documento
+
+- pieza: benchmark_de_calibradores
+  pregunta: "Se compararon varias familias de calibrador antes de elegir?"
+  seccion: "6.1"
+  patron: "platt|beta_?cal|isoton|logistic_?cal|benchmark"
+  ambito: pipeline,metadata
+
+- pieza: correlacion_activos
+  pregunta: "La forma funcional lleva correlacion de activos (Vasicek) o es afin?"
+  seccion: "3.3, 11.1"
+  patron: "(?<![a-z])rho(?![a-z])|correlaci.n de activos|vasicek"
+  ambito: pipeline,metadata
+
+- pieza: banda_de_vasicek
+  pregunta: "El calce se juzga contra una banda de azar?"
+  seccion: "3.6, 10.2"
+  patron: "(?<![a-z])banda|vasicek|(?<![a-z0-9])p9?5(?![0-9])|percentil"
+  ambito: pipeline
+
+- pieza: semaforo_de_seguimiento
+  pregunta: "Hay semaforo y umbrales de seguimiento en produccion?"
+  seccion: "10, 10.1-10.6"
+  patron: "semaforo|verde|ambar|alerta|umbral"
+  ambito: pipeline,metadata
+
+- pieza: varios_submodelos
+  pregunta: "La calibracion cubre mas de un producto o submodelo?"
+  seccion: "C, D"
+  patron: "cant_sub_models.{0,4}[2-9]|productos_por_rama.{0,4}[2-9]|sub_?modelo"
+  ambito: metadata,pipeline
+
+- pieza: contraste_de_familia
+  pregunta: "Hay otros productos calibrados con los que contrastar los parametros?"
+  seccion: "C, D"
+  patron: "familia|coeficientes_finales|otros? productos?"
+  ambito: metadata,fuente,pipeline
+
+- pieza: evidencia_reproducible
+  pregunta: "Las cifras del documento salen de scripts que se pueden volver a correr?"
+  seccion: "14.2"
+  patron: "(^|/)(ev_|fig_)"
+  ambito: evidencia,pipeline
+
+- pieza: matriz_de_fuentes
+  pregunta: "Viaja la Matriz de Fuentes del modelo?"
+  seccion: "2.2, B"
+  patron: "matriz[_ ]de[_ ]fuentes"
+  ambito: gobierno,documento,metadata
+
+- pieza: diccionario_de_datos
+  pregunta: "Viaja el Diccionario de Datos del modelo?"
+  seccion: "2.2, 15, B"
+  patron: "diccionario[_ ]de[_ ]datos"
+  ambito: gobierno,documento,metadata
+
+- pieza: ficha_tecnica
+  pregunta: "Existe ya la Ficha Tecnica con los criterios C-01..C-16 del Manual?"
+  seccion: "Ficha"
+  patron: "ficha[_ ]t.cnica"
+  ambito: gobierno,metadata,documento
+
+# --- piezas anadidas tras medir las siete calibraciones (sintesis 2026-12-28) ---
+
+- pieza: carga_de_ciclo_escalar
+  pregunta: "Hay una carga de ciclo (lambda) que multiplique el factor? Con uno o con dos valores?"
+  seccion: "7.1, 7.2, 11.3"
+  patron: "lambda|(?<![a-z])lam(?![a-z])|carga de ciclo|lam_mle|lambda_analysis"
+  ambito: pipeline,metadata,script_sql
+
+- pieza: exclusiones_de_ventana_por_fecha
+  pregunta: "Se excluyen meses de la estimacion? De cual pieza sale cada exclusion: del ancla, del modelo macro, de ambas?"
+  seccion: "2.1, 3.2"
+  patron: "excl(uid|usion)|covid|_EXCL|meses_excluidos|spike"
+  ambito: pipeline,metadata
+
+- pieza: jerarquia_de_respaldo_del_ancla
+  pregunta: "Que pasa con una celda sin eventos suficientes? Hay cascada de respaldo y cuantas celdas la activaron?"
+  seccion: "6.3"
+  patron: "malos_min|nodo_min|min_eventos|respaldo|fallback|coalesce.{0,40}delta"
+  ambito: pipeline,metadata,script_sql
+
+- pieza: reproduccion_de_la_cadena_desplegada
+  pregunta: "Hay un control que reproduzca la cadena desplegada desde los parametros publicados?"
+  seccion: "14.2"
+  patron: "reproduc|bit a bit|residuo m.ximo|control_despliegue|verifica"
+  ambito: pipeline,script_sql,evidencia
+
+- pieza: registro_de_decisiones
+  pregunta: "El expediente trae bitacora de decisiones con identificadores estables?"
+  seccion: "PRE-5"
+  patron: "ACUERDOS|bit.cora|decisiones|(?<![a-z])D-[0-9]{2}(?![0-9])"
+  ambito: documento,metadata
+
+- pieza: documento_metodologico_formal
+  pregunta: "Existe ya un documento metodologico previo que este reemplace?"
+  seccion: "Control del documento"
+  patron: "metodolog|control del documento|control de versiones"
+  ambito: documento

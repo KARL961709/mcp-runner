@@ -1,0 +1,24 @@
+# Rendimientos para el estimado de tiempo. VACIO A PROPOSITO.
+#
+# No hay tabla de tiempos oficiales, asi que el skill no trae ninguna: un numero de fabrica seria
+# inventado y, una vez escrito, se lee como compromiso. La primera vez que se corre el skill se le
+# preguntan estos rendimientos al calibrador y se anotan aqui con quien los dio y cuando.
+#
+# A partir de la segunda calibracion se compara lo estimado con lo que de verdad tomo y se ajusta,
+# diciendolo: "la vez pasada estimamos X y tomo Y; ajusto a Z, lo confirmas?".
+#
+# Metodo: references/plan_y_tiempos.md
+
+respondido_por: null
+fecha: null
+
+unidades:
+  capitulo_con_cuadros: null     # redactar un capitulo del nucleo con sus cuadros y su figura
+  modulo_pesado: null            # panel de entidades o embudo macro: traen mas cuadros y mediciones
+  grupo_de_evidencia: null       # montar un ev_*.py, correrlo y revisar su JSON
+  duda_propia: null              # una que contesta el propio calibrador
+  duda_de_terceros: null         # una que depende del equipo del modelo, DE o MLOps (va aparte)
+  criterio_de_ficha: null        # resolver un C-XX que el expediente no contesta
+  script_a_depurar: null         # depurar y verificar equivalencia de un .py o .sql
+
+historico: []                    # - {producto, fecha, estimado, real, ajuste}

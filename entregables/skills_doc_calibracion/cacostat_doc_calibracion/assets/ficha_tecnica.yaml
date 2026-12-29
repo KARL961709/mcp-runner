@@ -1,0 +1,266 @@
+# FICHA TECNICA DE LA CALIBRACION — catalogo de decisiones metodologicas C-01..C-16
+#
+# El Manual de Desarrollo de Calibracion de PD, seccion 5.4: «El manual fija el criterio general,
+# transversal a todos los productos; cada proyecto documenta el valor adoptado para cada criterio
+# —y la evidencia que lo sustenta— en su Ficha Tecnica, referenciada por el mismo identificador
+# C-XX», de modo que «cada divergencia respecto de la baseline queda trazable y defendible».
+#
+# COMO SE LLENA CADA FILA
+#   valor      lo que ESTE producto adopta. Nunca "si", "aplica" ni "cumple": el valor concreto.
+#   evidencia  donde se ve, con cita: archivo:linea del expediente, o seccion/cuadro del documento.
+#   diverge    no | si. Si es "si", son obligatorios `motivo` y `efecto_pd`.
+#   motivo     por que el criterio no se adopta tal cual. El Manual exige que la divergencia se
+#              declare, no que no exista: divergir esta permitido, no decirlo no.
+#   efecto_pd  cuanto mueve la PD adoptar el valor propio en vez del del criterio, en pp y con su
+#              signo. Si el criterio no toca la PD, escribir "no mueve la PD" y por que.
+#   seccion    el apartado del documento donde se sustenta. Cada criterio se sustenta UNA vez.
+#
+# REGLAS
+# - Una fila sin `valor` detiene la entrega: es lo primero que el validador busca.
+# - "No aplica" no es un valor. Si el criterio no aplica, `diverge: si` y el motivo lo explica.
+# - Donde el Manual NO fija cifra (cortes del EC, piso de ruido del shift, floor de rho por clase
+#   de exposicion, minimo de meses de historia), el valor lo pone el calibrador CON SU ORIGEN.
+#   Esta prohibido escribir "segun el Manual" un numero que el Manual no da.
+# - El documento cita cada C-XX en el apartado donde lo resuelve. Un criterio que solo vive en
+#   esta ficha y nunca se nombra en el documento deja el hilo a medias.
+
+producto: null            # p.ej. tc_vc
+version_documento: null   # p.ej. 1.0
+calibrador: null          # nombre y correo
+fecha: null               # AAAA-MM-DD
+
+criterios:
+
+  - id: C-01
+    titulo: Calibracion general vs. por driver de negocio
+    regla: >-
+      Un driver solo segmenta la calibracion si cumple las dos condiciones a la vez: discrimina
+      riesgo Y es material. Si no, calibracion general. La decision se documenta.
+    valor: null           # general | por driver <cual>, con las celdas resultantes
+    evidencia: null
+    diverge: null
+    motivo: null
+    efecto_pd: null
+    seccion: null
+
+  - id: C-02
+    titulo: Descalibracion (nivel) vs. deterioro (discriminacion)
+    regla: >-
+      Dos rutas excluyentes: la descalibracion es problema de NIVEL y se corrige recalibrando; el
+      deterioro es caida del ordenamiento y NO se recalibra, activa la evaluacion del modelo.
+    valor: null           # que ruta diagnostico el proyecto y con que cifra de Gini
+    evidencia: null
+    diverge: null
+    motivo: null
+    efecto_pd: null
+    seccion: null
+
+  - id: C-03
+    titulo: La calibracion no es la respuesta por defecto ante una desviacion
+    regla: >-
+      Ninguna desviacion gatilla calibracion por si sola: toda recomendacion de recalibrar exige un
+      diagnostico de causa raiz previo que descarte deterioro y causa estructural.
+    valor: null           # el diagnostico que justifico calibrar
+    evidencia: null
+    diverge: null
+    motivo: null
+    efecto_pd: null
+    seccion: null
+
+  - id: C-04
+    titulo: Liberacion de filtros futuros en calibracion
+    regla: >-
+      En calibracion se liberan los filtros futuros —malo en origen, insuficiente, indeterminado—
+      para reflejar el portafolio real y medir la RD como produccion. Que filtro se libera y cual
+      no, se documenta.
+    valor: null           # lista de filtros liberados y de los retenidos, con su efecto en la RD
+    evidencia: null
+    diverge: null
+    motivo: null
+    efecto_pd: null
+    seccion: null
+
+  - id: C-05
+    titulo: Plataforma baseline obligatoria (cadena TTC a PIT)
+    regla: >-
+      Toda calibracion implementa la cadena baseline; cada pieza que admita alternativas se elige
+      por benchmark y cada divergencia se documenta.
+    valor: null           # la cadena desplegada, termino por termino
+    evidencia: null
+    diverge: null
+    motivo: null
+    efecto_pd: null
+    seccion: null
+
+  - id: C-06
+    titulo: Mediana (no media) para la LRA
+    regla: >-
+      La LRA es la MEDIANA de las RD mensuales sobre la ventana historica, no la media; por
+      segmento si las LRA difieren materialmente, excluyendo periodos no representativos.
+    valor: null           # convencion adoptada y su valor por celda
+    evidencia: null
+    diverge: null
+    motivo: null
+    # Si se agrega por cuentas o por media mensual en vez de mediana, aqui van las TRES
+    # convenciones sobre la misma ventana y la brecha contra la mediana, en pp y con su direccion
+    # de prudencia. Es la observacion mas barata de evitar y la mas cara de recibir.
+    efecto_pd: null
+    seccion: null
+
+  - id: C-07
+    titulo: Exclusiones temporales asimetricas
+    regla: >-
+      Exclusion asimetrica: los periodos no representativos del ciclo se excluyen de TODA la
+      estimacion (LRA y modelo macro); los episodios de estres se excluyen solo de la LRA y se
+      RETIENEN en el modelo macro.
+    valor: null           # meses excluidos, de que estimacion sale cada uno y por que
+    evidencia: null
+    diverge: null
+    motivo: null
+    efecto_pd: null
+    seccion: null
+
+  - id: C-08
+    titulo: Seleccion del calibrador (Platt vs. Beta)
+    regla: >-
+      Se prueban los dos calibradores parametricos y se adopta el de mejor desempeno por
+      dominancia —mejor o igual en todas las metricas— de calibracion y generalizacion, dentro y
+      fuera de muestra.
+    valor: null           # calibrador adoptado y tabla de dominancia contra el descartado
+    evidencia: null
+    diverge: null
+    motivo: null
+    efecto_pd: null
+    seccion: null
+
+  - id: C-09
+    titulo: Shift condicional al gap
+    regla: >-
+      El shift se aplica por segmento y SOLO si el gap (PD calibrada menos LRA) es material, por
+      encima del piso de ruido de su estimacion. El umbral se define por producto.
+    valor: null           # umbral adoptado Y como se calculo el piso de ruido
+    evidencia: null
+    diverge: null
+    motivo: null
+    # El Manual NO da el valor ni la formula del piso de ruido: lo fija el producto. Declarar
+    # con que error estandar, sobre que n y de que magnitud.
+    efecto_pd: null
+    seccion: null
+
+  - id: C-10
+    titulo: rho se estima (no se elige); floor condicional
+    regla: >-
+      rho se estima por metodo de momentos sobre el vaiven mensual de las RD; el floor de Basilea
+      de la clase de exposicion aplica de forma condicional.
+    valor: null           # rho adoptado, metodo, y si se aplico floor: clase de exposicion y fuente normativa
+    evidencia: null
+    diverge: null
+    motivo: null
+    # El Manual NO da tabla de floors por clase. Si se usa uno, su origen normativo va citado aqui.
+    efecto_pd: null
+    seccion: null
+
+  - id: C-11
+    titulo: ft es la salida ajustada (centrada y capeada), no la variable cruda
+    regla: >-
+      ft no es la variable macro cruda: es el valor ajustado de un probit de la RD sobre la
+      variable macro, centrado en media 0 y capeado.
+    valor: null           # transformacion aplicada, centro, cotas y su origen
+    evidencia: null
+    diverge: null
+    motivo: null
+    efecto_pd: null
+    seccion: null
+
+  - id: C-12
+    titulo: Variable macro por cascada F1-F8 y estabilidad por regimen
+    regla: >-
+      Cascada F1 relevancia economica, F2 disponibilidad, F3 correlacion con el signo esperado,
+      F4 Granger, F5 cointegracion, F6 buenos vs malos, F7 robustez del signo, F8 estabilidad por
+      regimen, que es el gate decisivo. El juicio de mecanismo economico va en los DOS extremos:
+      el signo esperado a priori en F1, y el desempate entre las sobrevivientes en el paso final.
+      Si ningun indicador sobrevive, no hay ciclo que seguir y la calibracion se queda en TTC; esa
+      decision tambien se documenta.
+    valor: null           # variable adoptada y UNA FILA POR FILTRO, incluidas las no corridas con su motivo
+    evidencia: null
+    diverge: null
+    motivo: null
+    # No basta decir "ningun filtro la rechaza": hay que decir cuales se corrieron. Publicar la
+    # cascada completa, con las filas "no aplicado" y su razon.
+    efecto_pd: null
+    seccion: null
+
+  - id: C-13
+    titulo: Valor de lambda, estimado por MLE y decidido por producto
+    regla: >-
+      lambda se estima por MLE binomial y su valor implementado se fija por producto en el dominio
+      (0, 1]; si el MLE queda contaminado se diagnostica y se adopta un valor defendible, con
+      lambda = 1 (PIT pleno) como opcion canonica y conservadora.
+    valor: null           # lambda por capa o segmento, y el MLE con su intervalo
+    evidencia: null
+    diverge: null
+    motivo: null
+    # Si lambda cae fuera de (0, 1], decirlo EN EL MISMO RENGLON en que se publica, y escribir la
+    # ecuacion desplegada al lado de la canonica del Manual, termino por termino, para que se vea
+    # si la diferencia es de parametrizacion o de fondo.
+    efecto_pd: null
+    seccion: null
+
+  - id: C-14
+    titulo: Invarianza del ranking bajo la transformacion
+    regla: >-
+      La transformacion preserva el ranking y no degrada la discriminacion: el Gini = 2*AUC - 1 de
+      la PD calibrada debe ser mayor o igual al de la PD cruda, pooled y por segmento. Si cae, la
+      ruta es la de deterioro, no la de calibracion.
+    valor: null           # Gini crudo y calibrado, pooled y por celda, con la formula escrita
+    evidencia: null
+    diverge: null
+    motivo: null
+    # La formula va escrita en el documento, no solo en el codigo, y la cifra se recalcula con
+    # ella antes de publicar.
+    efecto_pd: null
+    seccion: null
+
+  - id: C-15
+    titulo: Juez unico de significancia, la banda de Vasicek
+    regla: >-
+      Un unico juez para toda cartera: la banda de Vasicek P5-P95 con rho por metodo de momentos,
+      evaluada sobre la serie que se diagnostica.
+    valor: null           # nivel adoptado, rho con que se construye y meses que deja fuera
+    evidencia: null
+    diverge: null
+    motivo: null
+    # Si el nivel no es P5-P95, es divergencia y se declara con su efecto sobre el estado mensual.
+    efecto_pd: null
+    seccion: null
+
+  - id: C-16
+    titulo: Umbrales del error de calibracion, prudenciales, asimetricos y provisionales
+    regla: >-
+      Cortes asimetricos, mas estrictos con la subestimacion, por sustento empirico; provisionales,
+      porque su fijacion definitiva la certifican Monitoreo y Validacion y la adopta gobierno.
+    valor: null           # los cortes adoptados y su origen
+    evidencia: null
+    diverge: null
+    motivo: null
+    # El Manual NO da cifras de corte. El valor sale del producto o del documento de referencia,
+    # y aqui se dice de cual, con su caracter provisional declarado.
+    efecto_pd: null
+    seccion: null
+
+# Garantia sin identificador C-XX, exigida igual por la seccion 6.3 del Manual.
+garantias_adicionales:
+  - id: MON
+    titulo: Monotonicidad de la PD calibrada por tramo
+    regla: La PD calibrada no decrece al subir el tramo de riesgo.
+    valor: null
+    evidencia: null
+    diverge: null
+    motivo: null
+    efecto_pd: null
+    seccion: null
+
+# Decisiones propias del producto que el catalogo de 16 no cubre. El Manual cierra en C-16 y no da
+# regla de numeracion para una decima septima, asi que van aqui, con el mismo contrato de campos y
+# numeradas P-01, P-02...
+decisiones_del_producto: []

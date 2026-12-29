@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>{{TITULO_CORTO}} — Documento metodológico</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:true});document.body.setAttribute('data-math','ok')"></script>
+<link rel="stylesheet" href="ib.css">
+</head>
+<body>
+
+<!-- =============================== PORTADA =============================== -->
+<section class="portada">
+  <div class="franja"></div>
+  <div class="marca">Interbank</div>
+  <div class="area">Model Risk Management</div>
+  <svg class="olas" viewBox="0 0 400 400" fill="none" stroke="#05BE50" stroke-width="2">
+    <path d="M0 120 C 60 90, 120 150, 180 120 S 300 90, 400 120"/><path d="M0 160 C 60 130, 120 190, 180 160 S 300 130, 400 160"/>
+    <path d="M0 200 C 60 170, 120 230, 180 200 S 300 170, 400 200"/><path d="M0 240 C 60 210, 120 270, 180 240 S 300 210, 400 240"/>
+    <path d="M0 280 C 60 250, 120 310, 180 280 S 300 250, 400 280"/>
+  </svg>
+  <div class="bloque">
+    <div class="tipo">Documento metodológico</div>
+    <h1>{{TITULO_LINEA_1}}<br>{{TITULO_LINEA_2}}</h1>
+    <div class="sub">{{SUBTITULO: una o dos frases sobre qué se construye y para qué}}</div>
+  </div>
+  <div class="ficha">
+    <div><b>Desarrollador</b>Model Risk Management / Carlos Acosta</div>
+    <div><b>Versión y fecha</b>Versión 1.0 · {{FECHA_LARGA: 3 de junio de 2026}}</div>
+    <div><b>Modelo</b>{{MODELO_Y_ALCANCE}}</div>
+    <div><b>Destinatario</b>{{DESTINATARIO}}</div>
+    <div><b>Fuentes</b>{{FUENTES_RESUMIDAS}}</div>
+    <div><b>Clasificación</b>Uso interno</div>
+  </div>
+</section>
+
+<!-- =============================== CONTROL E ÍNDICE =============================== -->
+<section>
+  <h2>Control del documento</h2>
+  <table>
+    <thead><tr><th style="width:16%">Versión</th><th style="width:18%">Fecha</th><th style="width:28%">Elaborado por</th><th>Descripción</th></tr></thead>
+    <tbody><tr><td>1.0</td><td>{{FECHA_CORTA: 03-jun-2026}}</td><td>Model Risk Management / Carlos Acosta</td><td>Versión inicial: {{DESCRIPCION_VERSION}}</td></tr></tbody>
+  </table>
+
+  <div class="indice" style="margin-top:9mm">
+    <h3 style="margin-top:0">Contenido</h3>
+    <ol>
+      <li><span class="n">—</span><span class="t">Resumen ejecutivo</span></li>
+      <li><span class="n">1</span><span class="t">Qué mide y qué no mide</span></li>
+      <li><span class="n">2</span><span class="t">Fuentes de datos</span></li>
+      <li><span class="n">3</span><span class="t">Construcción paso a paso</span></li>
+      <li><span class="n">4</span><span class="t">Ejemplos trabajados</span></li>
+      <li><span class="n">5</span><span class="t">Resultados</span></li>
+      <li><span class="n">6</span><span class="t">Supuestos, limitaciones y sensibilidad</span></li>
+      <li><span class="n">A</span><span class="t">Anexo A · Notación y fórmulas</span></li>
+      <li><span class="n">B</span><span class="t">Anexo B · Fuentes de datos: origen y descarga</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- =============================== RESUMEN EJECUTIVO =============================== -->
+<section class="cap">
+  <h2>Resumen ejecutivo</h2>
+  <p class="lead">{{LEAD: qué asigna el modelo, a qué unidad, qué mide y de dónde sale, en 3-4 frases}}</p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="v">{{N1}}</div><div class="l">{{qué cuenta N1}}</div></div>
+    <div class="kpi"><div class="v">{{N2}}</div><div class="l">{{qué cuenta N2}}</div></div>
+    <div class="kpi"><div class="v">{{N3}}</div><div class="l">{{qué cuenta N3}}</div></div>
+    <div class="kpi"><div class="v">{{N4}}</div><div class="l">{{qué cuenta N4}}</div></div>
+  </div>
+
+  <h3>Cómo se calcula, en cinco pasos</h3>
+  <div class="pasos">
+    <div class="paso"><div class="k">1</div><div class="t">{{Paso 1}}</div><div class="d">{{una frase}}</div></div>
+    <div class="paso"><div class="k">2</div><div class="t">{{Paso 2}}</div><div class="d">{{una frase}}</div></div>
+    <div class="paso"><div class="k">3</div><div class="t">{{Paso 3}}</div><div class="d">{{una frase}}</div></div>
+    <div class="paso"><div class="k">4</div><div class="t">{{Paso 4}}</div><div class="d">{{una frase}}</div></div>
+    <div class="paso"><div class="k">5</div><div class="t">{{Paso 5}}</div><div class="d">{{una frase}}</div></div>
+  </div>
+
+  <div class="formula"><div class="eq">\(\mathrm{score}_i=x_i+y_i\)</div><div class="nro">(1)</div></div>
+
+  <p class="cap-t"><b>Cuadro 1.</b> {{Título del cuadro}}</p>
+  <table>
+    <thead><tr><th>Nivel</th><th class="n">R0</th><th class="n">R1</th><th class="n">R2</th><th class="n">R3</th><th class="n">R4</th><th class="n">R5</th><th class="n">Total</th></tr></thead>
+    <tbody>
+      <tr><td>{{fila}}</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n"><strong>0</strong></td></tr>
+    </tbody>
+  </table>
+  <p class="fuente">{{Nota del cuadro o fuente}}</p>
+
+  <div class="dos">
+    <div>
+      <h4 style="margin-top:0">{{Hallazgo principal}}</h4>
+      <p>{{texto}}</p>
+    </div>
+    <div>
+      <h4 style="margin-top:0">Supuestos principales</h4>
+      <ul>
+        <li>{{supuesto}}</li>
+        <li>{{supuesto}}</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- =============================== 1. CAPÍTULO (cajas y dos columnas) =============================== -->
+<section class="cap">
+  <h2><span class="num">1</span>Qué mide y qué no mide</h2>
+  <div class="caja def"><div class="tit">Definición · {{Concepto}}</div>
+    <p>{{Definición formal; notación en línea con \(x_i\)}}</p>
+  </div>
+  <div class="dos">
+    <div>
+      <h3>Mide</h3>
+      <p>{{texto}}</p>
+    </div>
+    <div>
+      <h3>No mide</h3>
+      <ul><li>{{texto}}</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- =============================== 2. FUENTES (cuadro ancho) =============================== -->
+<section class="cap">
+  <h2><span class="num">2</span>Fuentes de datos</h2>
+  <p>{{Qué fuentes son públicas e internas; el detalle de descarga va al Anexo B.}}</p>
+  <p class="cap-t"><b>Cuadro 2.</b> Fuentes de datos</p>
+  <table>
+    <thead><tr><th style="width:21%">Institución</th><th>Qué aporta</th><th style="width:15%">Período</th><th style="width:22%">Cobertura</th></tr></thead>
+    <tbody>
+      <tr><td><strong>{{Institución}}</strong></td><td>{{texto}}</td><td>{{años}}</td><td>{{registros}}</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- =============================== 3. CONSTRUCCIÓN (figura al lado, decisión, nota, ejemplo) =============================== -->
+<section class="cap">
+  <h2><span class="num">3</span>Construcción paso a paso</h2>
+  <h3>Paso 1 · {{nombre}}</h3>
+  <div class="dos mapa">
+    <div>
+      <p>{{texto del paso}}</p>
+      <div class="formula"><div class="eq">\(y_i=\min\!\left(1,\dfrac{x_i}{\kappa}\right)\)</div><div class="nro">(2)</div></div>
+    </div>
+    <figure style="margin-top:0"><img src="../figuras/{{figura}}.png" alt="{{alt}}"><figcaption><b>Figura 1.</b> {{pie de figura}}</figcaption></figure>
+  </div>
+  <div class="caja clave"><div class="tit">Decisión · {{qué se decidió}}</div>
+    <p>{{por qué}}</p>
+  </div>
+  <div class="caja nota"><div class="tit">{{Particularidad o advertencia}}</div>
+    <p>{{texto}}</p>
+  </div>
+  <div class="caja ej"><div class="tit">Ejemplo · {{caso concreto}}</div>
+    <p>{{datos reales del caso}}</p>
+    $$y=\min\!\left(1,\frac{471}{3{,}052}\right)=0.154$$
+  </div>
+</section>
+
+<!-- =============================== 4. EJEMPLOS (cuadro con rbadge y fila total) =============================== -->
+<section class="cap">
+  <h2><span class="num">4</span>Ejemplos trabajados</h2>
+  <p class="cap-t"><b>Cuadro 3.</b> {{Título}}</p>
+  <table>
+    <thead><tr><th>Caso</th><th>Unidad</th><th class="n">Score</th><th>Nivel</th></tr></thead>
+    <tbody>
+      <tr><td>(a)</td><td>{{nombre (código)}}</td><td class="n"><strong>3.994</strong></td><td><span class="rbadge r5">R5</span></td></tr>
+      <tr><td>(b)</td><td>{{nombre (código)}}</td><td class="n"><strong>1.739</strong></td><td><span class="rbadge r3">R3</span></td></tr>
+      <tr><td>(c)</td><td>{{nombre (código)}}</td><td class="n"><strong>0.000</strong></td><td><span class="rbadge r0">R0</span></td></tr>
+      <tr class="total"><td></td><td>Total</td><td class="n">—</td><td></td></tr>
+    </tbody>
+  </table>
+  <div class="caja ej"><div class="tit">(a) {{nombre}} · {{qué lo explica}}</div>
+    <p>{{cálculo paso a paso con cifras reales}}</p>
+  </div>
+</section>
+
+<!-- =============================== 5. RESULTADOS (figura media) =============================== -->
+<section class="cap">
+  <h2><span class="num">5</span>Resultados</h2>
+  <p>{{texto}}</p>
+  <figure class="media"><img src="../figuras/{{figura}}.png" alt="{{alt}}"><figcaption><b>Figura 2.</b> {{pie}}</figcaption></figure>
+</section>
+
+<!-- =============================== 6. LIMITACIONES =============================== -->
+<section class="cap">
+  <h2><span class="num">6</span>Supuestos, limitaciones y sensibilidad</h2>
+  <p class="cap-t"><b>Cuadro 4.</b> Supuestos y limitaciones</p>
+  <table>
+    <thead><tr><th style="width:26%">Supuesto o limitación</th><th>Efecto</th><th style="width:28%">Mitigación</th></tr></thead>
+    <tbody><tr><td>{{texto}}</td><td>{{texto}}</td><td>{{texto}}</td></tr></tbody>
+  </table>
+</section>
+
+<!-- =============================== ANEXO A =============================== -->
+<section class="cap">
+  <h2><span class="num">A</span>Anexo A · Notación y fórmulas</h2>
+  <table>
+    <thead><tr><th style="width:18%">Símbolo</th><th>Significado</th><th style="width:20%">Rango</th></tr></thead>
+    <tbody><tr><td>\(x_i\)</td><td>{{significado}}</td><td>\([0,1]\)</td></tr></tbody>
+  </table>
+</section>
+
+<!-- =============================== ANEXO B =============================== -->
+<section class="cap">
+  <h2><span class="num">B</span>Anexo B · Fuentes de datos: origen y descarga</h2>
+  <p class="cap-t"><b>Cuadro B1.</b> Fuentes públicas</p>
+  <table>
+    <thead><tr><th style="width:22%">Fuente</th><th>Enlace y archivo</th><th style="width:24%">Campos usados</th></tr></thead>
+    <tbody><tr><td><strong>{{Institución}}</strong></td><td><a href="{{url}}">{{url corta}}</a> · <code>{{archivo}}</code></td><td><code>{{campo}}</code></td></tr></tbody>
+  </table>
+</section>
+
+</body>
+</html>

@@ -925,3 +925,26 @@ entregables/Artefactos_MLOps_CPPIBKREN_CALIBRADO/**/*.pyc
 !entregables/expedientes_calibracion/tcnb/Recibidos2/VARIABLES PLIN V2.sql
 !entregables/expedientes_calibracion/tcnb/TCNOBANK_filtros_PO_resumen.txt
 !entregables/expedientes_calibracion/tcnb/TCNOBANK_filtros_caso.txt
+
+# --- skills_doc_calibracion (2026-12-28): los DOS skills que llevan de un .zip de
+# calibracion al documento metodologico. Viajan juntos a proposito: cacostat_doc_calibracion
+# prepara contenido y evidencia, cacostat_formato_doc_metodologico maqueta el PDF; por
+# separado el flujo se queda a medias. Carpeta y extensiones explicitas, no glob abierto.
+# Verificado ANTES del push, no despues, sobre los 32 archivos de texto: 0 hashes de 64
+# chars, 0 cif_key, 0 tip_doc, 0 id_hash. Las 7 menciones de key_value / id_value son la
+# PUERTA DE PRIVACIDAD que describe lo que un JSON de evidencia no puede llevar, y los
+# numeros de 8 digitos (20261201, 20261202, 20261130) son semillas de bootstrap y una
+# fecha, no documentos. Cero dato de cliente: el paquete es metodologia, plantilla y codigo.
+# NO viaja la carpeta ejemplo/ del skill de formato (5.7 MB: el PDF del score directo y sus
+# figuras). No es dependencia -- construir_pdf.py no la lee y la impresion se probo de punta
+# a punta sin ella -- y es un entregable interno; la lista blanca se mantiene angosta.
+# Las fuentes Poppins van con su licencia OFL. Repo PRIVADO. Un push no se deshace.
+!entregables/skills_doc_calibracion/
+!entregables/skills_doc_calibracion/**/
+!entregables/skills_doc_calibracion/**/*.md
+!entregables/skills_doc_calibracion/**/*.py
+!entregables/skills_doc_calibracion/**/*.yaml
+!entregables/skills_doc_calibracion/**/*.css
+!entregables/skills_doc_calibracion/**/*.html
+!entregables/skills_doc_calibracion/**/*.ttf
+!entregables/skills_doc_calibracion/**/*.txt
